@@ -38,14 +38,15 @@
 <meta name="color:Text" content="#444444" />
 <meta name="color:Links" content="#444444" />
 <meta name="color:Links Hover" content="#444444" />
-<meta name="color:Ask Text" content="#bababa"/>
-<meta name="color:Answer Text" content="#ffffff"/>
+<meta name="color:Ask Text" content="#444444"/>
+<meta name="color:Answer Text" content="#444444"/>
 
 <meta name="if:1 Column" content="1">
 <meta name="if:2 Columns" content="">
 <meta name="if:Show caption" content=""/>
 <meta name="if:Pagination" content=""/>
 <meta name="if:Show Music Player" content=""/>
+<meta name="if:Show Search Bar" content=""/>
 
 <meta name="text:Link 1" content="/"/>
 <meta name="text:Link 1 Title" content="home"/>
@@ -2082,7 +2083,7 @@ a.tumblr_blog{ display:none !important; }
     left: 50%;
 
     {block:ifnot1column}
-    margin-left: -520px;
+    margin-left: -525px;
     {/block:ifnot1column}
 
     {block:if1column}
@@ -3411,6 +3412,7 @@ body.sb-ask-active {
 
     {/block:ifshowmusicplayer}
     
+ {block:ifshowsearchbar}
     <form class="sb-box sb-search"
           action="/search"
           method="get">
@@ -3427,8 +3429,9 @@ body.sb-ask-active {
         <span class="sb-search-enter">↵</span>
 
     </form>
-
+{/block:ifshowsearchbar}
 </div>
+
 
 <div class="sb-ask-overlay"
      id="sbAskOverlay"
