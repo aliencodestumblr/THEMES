@@ -1,0 +1,6078 @@
+<!--
+
+  [ aliencodes theme ]
+
+  add-ons:
+    ↳ scroll to top + minimal sc — @aliencodes original
+    ↳ blog music — @glenthemes
+
+-->
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>{Title}</title>
+<link rel="shortcut icon" href="{Favicon}">
+
+<!-- // TOOLTIP + jQUERY // -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js"></script>
+<script src="https://static.tumblr.com/iuw14ew/VSQma1786/jquery.style-my-tooltips.js"></script>
+
+<script>
+(function($){
+  $(document).ready(function(){
+    $("[title]").style_my_tooltips({
+      tip_follows_cursor: true,
+      tip_delay_time: 20,
+      tip_fade_speed: 0, 
+      attribute: "title"
+    });
+  });
+})(jQuery);
+</script>
+
+<meta name="image:Icon" content=""/>
+
+<meta name="color:Accent" content="#444444"/>
+<meta name="color:Borders" content="#EEEEEE"/>
+<meta name="color:Text" content="#444444" />
+<meta name="color:Links" content="#444444" />
+<meta name="color:Links Hover" content="#444444" />
+<meta name="color:Ask Text" content="#bababa"/>
+<meta name="color:Answer Text" content="#ffffff"/>
+
+<meta name="if:1 Column" content="1">
+<meta name="if:2 Columns" content="">
+<meta name="if:Show caption" content=""/>
+<meta name="if:Pagination" content=""/>
+<meta name="if:Show Music Player" content=""/>
+
+<meta name="text:Link 1" content="/"/>
+<meta name="text:Link 1 Title" content="home"/>
+<meta name="text:Link 2 Title" content="sms"/>
+<meta name="text:Link 3" content="/"/>
+<meta name="text:Link 3 Title" content="tags"/>
+<meta name="text:Link 4" content="/"/>
+<meta name="text:Link 4 Title" content="replied"/>
+
+<meta name="text:Ask Information" content=" Thoughts, questions, curiosities. Leave something in my inbox."/>
+
+<meta name="text:Track 1 Title" content="300 Dreams">
+<meta name="text:Track 1 Artist" content="After">
+<meta name="text:Track 1 Audio" content="https://od.lk/s/MzlfMTAxOTM1MzQ2Xw/300%20dreams.mp3">
+
+<meta name="text:Track 2 Title" content="I Do You">
+<meta name="text:Track 2 Artist" content="Anna of the North">
+<meta name="text:Track 2 Audio" content="https://od.lk/s/MzlfMTAxOTcxNDg4Xw/I%20Do%20You%20-%20Anna%20of%20the%20North.mp3">
+
+<meta name="text:Track 3 Title" content="A Million Miles Away">
+<meta name="text:Track 3 Artist" content="FM Attack">
+<meta name="text:Track 3 Audio" content="https://od.lk/s/MzlfMTAxOTcxNDUwXw/A%20Million%20Miles%20Away%20-%20FM%20Attack.mp3">
+
+<meta name="text:Track 4 Title" content="Superglue">
+<meta name="text:Track 4 Artist" content="PONY">
+<meta name="text:Track 4 Audio" content="https://od.lk/s/MzlfMTAxNTQ0NDg2Xw/Superglue%20-%20PONY.mp3">
+
+<meta name="text:Track 5 Title" content="Teeth">
+<meta name="text:Track 5 Artist" content="Mallrat">
+<meta name="text:Track 5 Audio" content="https://od.lk/s/MzlfMTAwOTAwMjcyXw/Teeth%20-%20Mallrat.mp3">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Anton&family=Bebas+Neue&family=Inconsolata:wght@200..900&family=Inter:wght@100..900&family=Jacquard+12+Charted&family=Jersey+10&family=Micro+5&family=Montez&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Rajdhani:wght@300;400;500;600;700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Sixtyfour&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Tiny5&display=swap" rel="stylesheet">
+
+<script src="https://use.fontawesome.com/92822ad00c.js"></script>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="//code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css">
+<link rel="stylesheet" href="https://static.tumblr.com/i5s2zks/6kOohwlux/pe-icon-7-stroke.css">
+<link href="//dl.dropbox.com/s/vpi3f9s7nhpe7v7/honeybee.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.linearicons.com/free/1.0.0/icon-font.min.css">
+<script src="https://unpkg.com/ionicons@4.1.2/dist/ionicons.js"></script>
+<script src="https://static.tumblr.com/kjtbii3/44Nmyhtju/slidetoggle.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/smoothscroll/1.4.1/SmoothScroll.min.js"></script>
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+
+<style type="text/css">
+/* ---------------- PLAYER DO SPOTIFY ---------------- */
+:root{
+  --sp-scale: 0.80;
+  --sp-base-height: 80px;
+}
+
+article iframe[src*="spotify.com"],
+iframe.spotify_audio_player {
+  aspect-ratio: auto !important;
+  width: calc(100% / var(--sp-scale)) !important;
+  height: var(--sp-base-height) !important;
+  transform: scale(var(--sp-scale)) !important;
+  transform-origin: top left !important;
+  display: block;
+  border: 0;
+
+  margin-bottom: calc(var(--sp-base-height) * (var(--sp-scale) - 1) + 0px) !important;
+}
+
+figure iframe.spotify_audio_player {
+  max-height: none !important;
+  width: calc(100% / var(--sp-scale)) !important;
+}
+
+@keyframes fadein {from {opacity:0;} to {opacity:1;}}
+@-moz-keyframes fadein {from {opacity:0;} to {opacity:1;}}
+@-webkit-keyframes fadein {from {opacity:0;} to {opacity:1;}}
+@-o-keyframes fadein {from {opacity:0;} to {opacity:1;}}
+
+html, body, a, a:hover{cursor:crosshair;}
+
+/* ---------------- CONTROLES ---------------- */
+.cc {
+    z-index: 100;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 1s;
+    padding: 0;
+}
+
+.cc svg {
+    display: block;
+    width: 11px;
+    height: 11px;
+    overflow: visible;
+    color: {color:accent};
+}
+
+.cc svg path,
+.cc svg circle,
+.cc svg line {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.55;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+     
+iframe.tmblr-iframe {
+    z-index: 999;
+    right: 22px;
+    top: 27px;
+    opacity: 0;
+    position: fixed;
+
+    width: 0;
+
+    padding-right: 90px; 
+
+    transform: scale(0.38);
+    -webkit-transform: scale(0.38);
+
+    transform-origin: 100% 0;
+    -webkit-transform-origin: 100% 0;
+
+    transition: opacity 0.35s ease;
+    -webkit-transition: opacity 0.35s ease;
+}
+
+.tmblr-iframe:hover {
+    opacity: 0.5 !important;
+}
+/* ---------------- IMAGENS EXPANDIDAS ---------------- */
+.vignette, #vignette { opacity:0; }
+
+.lightbox-image, #tumblr_lightbox img {
+  z-index: 999999999;
+  box-shadow:none !important;
+  border-radius:2px !important;
+  max-width:none;
+}
+
+.tmblr-lightbox, #tumblr_lightbox {
+    z-index: 999999999;
+  background-color:rgba({RGBcolor:background},.7) !important;
+}
+
+.lightbox-image, #tumblr_lightbox img {
+  z-index: 999999999; 
+  border:5px solid {color:background}; !important;
+  box-shadow: 1px 1px 2px rgba(0,0,0,.1);
+  -moz-box-sizing:border-box;
+  box-sizing:border-box;
+}
+
+/* ---------------- ESTILO DE LINKS + MÍDIA ---------------- */
+pre, code {
+  overflow-x:auto;
+  user-select:all;
+  font-family:monospace;
+  padding:4px 6px;
+  line-height:14px;
+  background:rgba(0,0,0,.04);
+  margin:10px 0;
+}
+
+li {margin-left:-32px;}
+ul {margin-left:6px;}
+
+a, a:link, a:active, a:visited {
+  cursor:crosshair; 
+  color:{color:links};
+  text-decoration:none;
+  transition:.5s;
+}
+
+a:hover {
+  cursor:crosshair;
+  color:{color:links hover};
+  text-decoration:none;
+  transition:.5s;
+}
+
+a.read_more{
+  visibility:visible;
+  font-size:9px;
+  text-transform:uppercase;
+  font-weight:bold;
+  padding-bottom:3px;
+}
+
+p a {font-weight:700;}
+p {margin-top:0px;}
+
+
+/* --------- BLOCKQUOTE + MÍDIA NPF (FOTO/VÍDEO) --------- */
+blockquote { display:block; margin:0px; }
+
+
+blockquote img {
+  cursor:crosshair; 
+  width:calc(100% - 0);
+  height:auto;
+}
+blockquote video {
+  width:100%;
+}
+  cursor:crosshair; 
+  width:100%;
+}
+
+img {
+  cursor:crosshair; 
+  border:0;
+  width:calc(100% - 0);
+  height:auto;
+  display:block;
+}
+
+video {
+  display:block;
+  margin:0 auto !important;
+  padding:0 !important;
+}
+
+.npf_video,
+.npf_video_container,
+.tmblr-full,
+figure.tmblr-full,
+figure,
+.npf_inst{
+  margin:0 !important;
+  padding:0 !important;
+  line-height:1 !important;
+}
+
+.npf_video::after,
+.npf_video_container::after,
+figure::after,
+.tmblr-full::after{
+  content:none !important;
+  display:none !important;
+  height:0 !important;
+}
+
+/* ---------------- BODY ---------------- */
+body {
+  color:{color:text};
+  background-color:#ffffff;
+  font:400 10.5px "Rajdhani", sans-serif;
+  transition:1.3s;
+  letter-spacing:0.5px;
+  text-align:justify;
+  line-height:15px;
+  word-wrap:break-word;
+  -webkit-animation-name:fadeIn; animation-name:fadeIn;
+}
+
+body { overflow-y: scroll; }
+
+
+/* ------------ TÍTULOS DE CABEÇALHO DE POSTS DE TEXTO ------------ */
+.caption h1,
+.caption h2,
+.caption h3,
+.caption h4,
+.caption h5,
+.caption h6{
+  margin:0 0 10px 0!important;
+
+  font-family:"Rajdhani", sans-serif!important;
+  font-weight:700!important;
+
+  color:{color:text}!important;
+
+  text-align:left!important;
+  text-transform:uppercase;
+
+  letter-spacing:.8px;
+  line-height:1.05!important;
+}
+
+.caption h1{
+  font-size:20px!important;
+}
+
+.caption h2{
+  font-size:18px!important;
+}
+
+.caption h3{
+  font-size:16px!important;
+}
+
+.caption h4{
+  font-size:14px!important;
+}
+
+.caption h5{
+  font-size:13px!important;
+}
+
+.caption h6{
+  font-size:12px!important;
+}
+
+.caption h1 + p,
+.caption h2 + p,
+.caption h3 + p,
+.caption h4 + p,
+.caption h5 + p,
+.caption h6 + p{
+  margin-top:6px!important;
+}
+
+
+/* ---------------- CONTAINER DE DESIGN DOS POSTS ---------------- */
+
+:root {
+  --posts-top-offset: 82px;
+  --posts-bottom-spacing: 50px;
+}
+
+{block:if1Column}
+
+.entry {
+  width: 370px;
+  height: auto;
+  margin: 0 auto !important;
+  box-sizing: border-box;
+
+  {block:PermalinkPage}
+  width: 500px;
+  margin: 0 auto !important;
+  {/block:PermalinkPage}
+}
+
+#posts {
+  width: 370px;
+  margin: var(--posts-top-offset) auto var(--posts-bottom-spacing) !important;
+  transform: translateX(150px);
+  box-sizing: border-box;
+
+  transition-property: opacity, filter;
+  transition-duration: 0s;
+
+  {block:PermalinkPage}
+  width: 400px;
+  margin: calc(var(--posts-top-offset) + 12px) auto 40px !important;
+  transform: translateX(8px);
+  border: 0;
+  {/block:PermalinkPage}
+}
+
+.posts {
+  width: 370px;
+  margin: 15px auto 60px;
+  overflow: hidden;
+  opacity: 1;
+  box-sizing: border-box;
+  padding: 10px;
+  border-radius: 6px;
+
+  box-shadow:
+    0 8px 28px rgba(0,0,0,.085),
+    0 2px 7px rgba(0,0,0,.025);
+
+  transition:
+    opacity .45s ease,
+    transform .45s ease,
+    border-color .25s ease,
+    box-shadow .25s ease;
+}
+
+{/block:if1Column}
+
+{block:if2Columns}
+.entry {
+  width: 850px;
+  height: auto;
+  margin: 0 auto !important;
+  box-sizing: border-box;
+
+  {block:PermalinkPage}
+  width: 500px;
+  margin: 0 auto !important;
+  {/block:PermalinkPage}
+}
+
+#posts {
+  width: 850px;
+  margin: var(--posts-top-offset) auto var(--posts-bottom-spacing) !important;
+  transform: translateX(145px);
+  box-sizing: border-box;
+  transition-property: opacity, filter;
+  transition-duration: 0s;
+
+  {block:PermalinkPage}
+  width: 500px;
+  margin: calc(var(--posts-top-offset) + 12px) auto 20px !important;
+  transform: translateX(-120px);
+  border: 0;
+  {/block:PermalinkPage}
+}
+
+
+.posts {
+  width: 360px;
+  margin: 19px;
+  margin-bottom: 19px;
+
+  overflow: hidden;
+  opacity: 1;
+
+  box-sizing: border-box;
+  padding: 10px;
+
+  border: 1px solid #ebebee;
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 5px 18px rgba(25,25,35,.035),
+    0 1px 3px rgba(25,25,35,.025);
+
+  transition:
+    opacity .45s ease,
+    transform .45s ease,
+    border-color .3s ease,
+    box-shadow .3s ease;
+}
+
+.posts:hover {
+  border-color: #e5e5e9;
+
+  box-shadow:
+    0 9px 25px rgba(25,25,35,.065),
+    0 2px 5px rgba(25,25,35,.025);
+}
+
+{/block:if2Columns}
+
+
+.posts img {
+    width:100%;    
+    transition:1s; 
+}
+
+/* ---------------- LINHA DO USUÁRIO NO TOPO DO POST ---------------- */
+.post-top{
+  margin: 0 0 8px 0;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:0px;
+
+  font-family:"Rajdhani", sans-serif;
+  font-size:9px;
+  letter-spacing:1.6px;
+  text-transform:uppercase;
+
+  opacity:.68;
+}
+
+.post-top a{
+  color:{color:text};
+  text-decoration:none;
+  font-weight:800;
+}
+
+.post-top a:hover{
+  opacity:.6;
+}
+
+
+/* ------------- HOVER DO PERMALINK EM FOTO/VÍDEO ------------- */
+{block:IndexPage}
+:root {
+  --ac-permalink-ink: #414348;
+  --ac-permalink-muted: #85888c;
+
+  --ac-permalink-gradient: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #fdfdfd 35%,
+    #f9f9f9 70%,
+    #f5f5f5 100%
+  );
+
+  --ac-permalink-button: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #fafafa 55%,
+    #f1f1f1 100%
+  );
+
+  --ac-permalink-hover: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #f6f6f6 55%,
+    #ececec 100%
+  );
+}
+
+.ac-top-permalinks,
+.ac-bottom-permalinks {
+  position: relative !important;
+  z-index: 10 !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+
+  width: calc(100% + 30px) !important;
+  min-height: 50px !important;
+
+  box-sizing: border-box !important;
+  padding: 10px 15px !important;
+
+  color: var(--ac-permalink-ink) !important;
+
+  background: var(--ac-permalink-gradient) !important;
+
+  border: 1px solid rgba(130,130,130,.10) !important;
+
+  box-shadow:
+    0 2px 5px rgba(0,0,0,.035),
+    0 1px 0 rgba(255,255,255,.9) inset !important;
+
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+.ac-top-permalinks {
+  margin: -10px -15px 12px !important;
+
+  border-top: 0 !important;
+  border-radius: 5px 5px 0 0 !important;
+
+  box-shadow:
+    0 2px 5px rgba(0,0,0,.035) !important;
+}
+
+.ac-bottom-permalinks {
+  margin: 12px -15px -10px !important;
+
+  border-radius: 0 0 5px 5px !important;
+
+  box-shadow:
+    0 2px 5px rgba(0,0,0,.035),
+    0 1px 0 rgba(255,255,255,.9) inset !important;
+}
+
+.ac-notes-count {
+  position: relative !important;
+  z-index: 1 !important;
+
+  min-height: 26px !important;
+  padding: 0 10px !important;
+
+  box-sizing: border-box !important;
+
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  color: #696c70 !important;
+
+  font-family: "Orbitron", "Rajdhani", sans-serif !important;
+  font-size: 8px !important;
+  font-weight: 600 !important;
+  letter-spacing: .07em !important;
+
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+
+  border: 1px solid rgba(115,115,115,.11) !important;
+  border-radius: 6px !important;
+
+  background: var(--ac-permalink-button) !important;
+
+  box-shadow:
+    0 1px 2px rgba(0,0,0,.035),
+    0 1px 0 rgba(255,255,255,.95) inset !important;
+
+  transition:
+    background .2s ease,
+    border-color .2s ease,
+    color .2s ease !important;
+}
+
+.ac-notes-count:hover {
+  color: #414449 !important;
+
+  background: var(--ac-permalink-hover) !important;
+
+  border-color: rgba(110,110,110,.18) !important;
+}
+
+.ac-top-actions {
+  position: relative !important;
+  z-index: 1 !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+
+  gap: 7px !important;
+
+  flex-shrink: 0 !important;
+
+  margin-left: auto !important;
+  padding-right: 0 !important;
+}
+
+.ac-action-icon,
+.ac-like-control {
+  position: relative !important;
+
+  width: 27px !important;
+  height: 27px !important;
+
+  flex: 0 0 27px !important;
+
+  padding: 0 !important;
+  margin: 0 !important;
+
+  box-sizing: border-box !important;
+
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  color: #64676b !important;
+
+  border: 1px solid rgba(115,115,115,.12) !important;
+  border-radius: 50% !important;
+
+  background: var(--ac-permalink-button) !important;
+
+  box-shadow:
+    0 1px 2px rgba(0,0,0,.04),
+    0 1px 0 rgba(255,255,255,.95) inset !important;
+
+  text-decoration: none !important;
+  cursor: pointer !important;
+
+  transition:
+    background .2s ease,
+    border-color .2s ease,
+    color .2s ease !important;
+}
+
+.ac-action-icon svg,
+.ac-like-control > svg {
+  display: block !important;
+
+  width: 13px !important;
+  height: 13px !important;
+
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.7 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+
+  pointer-events: none !important;
+}
+
+.ac-action-icon:hover,
+.ac-like-control:hover {
+  color: #34373b !important;
+
+  background: var(--ac-permalink-hover) !important;
+
+  border-color: rgba(100,100,100,.20) !important;
+
+  transform: none !important;
+}
+
+.ac-action-icon:active,
+.ac-like-control:active {
+  background: linear-gradient(
+    180deg,
+    #eeeeee,
+    #fafafa
+  ) !important;
+}
+
+.ac-like-control {
+  overflow: hidden !important;
+}
+
+.ac-like-control .like_button {
+  position: absolute !important;
+
+  top: 0 !important;
+  left: 0 !important;
+
+  display: block !important;
+
+  width: 27px !important;
+  height: 27px !important;
+
+  opacity: 0 !important;
+  z-index: 5 !important;
+
+  cursor: pointer !important;
+}
+
+.ac-like-control .like_button iframe {
+  width: 27px !important;
+  height: 27px !important;
+}
+
+.ac-bottom-users {
+  position: relative !important;
+  z-index: 1 !important;
+
+  display: flex !important;
+  align-items: center !important;
+
+  gap: 7px !important;
+  min-width: 0 !important;
+}
+
+.ac-bottom-avatar-link {
+  position: relative !important;
+
+  width: 28px !important;
+  height: 28px !important;
+
+  flex: 0 0 28px !important;
+
+  display: grid !important;
+  place-items: center !important;
+
+  border-radius: 50% !important;
+  text-decoration: none !important;
+}
+
+.ac-bottom-avatar-link::before {
+  content: "" !important;
+
+  position: absolute !important;
+  inset: 0 !important;
+
+  border-radius: 50% !important;
+
+  background: conic-gradient(
+    from 0deg,
+    #dedede,
+    #ffffff 25%,
+    #d1d1d1 50%,
+    #ffffff 75%,
+    #dedede
+  ) !important;
+}
+
+.ac-bottom-avatar {
+  position: relative !important;
+  z-index: 1 !important;
+
+  display: block !important;
+
+  width: 24px !important;
+  height: 24px !important;
+
+  box-sizing: border-box !important;
+
+  object-fit: cover !important;
+
+  padding: 1px !important;
+
+  background: #fff !important;
+
+  border: 1px solid rgba(255,255,255,.95) !important;
+  border-radius: 50% !important;
+
+  box-shadow:
+    0 1px 2px rgba(0,0,0,.09) !important;
+
+  transition: none !important;
+}
+
+.ac-reblog-indicator {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  width: 17px !important;
+  height: 20px !important;
+
+  flex: 0 0 17px !important;
+
+  color: #85888c !important;
+  text-decoration: none !important;
+}
+
+.ac-reblog-indicator svg {
+  display: block !important;
+
+  width: 14px !important;
+  height: 14px !important;
+
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.65 !important;
+
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+}
+
+.ac-bottom-time {
+  position: relative !important;
+  z-index: 1 !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+
+  margin-left: auto !important;
+  padding-left: 8px !important;
+
+  color: #85888c !important;
+
+  font-family: "Orbitron", "Rajdhani", sans-serif !important;
+  font-size: 7px !important;
+  font-weight: 600 !important;
+
+  letter-spacing: .11em !important;
+  text-transform: uppercase !important;
+
+  white-space: nowrap !important;
+}
+
+@media screen and (max-width: 480px) {
+
+  .ac-top-permalinks,
+  .ac-bottom-permalinks {
+    width: calc(100% + 20px) !important;
+
+    margin-left: -10px !important;
+    margin-right: -10px !important;
+
+    padding: 9px 9px !important;
+
+    min-height: 47px !important;
+  }
+
+  .ac-top-permalinks {
+    border-top: 0 !important;
+  }
+
+  .ac-notes-count {
+    min-height: 24px !important;
+    padding: 0 7px !important;
+
+    font-size: 7px !important;
+    letter-spacing: .04em !important;
+  }
+
+  .ac-top-actions {
+    gap: 6px !important;
+  }
+
+  .ac-action-icon,
+  .ac-like-control {
+    width: 25px !important;
+    height: 25px !important;
+    flex-basis: 25px !important;
+  }
+
+  .ac-action-icon svg,
+  .ac-like-control > svg {
+    width: 12px !important;
+    height: 12px !important;
+  }
+
+  .ac-like-control .like_button,
+  .ac-like-control .like_button iframe {
+    width: 25px !important;
+    height: 25px !important;
+  }
+
+  .ac-bottom-users {
+    gap: 6px !important;
+  }
+
+  .ac-bottom-avatar-link {
+    width: 26px !important;
+    height: 26px !important;
+    flex-basis: 26px !important;
+  }
+
+  .ac-bottom-avatar {
+    width: 22px !important;
+    height: 22px !important;
+  }
+
+  .ac-reblog-indicator {
+    width: 14px !important;
+    flex-basis: 14px !important;
+  }
+
+  .ac-reblog-indicator svg {
+    width: 12px !important;
+    height: 12px !important;
+  }
+
+  .ac-bottom-time {
+    font-size: 6px !important;
+    letter-spacing: .06em !important;
+  }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .ac-top-permalinks *,
+  .ac-bottom-permalinks * {
+    transition-duration: .01ms !important;
+  }
+
+}
+
+{/block:IndexPage}
+
+/* --------- TAMANHOS DE IMAGEM + VÍDEO / NÃO ALTERAR --------- */
+.posts img{
+  width:100%;
+  {block:permalinkpage}
+  width:100%;
+  {/block:permalinkpage}
+  transition:1s;
+}
+
+.video{
+  width:100%;
+  {block:permalinkpage}
+  width:100%;
+  {/block:permalinkpage}
+}
+
+.vsanna{ display:none; }
+
+
+/* ---------------- ROLAGEM INFINITA ---------------- */
+#infscr-loading{
+  position:absolute;
+  bottom:0;
+  margin-left:50%;
+  left:0px;
+  text-align:center;
+}
+
+#infscr-loading img{
+  display:none;
+  width:20px;
+  height:20px;
+}
+
+
+/* EFEITO DE CARREGAMENTO SUAVE */
+{block:IndexPage}
+.posts{
+  transition: opacity .75s ease, transform .75s ease;
+}
+
+.posts.is-ready{
+  opacity:1;
+  transform: translateY(0);
+}
+{/block:IndexPage}
+/* FIM DO EFEITO DE CARREGAMENTO SUAVE */
+
+
+/* ---------------- BARRA DE ROLAGEM ---------------- */
+::-webkit-scrollbar{ width:8px; } ::-webkit-scrollbar-track{ background: transparent; } ::-webkit-scrollbar-thumb{ background: transparent; border-radius: 3px; } .is-scrolling ::-webkit-scrollbar-thumb{ background: {color:Accent}; } .is-scrolling ::-webkit-scrollbar-thumb:hover{ box-shadow: 0 0 6px rgba({RGBcolor:Accent}, .45); } *{ scrollbar-width: thin; scrollbar-color: transparent transparent; } .is-scrolling{ scrollbar-color: {color:Accent} transparent; }
+
+
+/* ---------------- PAGINAÇÃO ---------------- */
+.page-nav{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:8px;
+
+  margin:40px auto 70px!important;
+
+  font-family:"Rajdhani",sans-serif;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:1.2px;
+  text-transform:uppercase;
+
+  width:500px;
+  transform:translateX(-80px);
+}
+
+{block:if1Column}
+.page-nav{
+  width:500px;
+  transform:translateX(-80px);
+}
+{/block:if1Column}
+
+{block:if2Columns}
+.page-nav{
+  width:820px;
+  transform:translateX(-150px);
+}
+{/block:if2Columns}
+
+{block:PermalinkPage}
+.page-nav{
+  width:540px;
+  transform:translateX(0);
+}
+{/block:PermalinkPage}
+
+.page-nav a,
+.page-nav span{
+  position:relative;
+
+  min-width:38px;
+  height:39px;
+  padding:0 11px;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  background:#fff;
+  border:1px solid rgba(255,255,255,.9);
+  border-radius:12px;
+
+  box-shadow:
+    0 4px 11px rgba(0,0,0,.06),
+    0 1px 3px rgba(0,0,0,.03);
+
+  color:#929298;
+  text-decoration:none!important;
+
+  box-sizing:border-box;
+
+  transition:
+    background var(--sb-transition, .22s ease),
+    color var(--sb-transition, .22s ease),
+    box-shadow var(--sb-transition, .22s ease);
+}
+
+.page-nav a:hover{
+  background:linear-gradient(
+    145deg,
+    #ededf0,
+    #f7f7f8
+  );
+
+  color:#55555b;
+
+  box-shadow:
+    inset 3px 3px 7px rgba(0,0,0,.065),
+    inset -3px -3px 7px rgba(255,255,255,.95);
+}
+
+.page-nav .current_page{
+  background:linear-gradient(
+    145deg,
+    #ededf0,
+    #f7f7f8
+  );
+
+  color:#55555b;
+
+  box-shadow:
+    inset 3px 3px 7px rgba(0,0,0,.065),
+    inset -3px -3px 7px rgba(255,255,255,.95);
+}
+
+.page-nav .prev,
+.page-nav .next{
+  min-width:38px;
+  height:39px;
+  padding:0 10px;
+}
+
+.page-nav .next{
+  padding:0;
+}
+
+.page-nav .pgn-arrow{
+  display:block;
+  width:14px;
+  height:14px;
+
+  fill:none;
+  stroke:currentColor;
+  stroke-width:2.2;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+
+  transition:color var(--sb-transition, .22s ease);
+}
+
+.page-nav .disabled{
+  opacity:.25;
+  pointer-events:none;
+}
+
+.page-nav a:focus-visible{
+  outline:1px solid #c9c9cf;
+  outline-offset:3px;
+}
+
+/* ------- INFORMAÇÕES DA PÁGINA DE PERMALINK ------- */
+{block:PermalinkPage}
+.posts {
+    width: 500px;
+    margin: 20px auto 35px;
+
+    transform: translateX(145px);
+
+    padding: 0 !important;
+
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+
+    box-sizing: border-box;
+}
+
+.posts > .post,
+.posts > article,
+.posts > .entry-content,
+.posts > .post-content {
+
+    padding: 15px !important;
+
+    box-sizing: border-box !important;
+
+    background: linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #fdfdfd 35%,
+        #f9f9f9 70%,
+        #f5f5f5 100%
+    );
+
+    border: 1px solid rgba(130,130,130,.11);
+    border-radius: 7px;
+
+    box-shadow:
+        0 2px 6px rgba(0,0,0,.035),
+        0 1px 0 rgba(255,255,255,.95) inset;
+}
+
+.perma {
+    width: 500px;
+
+    margin: 14px auto 25px;
+    padding: 0;
+
+    box-sizing: border-box;
+
+    font-family: "Rajdhani", sans-serif;
+    font-size: 9px;
+
+    text-align: left;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    color: {color:Text};
+
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+}
+
+.perma-info {
+    width: 100%;
+
+    margin: 0 auto 18px;
+    padding: 0 2px;
+
+    box-sizing: border-box;
+
+    font-family: "Rajdhani", sans-serif;
+    font-size: 9px;
+    line-height: 1.7;
+
+    letter-spacing: .65px;
+
+    color: {color:Text};
+    opacity: .78;
+}
+
+.perma-info a {
+    color: {color:Text};
+
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: opacity .2s ease;
+}
+
+.perma-info a:hover {
+    opacity: .5;
+}
+
+.perma-info .note-total {
+    display: block;
+
+    margin-top: 8px;
+
+    font-family: "Orbitron", sans-serif;
+    font-size: 8px;
+    font-weight: 500;
+
+    letter-spacing: 1.1px;
+
+    color: #62646a;
+    opacity: 1;
+}
+
+ol.notes {
+    width: 500px;
+
+    margin: 0 auto !important;
+    padding: 5px 0 !important;
+
+    list-style: none;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+
+    font-family: "Rajdhani", sans-serif;
+    font-size: 10px;
+
+    letter-spacing: .55px;
+    line-height: 1.5;
+
+    color: {color:Text};
+
+    background: linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #fdfdfd 35%,
+        #f9f9f9 70%,
+        #f5f5f5 100%
+    );
+
+    border: 1px solid rgba(130,130,130,.11);
+    border-radius: 7px;
+
+    box-shadow:
+        0 2px 6px rgba(0,0,0,.035),
+        0 1px 0 rgba(255,255,255,.95) inset;
+}
+
+ol.notes li.note {
+    display: block;
+
+    width: 100%;
+
+    margin: 0 !important;
+    padding: 8px 13px;
+
+    box-sizing: border-box;
+
+    border-bottom: 1px solid rgba(115,115,115,.09);
+
+    background: transparent;
+
+    transition:
+        background .2s ease,
+        opacity .2s ease;
+}
+
+ol.notes li.note:last-child {
+    border-bottom: 0;
+}
+
+ol.notes li.note:hover {
+    background: rgba(120,120,120,.035);
+    opacity: .8;
+}
+
+ol.notes li.note img.avatar {
+    display: none !important;
+}
+
+ol.notes li a {
+    color: {color:Text};
+
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: opacity .2s ease;
+}
+
+ol.notes li a:hover {
+    opacity: .5;
+}
+
+ol.notes li.note:before,
+ol.notes li.like:before,
+ol.notes li.reblog:before,
+ol.notes li.original_post:before,
+ol.notes li.reply:before {
+    content: none !important;
+    display: none !important;
+}
+
+.more_notes_link,
+.notes .more_notes_link,
+ol.notes .more_notes_link {
+
+    display: block !important;
+
+    width: 100%;
+
+    margin: 0 !important;
+    padding: 11px 13px !important;
+
+    box-sizing: border-box;
+
+    text-align: center;
+
+    font-family: "Orbitron", sans-serif;
+    font-size: 7px;
+    font-weight: 500;
+
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    color: {color:Text} !important;
+
+    background: linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #fafafa 55%,
+        #f1f1f1 100%
+    );
+
+    border: 0 !important;
+    border-top: 1px solid rgba(115,115,115,.10) !important;
+
+    text-decoration: none !important;
+
+    transition:
+        background .2s ease,
+        color .2s ease;
+}
+
+.more_notes_link:hover {
+    background: linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #f6f6f6 55%,
+        #ececec 100%
+    );
+
+    color: #414348 !important;
+    opacity: 1;
+}
+
+.perma,
+ol.notes {
+    width: 500px !important;
+
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+{block:if1Column}
+
+.posts {
+    width: 370px;
+}
+
+.perma,
+.perma-info,
+ol.notes {
+    width: 370px !important;
+}
+
+.more_notes_link,
+.notes .more_notes_link,
+ol.notes .more_notes_link {
+    width: 100% !important;
+}
+
+{/block:if1Column}
+
+@media(max-width: 540px) {
+
+    .posts,
+    .perma,
+    .perma-info,
+    ol.notes {
+        width: min(370px, calc(100vw - 30px)) !important;
+    }
+
+    .posts > .post,
+    .posts > article,
+    .posts > .entry-content,
+    .posts > .post-content {
+        width: 100%;
+    }
+
+    .more_notes_link,
+    .notes .more_notes_link,
+    ol.notes .more_notes_link {
+        width: 100% !important;
+    }
+
+}
+
+{/block:PermalinkPage}
+
+
+/* ÁUDIOS */
+.album{ margin-left: 20px; }
+.player{ opacity:1; pointer-events:auto; margin:0; }
+.art, .track{ display:none; }
+
+.ask-wrap {
+  margin-bottom: 16px;
+}
+
+.asker {
+  margin: 0 0 7px 3px;
+
+  font-family: "Rajdhani", sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+
+  color: {color:text};
+}
+
+.asker a {
+  color: {color:links};
+  font-weight: 700;
+  text-decoration: none;
+
+  transition: color .15s ease, opacity .15s ease;
+}
+
+.asker a:hover {
+  color: {color:links hover};
+  opacity: .8;
+}
+
+.bubble {
+  position: relative;
+  display: inline-block;
+
+  max-width: 92%;
+  padding: 11px 14px;
+
+  border: none;
+  border-radius: 10px;
+
+  font-family: inherit;
+  font-size: 11px;
+  line-height: 1.55;
+
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+
+  background: #f5f5f6;
+
+  box-shadow:
+    inset 2px 2px 5px rgba(0, 0, 0, .075),
+    inset -2px -2px 5px rgba(255, 255, 255, .95);
+
+  transition:
+    background .2s ease,
+    box-shadow .2s ease;
+}
+
+.ask {
+  background: #f5f5f6;
+  color: {color:Ask Text};
+  border: none;
+}
+
+.answer {
+  margin-top: 9px;
+  text-align: right;
+}
+
+.answer .bubble {
+  background: #f1f1f3;
+  color: {color:Answer Text};
+  border: none;
+
+  box-shadow:
+    inset 2px 2px 5px rgba(0, 0, 0, .075),
+    inset -2px -2px 5px rgba(255, 255, 255, .95);
+}
+
+.answer img {
+  display: block;
+  width: 100%;
+  height: auto;
+
+  margin-top: 10px;
+  border-radius: 8px;
+}
+
+.bubble a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  opacity: .85;
+
+  transition: opacity .15s ease;
+}
+
+.bubble a:hover {
+  opacity: 1;
+}
+
+/* CITAÇÃO */
+.quote{
+  text-align:justify;
+  line-height:15px;
+  margin-bottom:-5px;
+  margin-top:0px;
+  margin-left:0px;
+  margin-right:0px;
+  padding:20px;
+}
+.quote:first-letter{ text-transform:uppercase; }
+.sourceqt{
+  margin-top:0px;
+  margin-left:20px;
+  margin-right:20px;
+  margin-bottom:20px;
+  color:{color:links};
+  width:auto;
+  text-align:justify;
+  text-transform:normal;
+  font-weight:bold;
+}
+.sourceqt:before{
+  float:left;
+  margin-top:0px;
+  margin-left:2px;
+  margin-right:5px;
+  color:{color:accent};
+  content:"━";
+}
+
+
+/* CHAT */
+.chatitle{
+  margin-top:20px;
+  margin-bottom:-11px;
+  margin-left:20px;
+  margin-right:20px;
+  width:auto;
+  color:{color:accent};
+  font-size:9px;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  text-align:center;
+  font-weight:bold;
+  border-bottom:1px solid #eee;
+  z-index:9999999999;
+}
+.chat ul{
+  margin-top:-1px;
+  margin-bottom:10px;
+  margin-left:41px;
+  margin-right:10px;
+  padding:10px;
+}
+.chat li{
+  padding:10px;
+  list-style-type:none;
+}
+span.chats{
+  color:{color:text};
+  font-size:9px;
+  font-weight:bold;
+  text-transform:uppercase;
+  letter-spacing:.1em;
+}
+.chat li:nth-child(odd){
+  border-left:1px solid #eee;
+  border-bottom:1px solid #eee;
+}
+.chat li:nth-child(even){
+  border-right:1px solid #eee;
+  border-bottom:1px solid #eee;
+}
+
+
+/* LINKS */
+.host{ margin-top:5px; margin-bottom:20px; }
+.host a{
+  background:#fff;
+  margin-top:20px;
+  text-transform:uppercase;
+  font-size:8px;
+  text-align:left;
+  padding:3px 10px 3px 10px;
+  border-bottom-right-radius:5px;
+  border-top-right-radius:5px;
+  border:1px solid #eee;
+}
+.host:before{
+  float:left;
+  margin-top:-1px;
+  margin-left:20px;
+  margin-right:-1px;
+  margin-bottom:15px;
+  background:#fff;
+  font-family:'FontAwesome';
+  content:"\f1d8";
+  color:{color:accent};
+  font-size:9px;
+  padding:0px 5px 1px 5px;
+  border-bottom-left-radius:5px;
+  border-top-left-radius:5px;
+  border:1px solid #eee;
+}
+.link-dsc{
+  margin-top:5px;
+  margin-left:20px;
+  margin-right:20px;
+  margin-bottom:15px;
+  padding-top:10px;
+  border-top:1px solid #eee;
+}
+
+
+/* ---------------- DETALHES NPF — IMPORTANTE! ---------------- */
+.caption,
+.caption p{
+  margin-top:0px !important;
+  line-height:1.3 !important;
+}
+
+p > a.tumblr_blog{ display:none !important; }
+p > a.tumblr_blog::after{ content:none !important; }
+p:has(> a.tumblr_blog){ display:none !important; }
+a.tumblr_blog{ display:none !important; }
+
+
+.caption p:has(> a[href^="https://64.media.tumblr.com/"]),
+.caption p:has(> a[href^="https://va.media.tumblr.com/"]),
+.caption p:has(> a[href*="media.tumblr.com/"]) {
+  display:none !important;
+}
+
+.caption a[href^="https://64.media.tumblr.com/"],
+.caption a[href^="https://va.media.tumblr.com/"],
+.caption a[href*="media.tumblr.com/"]{
+  font-size:0 !important;
+  line-height:0 !important;
+  opacity:0 !important;
+  display:block !important;
+  height:0 !important;
+  overflow:hidden !important;
+  pointer-events:none !important;
+}
+
+.posts.has-npf-media .reblog-header,
+.posts.has-npf-media .reblog-list-header,
+.posts.has-npf-media .tmblr-attribution,
+.posts.has-npf-media .npf_username,
+.posts.has-npf-media .npf_blog,
+.posts.has-npf-media header,
+.posts.has-npf-media .reblogger,
+.posts.has-npf-media .reblog-from,
+.posts.has-npf-media .reblog_from{
+  display:none !important;
+}
+
+.posts a::before,
+.posts a::after,
+.caption a::before,
+.caption a::after{
+  content:"" !important;
+}
+
+/* ---------------- TOOLTIP + VOLTAR AO TOPO ---------------- */
+#s-m-t-tooltip {
+  position: absolute !important;
+
+  max-width: 175px !important;
+  padding: 5px 8px !important;
+  margin-top: 11px !important;
+
+  box-sizing: border-box !important;
+
+  background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #fdfdfd 35%,
+    #f9f9f9 70%,
+    #f2f2f2 100%
+  ) !important;
+
+  border: 1px solid rgba(255,255,255,.95) !important;
+  border-radius: 6px !important;
+
+  font-family: "Rajdhani", sans-serif !important;
+  font-size: 8px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: .55px !important;
+  line-height: 1.3 !important;
+
+  color: #73767d !important;
+
+  z-index: 9999999999 !important;
+  pointer-events: none !important;
+
+  opacity: 0;
+  transform: translateY(3px);
+
+  transition:
+    opacity .16s ease,
+    transform .2s ease,
+    box-shadow .2s ease;
+
+  box-shadow:
+    0 2px 5px rgba(35,35,45,.045),
+    0 4px 10px rgba(35,35,45,.07),
+    inset 0 1px 0 rgba(255,255,255,.95);
+}
+
+/* VISIBLE TOOLTIP */
+
+#s-m-t-tooltip[style*="display: block"],
+#s-m-t-tooltip:not([style*="display: none"]) {
+  opacity: 1;
+  transform: translateY(0);
+
+  box-shadow:
+    0 3px 7px rgba(35,35,45,.055),
+    0 5px 12px rgba(35,35,45,.085),
+    inset 0 1px 0 rgba(255,255,255,.95);
+}
+
+.posts.has-npf-media .post-top{
+  display:none !important;
+}
+
+.posts .media-wrap{
+  position:relative;
+  overflow:hidden;
+}
+
+{block:IndexPage}
+.posts { opacity: 1; z-index: 1; }
+{/block:IndexPage}
+
+.posts.has-npf-media .post-footer{ display:none !important; }
+.posts.has-npf-media .reblog-header::after,
+.posts.has-npf-media .reblog-header a::after,
+.posts.has-npf-media a.tumblr_blog::after{
+  content:none !important;
+  display:none !important;
+}
+
+.post-footer{
+  line-height:1 !important;
+}
+
+.post-footer svg,
+.post-footer a svg,
+.post-footer .pf-btn svg{
+  width:12px !important;
+  height:12px !important;
+  min-width:12px !important;
+  min-height:12px !important;
+  max-width:12px !important;
+  max-height:12px !important;
+  display:block !important;
+  flex:0 0 12px !important;
+}
+
+.posts > svg,
+.posts .post-footer + svg{
+  width:12px !important;
+  height:12px !important;
+  max-width:12px !important;
+  max-height:12px !important;
+}
+
+.posts img{ display:block; width:100%; height:auto; }
+/* DIVERSOS / IMPORTANTE! NÃO APAGAR! */
+
+.photoset-static{
+  display:flex;
+  flex-direction:column;
+  gap:1px;
+}
+
+.photoset-item{
+  display:block;
+}
+
+{block:IndexPage}
+#posts{
+  position:relative;
+}
+
+.posts{
+  box-sizing:border-box;
+}
+
+.posts:not(.is-ready){
+  opacity:0;
+  pointer-events:none;
+}
+{/block:IndexPage}
+
+#ltop {
+    position: fixed;
+    right: 28px;
+    bottom: 28px;
+    z-index: 10000;
+
+    width: 43px;
+    height: 48px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #fdfdfd 35%,
+        #f9f9f9 70%,
+        #f5f5f5 100%
+    );
+
+    color: #777980;
+
+    border: 1px solid rgba(130,130,130,.12);
+    border-radius: 8px;
+
+    text-decoration: none;
+
+    box-shadow:
+        0 2px 6px rgba(0,0,0,.045),
+        0 1px 0 rgba(255,255,255,.95) inset,
+        inset 0 -1px 2px rgba(0,0,0,.025);
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transform: translateY(10px);
+
+    transition:
+        opacity .3s ease,
+        visibility .3s ease,
+        transform .35s cubic-bezier(.2,.8,.2,1),
+        background .25s ease,
+        border-color .25s ease,
+        box-shadow .25s ease,
+        color .25s ease;
+}
+
+#ltop.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+#ltop:hover {
+    background: linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #f6f6f6 55%,
+        #ececec 100%
+    );
+
+    color: #414348;
+    border-color: rgba(100,100,100,.19);
+
+    box-shadow:
+        0 4px 10px rgba(0,0,0,.055),
+        0 1px 0 rgba(255,255,255,.95) inset,
+        inset 0 -1px 2px rgba(0,0,0,.035);
+}
+
+#ltop .top-icon {
+    width: 23px;
+    height: 23px;
+
+    display: grid;
+    place-items: center;
+
+    border: 1px solid rgba(115,115,115,.13);
+    border-radius: 50%;
+
+    background: linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #fafafa 55%,
+        #f1f1f1 100%
+    );
+
+    transition:
+        border-color .25s ease,
+        background .25s ease,
+        transform .3s cubic-bezier(.2,.8,.2,1);
+}
+
+#ltop:hover .top-icon {
+    background: linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #f6f6f6 55%,
+        #ececec 100%
+    );
+
+    border-color: rgba(100,100,100,.20);
+    transform: translateY(-2px);
+}
+
+#ltop svg {
+    display: block;
+
+    width: 12px;
+    height: 12px;
+
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    fill: none;
+}
+
+#ltop .top-label {
+    color: #92949a;
+
+    font-family: "Orbitron", sans-serif;
+    font-size: 6px;
+    font-weight: 500;
+    letter-spacing: .8px;
+    line-height: 1;
+
+    transition: color .25s ease;
+}
+
+#ltop:hover .top-label {
+    color: #505157;
+}
+
+/* ACCESSIBILITY */
+
+#ltop:focus-visible {
+    outline: 1px solid #92959a;
+    outline-offset: 3px;
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+    #ltop {
+        right: 17px;
+        bottom: 18px;
+    }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Rajdhani:wght@500;600;700&display=swap');
+
+#custom-sidebar {
+    --ink: #414348;
+    --mid: #777980;
+    --muted: #85888c;
+    --pale: #b5b6ba;
+    --line: rgba(115,115,115,.11);
+
+    --surface: linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #fdfdfd 35%,
+        #f9f9f9 70%,
+        #f5f5f5 100%
+    );
+
+    --button: linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #fafafa 55%,
+        #f1f1f1 100%
+    );
+
+    --button-hover: linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #f6f6f6 55%,
+        #ececec 100%
+    );
+
+    position: fixed;
+    top: 96px;
+    left: 50%;
+
+    {block:ifnot1column}
+    margin-left: -520px;
+    {/block:ifnot1column}
+
+    {block:if1column}
+    margin-left: -350px;
+    {/block:if1column}
+
+    width: 250px;
+    z-index: 9999;
+
+    color: var(--ink);
+    font-family: "Rajdhani", sans-serif;
+    font-size: 10px;
+}
+
+#custom-sidebar *,
+#custom-sidebar *::before,
+#custom-sidebar *::after {
+    box-sizing: border-box;
+}
+
+#custom-sidebar a {
+    color: inherit;
+    text-decoration: none;
+}
+
+#custom-sidebar button,
+#custom-sidebar input {
+    font: inherit;
+    color: inherit;
+}
+
+#custom-sidebar .sb-box {
+    position: relative;
+    width: 100%;
+    margin: 0 0 9px;
+    border: px solid rgba(130,130,130,.10);
+    border-radius: 6px;
+    background: var(--surface);
+
+    box-shadow:
+        0 2px 5px rgba(0,0,0,.035),
+        0 1px 0 rgba(255,255,255,.9) inset;
+
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+}
+
+#custom-sidebar .sb-profile {
+    padding: 13px 13px 10px;
+    overflow: hidden;
+}
+
+#custom-sidebar .sb-profile-main {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 0;
+}
+
+#custom-sidebar .sb-avatar-wrap {
+    position: relative;
+    flex: 0 0 55px;
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+}
+
+#custom-sidebar .sb-avatar-wrap::before {
+    content: "";
+    position: absolute;
+    inset: 1px;
+    border-radius: 50%;
+
+    background: conic-gradient(
+        from 0deg,
+        #dedede,
+        #ffffff 18%,
+        #c9c9c9 34%,
+        #ffffff 49%,
+        #d0d0d0 65%,
+        #ffffff 82%,
+        #dedede
+    );
+
+    animation: sb-avatar-rotate 4s linear infinite;
+}
+
+#custom-sidebar .sb-avatar-wrap::after {
+    content: "";
+    position: absolute;
+    inset: 4px;
+    border: 1px solid rgba(255,255,255,.95);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+#custom-sidebar .sb-avatar {
+    position: relative;
+    z-index: 2;
+
+    display: block;
+    width: 47px;
+    height: 47px;
+
+    object-fit: cover;
+    border-radius: 50%;
+    padding: 1px;
+
+    background: #fff;
+    border: 1px solid rgba(255,255,255,.95);
+
+    box-shadow:
+        0 1px 3px rgba(0,0,0,.09);
+
+    transition: none;
+}
+
+@keyframes sb-avatar-rotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+#custom-sidebar .sb-avatar-status {
+    position: absolute;
+    z-index: 4;
+    right: 2px;
+    bottom: 3px;
+
+    width: 8px;
+    height: 8px;
+
+    border: 2px solid #fff;
+    border-radius: 50%;
+    background: #9eaa9c;
+
+    box-shadow: 0 0 0 2px rgba(158,170,156,.09);
+}
+
+#custom-sidebar .sb-profile-info {
+    flex: 1;
+    min-width: 0;
+}
+
+#custom-sidebar .sb-name {
+    overflow: hidden;
+    margin-bottom: 5px;
+
+    color: #36373c;
+    font-family: "Rajdhani", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: .4px;
+    line-height: 1;
+
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+#custom-sidebar .sb-description {
+    overflow: hidden;
+
+    color: #85888c;
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 8px;
+    line-height: 1.55;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+#custom-sidebar .sb-profile-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-top: 12px;
+    padding-top: 9px;
+
+    border-top: 1px solid rgba(115,115,115,.10);
+}
+
+#custom-sidebar .sb-profile-footer-label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    color: #85888c;
+    font-family: "Orbitron", sans-serif;
+    font-size: 6px;
+    letter-spacing: .65px;
+}
+
+#custom-sidebar .sb-live-indicator {
+    position: relative;
+    top: -.5px;
+
+    width: 5px;
+    height: 5px;
+    flex: 0 0 5px;
+
+    border-radius: 50%;
+    background: #9eaa9c;
+
+    box-shadow: 0 0 0 3px rgba(158,170,156,.10);
+}
+
+#custom-sidebar .sb-profile-online {
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+
+    color: #85888c;
+    font-family: "Orbitron", sans-serif;
+    font-size: 6px;
+    letter-spacing: .5px;
+}
+
+#custom-sidebar .sb-profile-online strong {
+    color: #505157;
+    font-size: 10px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* =====================================================
+   NAVIGATION — SINGLE ROW
+===================================================== */
+
+#custom-sidebar .sb-navigation {
+    padding: 11px 10px 10px;
+    overflow: visible;
+}
+
+#custom-sidebar .sb-nav-heading {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin: 0 1px 10px;
+
+    color: #85888c;
+    font-family: "Orbitron", sans-serif;
+    font-size: 7px;
+    font-weight: 500;
+    letter-spacing: .8px;
+}
+
+#custom-sidebar .sb-nav-heading-line {
+    flex: 1;
+    height: 1px;
+    background: rgba(115,115,115,.12);
+}
+
+#custom-sidebar .sb-nav-row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 5px;
+}
+
+#custom-sidebar .sb-nav-link {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+
+    min-width: 0;
+    height: 43px;
+    padding: 5px 2px;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(115,115,115,.10);
+    border-radius: 6px;
+
+    background: var(--button);
+
+    color: #686b70;
+    text-align: center;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 1px 2px rgba(0,0,0,.035),
+        0 1px 0 rgba(255,255,255,.95) inset;
+
+    transition:
+        background .22s ease,
+        border-color .22s ease,
+        color .22s ease;
+}
+
+#custom-sidebar .sb-nav-link:hover {
+    background: var(--button-hover);
+    border-color: rgba(100,100,100,.19);
+    color: #35373b;
+}
+
+#custom-sidebar .sb-nav-number {
+    color: #a5a7ab;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 6px;
+    line-height: 1;
+}
+
+#custom-sidebar .sb-nav-label {
+    display: block;
+    width: 100%;
+    min-width: 0;
+
+    overflow: hidden;
+
+    color: inherit;
+    font-family: "Rajdhani", sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 1;
+
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+#custom-sidebar .sb-nav-arrow {
+    display: none;
+}
+
+#custom-sidebar .sb-music {
+    z-index: 20;
+    padding: 10px 11px;
+    overflow: visible;
+}
+
+#custom-sidebar .sb-player-row {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    min-width: 0;
+    min-height: 33px;
+}
+
+#custom-sidebar .sb-player-art {
+    display: flex;
+    flex: 0 0 30px;
+
+    width: 30px;
+    height: 30px;
+
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(115,115,115,.11);
+    border-radius: 7px;
+
+    background: var(--button);
+
+    box-shadow:
+        0 1px 2px rgba(0,0,0,.035),
+        0 1px 0 rgba(255,255,255,.95) inset;
+}
+
+#custom-sidebar .sb-wave {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+
+    width: 17px;
+    height: 17px;
+}
+
+#custom-sidebar .sb-wave i {
+    display: block;
+
+    width: 2px;
+    height: 5px;
+
+    border-radius: 3px;
+    background: #a2a3a8;
+
+    transform-origin: center;
+}
+
+#custom-sidebar .sb-wave i:nth-child(2),
+#custom-sidebar .sb-wave i:nth-child(4) {
+    height: 10px;
+}
+
+#custom-sidebar .sb-wave i:nth-child(3) {
+    height: 14px;
+}
+
+#custom-sidebar .sb-music.is-playing .sb-wave i {
+    animation: sb-wave-motion .8s ease-in-out infinite alternate;
+    background: #73757c;
+}
+
+#custom-sidebar .sb-music.is-playing .sb-wave i:nth-child(2) {
+    animation-delay: .18s;
+}
+
+#custom-sidebar .sb-music.is-playing .sb-wave i:nth-child(3) {
+    animation-delay: .35s;
+}
+
+#custom-sidebar .sb-music.is-playing .sb-wave i:nth-child(4) {
+    animation-delay: .12s;
+}
+
+#custom-sidebar .sb-music.is-playing .sb-wave i:nth-child(5) {
+    animation-delay: .28s;
+}
+
+@keyframes sb-wave-motion {
+    from { transform: scaleY(.4); }
+    to { transform: scaleY(1); }
+}
+
+#custom-sidebar .sb-track-copy {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+#custom-sidebar #sbTrackName {
+    overflow: hidden;
+
+    color: #414348;
+    font-family: "Rajdhani", sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.2;
+
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+#custom-sidebar #sbTrackArtist {
+    overflow: hidden;
+    margin-top: 3px;
+
+    color: #85888c;
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 7px;
+    line-height: 1.2;
+
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+/* PLAYER BUTTONS */
+
+#custom-sidebar .sb-player-actions {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 5px;
+}
+
+#custom-sidebar .sb-player-button {
+    display: grid;
+    flex: 0 0 24px;
+
+    width: 24px;
+    height: 24px;
+
+    place-items: center;
+    padding: 0;
+
+    border: 1px solid rgba(115,115,115,.12);
+    border-radius: 50%;
+
+    background: var(--button);
+    color: #686b70;
+
+    box-shadow:
+        0 1px 2px rgba(0,0,0,.035),
+        0 1px 0 rgba(255,255,255,.95) inset;
+
+    cursor: pointer;
+
+    transition:
+        background .2s ease,
+        border-color .2s ease,
+        color .2s ease;
+}
+
+#custom-sidebar .sb-player-button:hover {
+    background: var(--button-hover);
+    border-color: rgba(100,100,100,.20);
+    color: #34363b;
+}
+
+#custom-sidebar .sb-player-button:disabled {
+    opacity: .35;
+    cursor: default;
+}
+
+#custom-sidebar .sb-player-button svg {
+    display: block;
+    width: 12px;
+    height: 12px;
+}
+
+#custom-sidebar .sb-main-control svg {
+    transform: translateX(.35px);
+}
+
+#custom-sidebar .sb-playlist-wrap {
+    position: relative;
+
+    display: grid;
+    flex: 0 0 24px;
+
+    width: 24px;
+    height: 24px;
+
+    place-items: center;
+}
+
+#custom-sidebar .sb-list-control svg {
+    transition: transform .25s ease;
+}
+
+#custom-sidebar .sb-list-control[aria-expanded="true"] svg {
+    transform: rotate(180deg);
+}
+
+#custom-sidebar #sbPlaylist {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: -5px;
+    z-index: 10020;
+
+    display: none;
+
+    width: 218px;
+    max-height: 220px;
+
+    overflow-y: auto;
+
+    padding: 12px 11px 9px;
+
+    border: 1px solid rgba(130,130,130,.12);
+    border-radius: 7px;
+
+    background: var(--surface);
+
+    box-shadow:
+        0 12px 32px rgba(0,0,0,.085),
+        0 1px 0 rgba(255,255,255,.95) inset;
+
+    animation: sb-panel-in .2s ease both;
+}
+
+#custom-sidebar #sbPlaylist.is-open {
+    display: block;
+}
+
+@keyframes sb-panel-in {
+    from {
+        opacity: 0;
+        transform: translateY(-4px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#custom-sidebar .sb-playlist-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 1px 3px 10px;
+
+    border-bottom: 1px solid rgba(115,115,115,.11);
+}
+
+#custom-sidebar .sb-playlist-heading > div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+#custom-sidebar .sb-playlist-kicker {
+    color: #999ba0;
+    font-family: "Orbitron", sans-serif;
+    font-size: 6px;
+    letter-spacing: .7px;
+}
+
+#custom-sidebar .sb-playlist-title {
+    color: #414348;
+    font-family: "Rajdhani", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+#custom-sidebar #sbPlaylistCount {
+    color: #999ba0;
+    font-family: "Orbitron", sans-serif;
+    font-size: 8px;
+}
+
+#custom-sidebar #sbPlaylistItems {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding-top: 7px;
+}
+
+#custom-sidebar .sb-playlist-item {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    width: 100%;
+    min-width: 0;
+
+    padding: 8px 6px;
+
+    border: 0;
+    border-radius: 5px;
+
+    background: transparent;
+    color: #85888c;
+
+    text-align: left;
+    cursor: pointer;
+
+    transition:
+        background .2s ease,
+        color .2s ease;
+}
+
+#custom-sidebar .sb-playlist-item:hover,
+#custom-sidebar .sb-playlist-item.is-active {
+    background: rgba(120,120,120,.07);
+    color: #36373c;
+}
+
+#custom-sidebar .sb-playlist-index {
+    flex: 0 0 18px;
+
+    color: #a5a7ab;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 7px;
+}
+
+#custom-sidebar .sb-playlist-track-title {
+    flex: 1;
+    min-width: 0;
+
+    overflow: hidden;
+
+    font-family: "Rajdhani", sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+#custom-sidebar .sb-playlist-item-arrow {
+    color: #a5a7ab;
+    font-size: 8px;
+    opacity: 0;
+
+    transition: opacity .2s ease;
+}
+
+#custom-sidebar .sb-playlist-item:hover .sb-playlist-item-arrow {
+    opacity: 1;
+}
+
+#custom-sidebar .sb-playlist-controls {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+
+    margin-top: 7px;
+    padding: 9px 3px 1px;
+
+    border-top: 1px solid rgba(115,115,115,.11);
+}
+
+#custom-sidebar .sb-playlist-controls button {
+    padding: 0;
+
+    border: 0;
+    background: transparent;
+
+    color: #85888c;
+    font-family: "Orbitron", sans-serif;
+    font-size: 6px;
+    letter-spacing: .45px;
+
+    cursor: pointer;
+    transition: color .2s ease;
+}
+
+#custom-sidebar .sb-playlist-controls button:hover {
+    color: #36373c;
+}
+
+#custom-sidebar .sb-search {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    padding: 10px 12px;
+
+    background: var(--surface);
+    border: px solid rgba(130,130,130,.10);
+    border-radius: 6px;
+
+    box-shadow:
+        0 2px 5px rgba(0,0,0,.035),
+        0 1px 0 rgba(255,255,255,.9) inset;
+
+    transition: border-color .2s ease;
+}
+
+#custom-sidebar .sb-search:focus-within {
+    border-color: rgba(100,100,100,.20);
+}
+
+#custom-sidebar .sb-search-symbol {
+    color: #85888c;
+    font-size: 16px;
+    line-height: 1;
+}
+
+#custom-sidebar .sb-search input {
+    flex: 1;
+    min-width: 0;
+
+    padding: 0;
+
+    border: 0;
+    outline: 0;
+
+    background: transparent;
+    box-shadow: none;
+
+    color: #414348;
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 8px;
+}
+
+#custom-sidebar .sb-search input::placeholder {
+    color: #999ba0;
+}
+
+#custom-sidebar .sb-search-enter {
+    color: #a5a7ab;
+    font-family: "Rajdhani", sans-serif;
+    font-size: 10px;
+}
+
+#custom-sidebar a:focus-visible,
+#custom-sidebar button:focus-visible,
+#custom-sidebar input:focus-visible,
+.sb-ask-window button:focus-visible {
+    outline: 1px solid #92959a;
+    outline-offset: 3px;
+}
+
+.sb-ask-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 100000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background: rgba(35,35,40,.22);
+
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(7px);
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition:
+        opacity .25s ease,
+        visibility .25s ease;
+}
+
+.sb-ask-overlay.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.sb-ask-window {
+    position: relative;
+
+    width: min(470px,100%);
+    max-height: 88vh;
+
+    overflow-y: auto;
+
+    padding: 20px 23px 15px;
+
+    border: 1px solid rgba(130,130,130,.13);
+    border-radius: 7px;
+
+    background: linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #fdfdfd 35%,
+        #f9f9f9 70%,
+        #f5f5f5 100%
+    );
+
+    box-shadow:
+        0 20px 65px rgba(0,0,0,.12),
+        0 1px 0 rgba(255,255,255,.95) inset;
+
+    transform: translateY(9px);
+    transition: transform .28s cubic-bezier(.2,.7,.2,1);
+}
+
+.sb-ask-overlay.is-open .sb-ask-window {
+    transform: translateY(0);
+}
+
+.sb-ask-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding-bottom: 12px;
+
+    border-bottom: 1px solid rgba(115,115,115,.11);
+}
+
+.sb-ask-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #64676c;
+    font-family: "Orbitron", sans-serif;
+    font-size: 7px;
+    letter-spacing: .65px;
+}
+
+.sb-ask-brand i {
+    color: #a1a3a7;
+    font-style: normal;
+}
+
+.sb-ask-window-mark {
+    color: #999ba0;
+    font-size: 15px;
+}
+
+.sb-ask-close {
+    display: grid;
+
+    width: 25px;
+    height: 25px;
+
+    place-items: center;
+    padding: 0;
+
+    border: 1px solid rgba(115,115,115,.12);
+    border-radius: 50%;
+
+    background: var(--button);
+    color: #777980;
+
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1;
+
+    cursor: pointer;
+
+    transition:
+        background .2s ease,
+        color .2s ease,
+        border-color .2s ease;
+}
+
+.sb-ask-close:hover {
+    background: var(--button-hover);
+    color: #34363b;
+    border-color: rgba(100,100,100,.20);
+}
+
+.sb-ask-heading {
+    padding: 20px 0 17px;
+}
+
+.sb-ask-eyebrow {
+    color: #999ba0;
+    font-family: "Orbitron", sans-serif;
+    font-size: 6px;
+    letter-spacing: 1px;
+}
+
+.sb-ask-heading h2 {
+    margin: 9px 0 5px;
+
+    color: #414348;
+    font-family: "Rajdhani", sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: .2px;
+    line-height: 1;
+}
+
+.sb-ask-heading h2 span {
+    color: #a3a6a0;
+}
+
+.sb-ask-heading p {
+    margin: 0;
+
+    color: #85888c;
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 9px;
+    line-height: 1.65;
+}
+
+.sb-ask-divider {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+    padding: 9px 0;
+
+    border-top: 1px solid rgba(115,115,115,.11);
+    border-bottom: 1px solid rgba(115,115,115,.11);
+
+    color: #85888c;
+    font-family: "Orbitron", sans-serif;
+    font-size: 6px;
+    letter-spacing: .65px;
+}
+
+.sb-ask-iframe {
+    display: block;
+
+    width: 100%;
+    height: 192px;
+
+    margin: 12px 0 9px;
+
+    border: 0;
+    background: transparent;
+}
+
+.sb-ask-disabled {
+    padding: 30px 5px;
+
+    color: #85888c;
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 9px;
+
+    text-align: center;
+}
+
+.sb-ask-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+    padding-top: 11px;
+
+    border-top: 1px solid rgba(115,115,115,.11);
+
+    color: #999ba0;
+    font-family: "Orbitron", sans-serif;
+    font-size: 6px;
+    letter-spacing: .55px;
+}
+
+body.sb-ask-active {
+    overflow: hidden;
+}
+
+@media(max-width:600px) {
+    .sb-ask-overlay {
+        padding: 12px;
+    }
+
+    .sb-ask-window {
+        width: 100%;
+        max-height: 92vh;
+        padding: 17px 17px 13px;
+    }
+
+    .sb-ask-heading h2 {
+        font-size: 29px;
+    }
+
+    .sb-ask-iframe {
+        height: 245px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    #custom-sidebar *,
+    #custom-sidebar *::before,
+    #custom-sidebar *::after,
+    .sb-ask-overlay,
+    .sb-ask-window {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}
+</style>
+
+<!-- // PHOTOSETS + DESIGN DE GRID // -->
+<link href="https://static.tumblr.com/qudkd6d/OcDnl99gb/style.css" rel="stylesheet" type="text/css"/>
+
+</head>
+<body>
+
+<a href="#" id="ltop" aria-label="Back to top">
+
+  <svg xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 24 24"
+       aria-hidden="true">
+    <path d="M12 19V5"></path>
+    <path d="M6.5 11L12 5.5L17.5 11"></path>
+  </svg>
+
+  <span class="top-label">TOP</span>
+
+</a>
+
+<div class="entry">
+
+<div id="custom-sidebar">
+
+    <section class="sb-box sb-profile">
+
+        <div class="sb-profile-main">
+
+            <div class="sb-avatar-wrap">
+
+                <img
+                    class="sb-avatar"
+                    src="{image:Icon}"
+                    alt="{Name}"
+                >
+
+                <span class="sb-avatar-status"></span>
+
+            </div>
+
+            <div class="sb-profile-info">
+
+                <div class="sb-name">{Name}</div>
+
+                <div class="sb-description">
+                    {Description}
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="sb-profile-footer">
+
+            <span class="sb-profile-footer-label">
+                <i class="sb-live-indicator"></i>
+                <span>PERSONAL COLLECTION</span>
+            </span>
+
+            <span class="sb-profile-online">
+                <strong id="sbOnlineCount">42</strong>
+                <span>ONLINE</span>
+            </span>
+
+        </div>
+
+    </section>
+
+<nav class="sb-box sb-navigation"
+     aria-label="Main navigation">
+
+    <div class="sb-nav-heading">
+        <span>EXPLORE</span>
+        <span class="sb-nav-heading-line"></span>
+        <span>01 — 04</span>
+    </div>
+
+    <div class="sb-nav-row">
+
+        {block:IfLink1Title}
+        <a class="sb-nav-link"
+           href="{text:Link 1}">
+            <span class="sb-nav-number">01</span>
+            <span class="sb-nav-label">{text:Link 1 Title}</span>
+        </a>
+        {/block:IfLink1Title}
+
+        <button
+            class="sb-nav-link sb-sms-trigger"
+            type="button"
+            id="sbAskOpen"
+            aria-haspopup="dialog"
+            aria-expanded="false">
+            <span class="sb-nav-number">02</span>
+            <span class="sb-nav-label">{text:Link 2 Title}</span>
+        </button>
+
+        {block:IfLink3Title}
+        <a class="sb-nav-link"
+           href="{text:Link 3}">
+            <span class="sb-nav-number">03</span>
+            <span class="sb-nav-label">{text:Link 3 Title}</span>
+        </a>
+        {/block:IfLink3Title}
+
+        {block:IfLink4Title}
+        <a class="sb-nav-link"
+           href="{text:Link 4}">
+            <span class="sb-nav-number">04</span>
+            <span class="sb-nav-label">{text:Link 4 Title}</span>
+        </a>
+        {/block:IfLink4Title}
+
+    </div>
+
+</nav>
+
+    {block:ifshowmusicplayer}
+
+    <section class="sb-box sb-music"
+             id="sbMusicPlayer">
+
+        <div class="sb-player-row">
+
+            <div class="sb-player-art"
+                 aria-hidden="true">
+
+                <span class="sb-wave">
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                </span>
+
+            </div>
+
+            <div class="sb-track-copy">
+
+                <div id="sbTrackName">
+                    Select a track
+                </div>
+
+                <div id="sbTrackArtist">
+                    Your playlist
+                </div>
+
+            </div>
+
+            <div class="sb-player-actions">
+
+                <button
+                    class="sb-player-button sb-main-control"
+                    id="sbPlayPause"
+                    type="button"
+                    aria-label="Play"
+                    title="Play">
+
+                    <svg viewBox="0 0 16 16"
+                         aria-hidden="true">
+
+                        <path
+                            d="M5 3.5L12 8L5 12.5Z"
+                            fill="currentColor"
+                        />
+
+                    </svg>
+
+                </button>
+
+                <div class="sb-playlist-wrap">
+
+                    <button
+                        class="sb-player-button sb-list-control"
+                        id="sbPlaylistToggle"
+                        type="button"
+                        aria-label="Open playlist"
+                        aria-expanded="false"
+                        aria-controls="sbPlaylist"
+                        title="Open playlist">
+
+                        <svg viewBox="0 0 16 16"
+                             aria-hidden="true">
+
+                            <path
+                                d="M3.5 6L8 10.5L12.5 6"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.35"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                            />
+
+                        </svg>
+
+                    </button>
+
+
+                    <div id="sbPlaylist"
+                         aria-label="Listening queue">
+
+                        <div class="sb-playlist-heading">
+
+                            <div>
+                                <span class="sb-playlist-kicker">
+                                    YOUR COLLECTION
+                                </span>
+
+                                <span class="sb-playlist-title">
+                                    Listening queue
+                                </span>
+                            </div>
+
+                            <span id="sbPlaylistCount">00</span>
+
+                        </div>
+
+                        <div id="sbPlaylistItems"></div>
+
+                        <div class="sb-playlist-controls">
+
+                            <button id="acMiniPrev"
+                                    type="button">
+                                ← PREVIOUS
+                            </button>
+
+                            <button id="acMiniNext"
+                                    type="button">
+                                NEXT →
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div id="sbTrackData"
+             style="display:none;">
+
+            {block:IfTrack1Audio}
+            <div class="sb-track-source"
+                 data-audio="{text:Track 1 Audio}"
+                 data-title="{text:Track 1 Title}"
+                 data-artist="{text:Track 1 Artist}">
+            </div>
+            {/block:IfTrack1Audio}
+
+
+            {block:IfTrack2Audio}
+            <div class="sb-track-source"
+                 data-audio="{text:Track 2 Audio}"
+                 data-title="{text:Track 2 Title}"
+                 data-artist="{text:Track 2 Artist}">
+            </div>
+            {/block:IfTrack2Audio}
+
+
+            {block:IfTrack3Audio}
+            <div class="sb-track-source"
+                 data-audio="{text:Track 3 Audio}"
+                 data-title="{text:Track 3 Title}"
+                 data-artist="{text:Track 3 Artist}">
+            </div>
+            {/block:IfTrack3Audio}
+
+
+            {block:IfTrack4Audio}
+            <div class="sb-track-source"
+                 data-audio="{text:Track 4 Audio}"
+                 data-title="{text:Track 4 Title}"
+                 data-artist="{text:Track 4 Artist}">
+            </div>
+            {/block:IfTrack4Audio}
+
+
+            {block:IfTrack5Audio}
+            <div class="sb-track-source"
+                 data-audio="{text:Track 5 Audio}"
+                 data-title="{text:Track 5 Title}"
+                 data-artist="{text:Track 5 Artist}">
+            </div>
+            {/block:IfTrack5Audio}
+
+        </div>
+
+
+        <audio id="acMiniAudio"
+               preload="metadata">
+        </audio>
+
+    </section>
+
+    {/block:ifshowmusicplayer}
+    
+    <form class="sb-box sb-search"
+          action="/search"
+          method="get">
+
+        <span class="sb-search-symbol">⌕</span>
+
+        <input
+            type="text"
+            name="q"
+            placeholder="Search the archive..."
+            value="{SearchQuery}"
+        >
+
+        <span class="sb-search-enter">↵</span>
+
+    </form>
+
+</div>
+
+<div class="sb-ask-overlay"
+     id="sbAskOverlay"
+     aria-hidden="true">
+
+    <div
+        class="sb-ask-window"
+        id="sbAskWindow"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="sbAskTitle">
+
+        <div class="sb-ask-top">
+
+            <div class="sb-ask-brand">
+
+                <span class="sb-ask-window-mark">✳</span>
+
+                <span>
+                    @{Name} <i>/ INBOX</i>
+                </span>
+
+            </div>
+
+            <button
+                class="sb-ask-close"
+                type="button"
+                id="sbAskClose"
+                aria-label="Close message window">
+
+                ×
+
+            </button>
+
+        </div>
+
+        <div class="sb-ask-heading">
+
+            <span class="sb-ask-eyebrow">
+                A LITTLE SPACE TO CONNECT
+            </span>
+
+            <h2 id="sbAskTitle">
+                Let's talk<span>.</span>
+            </h2>
+
+            <p>
+               {text:Ask Information}
+            </p>
+
+        </div>
+
+        <div class="sb-ask-divider">
+
+            <span>NEW MESSAGE</span>
+
+            <span>PRIVATE INBOX · 001</span>
+
+        </div>
+
+        {block:AskEnabled}
+
+        <iframe
+            class="sb-ask-iframe"
+            frameborder="0"
+            scrolling="no"
+            src="https://www.tumblr.com/ask_form/{Name}.tumblr.com"
+          >
+        </iframe>
+
+        {/block:AskEnabled}
+
+
+        {block:AskDisabled}
+
+        <div class="sb-ask-disabled">
+            The Ask feature is currently unavailable.
+        </div>
+
+        {/block:AskDisabled}
+
+        <div class="sb-ask-bottom">
+
+            <span>@{Name} ©</span>
+
+            <span>END OF TRANSMISSION ✳</span>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+    
+(function () {
+
+    const sidebar = document.getElementById('custom-sidebar');
+
+    if (!sidebar) return;
+
+    const counter = sidebar.querySelector('#sbOnlineCount');
+
+    if (counter) {
+
+        let value = Math.floor(Math.random() * 132) + 5;
+
+        counter.textContent = value;
+
+        function updateVisitors() {
+
+            value = Math.max(
+                5,
+                Math.min(
+                    136,
+                    value + Math.floor(Math.random() * 15) - 7
+                )
+            );
+
+            counter.textContent = value;
+
+            setTimeout(
+                updateVisitors,
+                5000 + Math.random() * 6000
+            );
+        }
+
+        setTimeout(updateVisitors, 4000);
+    }
+
+
+    /* =================================================
+       ASK POPUP
+    ================================================= */
+
+    const askOpen = document.getElementById('sbAskOpen');
+    const askClose = document.getElementById('sbAskClose');
+    const askOverlay = document.getElementById('sbAskOverlay');
+    const askWindow = document.getElementById('sbAskWindow');
+
+    function openAsk() {
+
+        if (!askOverlay) return;
+
+        askOverlay.classList.add('is-open');
+
+        askOverlay.setAttribute('aria-hidden', 'false');
+
+        askOpen?.setAttribute('aria-expanded', 'true');
+
+        document.body.classList.add('sb-ask-active');
+
+        askClose?.focus();
+    }
+
+
+    function closeAsk() {
+
+        if (!askOverlay) return;
+
+        askOverlay.classList.remove('is-open');
+
+        askOverlay.setAttribute('aria-hidden', 'true');
+
+        askOpen?.setAttribute('aria-expanded', 'false');
+
+        document.body.classList.remove('sb-ask-active');
+
+        askOpen?.focus();
+    }
+
+
+    askOpen?.addEventListener('click', openAsk);
+
+    askClose?.addEventListener('click', closeAsk);
+
+
+    askOverlay?.addEventListener('click', event => {
+
+        if (event.target === askOverlay) {
+            closeAsk();
+        }
+
+    });
+
+
+    askWindow?.addEventListener('click', event => {
+        event.stopPropagation();
+    });
+
+
+    /* =================================================
+       MUSIC PLAYER
+    ================================================= */
+
+    const audio = sidebar.querySelector('#acMiniAudio');
+
+    const player = sidebar.querySelector('#sbMusicPlayer');
+
+
+    /* =================================================
+       ESCAPE KEY
+       Works even when the music player is disabled.
+    ================================================= */
+
+    document.addEventListener('keydown', event => {
+
+        if (event.key !== 'Escape') return;
+
+        if (askOverlay?.classList.contains('is-open')) {
+            closeAsk();
+        }
+
+        if (playlist?.classList.contains('is-open')) {
+            closePlaylist();
+        }
+
+    });
+
+
+    /* =================================================
+       STOP HERE IF MUSIC PLAYER IS DISABLED
+    ================================================= */
+
+    if (!audio || !player) return;
+
+
+    const playButton = sidebar.querySelector('#sbPlayPause');
+
+    const previousButton = sidebar.querySelector('#acMiniPrev');
+
+    const nextButton = sidebar.querySelector('#acMiniNext');
+
+    const trackName = sidebar.querySelector('#sbTrackName');
+
+    const trackArtist = sidebar.querySelector('#sbTrackArtist');
+
+    const playlistToggle = sidebar.querySelector('#sbPlaylistToggle');
+
+    const playlist = sidebar.querySelector('#sbPlaylist');
+
+    const playlistItems = sidebar.querySelector('#sbPlaylistItems');
+
+    const playlistCount = sidebar.querySelector('#sbPlaylistCount');
+
+
+    /* =================================================
+       TRACK COLLECTION
+    ================================================= */
+
+    const tracks = Array.from(
+
+        sidebar.querySelectorAll(
+            '#sbTrackData .sb-track-source'
+        )
+
+    ).map(source => ({
+
+        src: source.dataset.audio || '',
+
+        title: source.dataset.title || 'Untitled',
+
+        artist: source.dataset.artist || 'Unknown artist'
+
+    })).filter(track => track.src.trim());
+
+
+    let activeIndex = 0;
+
+
+    /* =================================================
+       PLAYER ICONS
+    ================================================= */
+
+    const playIcon = `
+        <svg viewBox="0 0 16 16" aria-hidden="true">
+            <path
+                d="M5 3.5L12 8L5 12.5Z"
+                fill="currentColor"
+            />
+        </svg>
+    `;
+
+
+    const pauseIcon = `
+        <svg viewBox="0 0 16 16" aria-hidden="true">
+            <path
+                d="M4.5 3.5H6.8V12.5H4.5Z
+                   M9.2 3.5H11.5V12.5H9.2Z"
+                fill="currentColor"
+            />
+        </svg>
+    `;
+
+
+    /* =================================================
+       PLAY / PAUSE DISPLAY
+    ================================================= */
+
+    function updateButton() {
+
+        const playing = !audio.paused;
+
+        if (playButton) {
+
+            playButton.innerHTML = playing
+                ? pauseIcon
+                : playIcon;
+
+            playButton.setAttribute(
+                'aria-label',
+                playing ? 'Pause' : 'Play'
+            );
+
+            playButton.setAttribute(
+                'title',
+                playing ? 'Pause' : 'Play'
+            );
+        }
+
+        player.classList.toggle(
+            'is-playing',
+            playing
+        );
+    }
+
+
+    /* =================================================
+       ACTIVE PLAYLIST TRACK
+    ================================================= */
+
+    function updateActiveTrack() {
+
+        playlistItems?.querySelectorAll(
+            '.sb-playlist-item'
+        ).forEach((item, index) => {
+
+            item.classList.toggle(
+                'is-active',
+                index === activeIndex
+            );
+
+        });
+
+    }
+
+
+    /* =================================================
+       LOAD TRACK
+    ================================================= */
+
+    function loadTrack(index, autoplay) {
+
+        if (!tracks.length) return;
+
+        activeIndex = (
+            (index + tracks.length) % tracks.length
+        );
+
+        const track = tracks[activeIndex];
+
+        audio.pause();
+
+        audio.src = track.src;
+
+        trackName.textContent = track.title;
+
+        trackArtist.textContent = track.artist;
+
+        updateActiveTrack();
+
+        if (autoplay) {
+
+            audio.play().catch(() => {
+                updateButton();
+            });
+
+        }
+
+        updateButton();
+    }
+
+
+    /* =================================================
+       PLAYLIST OPEN / CLOSE
+    ================================================= */
+
+    function closePlaylist() {
+
+        playlist?.classList.remove('is-open');
+
+        playlistToggle?.setAttribute(
+            'aria-expanded',
+            'false'
+        );
+
+    }
+
+
+    function buildPlaylist() {
+
+        if (!playlistItems) return;
+
+        playlistItems.innerHTML = '';
+
+        tracks.forEach((track, index) => {
+
+            const item = document.createElement('button');
+
+            item.type = 'button';
+
+            item.className = 'sb-playlist-item';
+
+
+            const number = document.createElement('span');
+
+            number.className = 'sb-playlist-index';
+
+            number.textContent = String(
+                index + 1
+            ).padStart(2, '0');
+
+
+            const title = document.createElement('span');
+
+            title.className = 'sb-playlist-track-title';
+
+            title.textContent = track.title;
+
+
+            const arrow = document.createElement('span');
+
+            arrow.className = 'sb-playlist-item-arrow';
+
+            arrow.textContent = '↗';
+
+
+            item.append(
+                number,
+                title,
+                arrow
+            );
+
+
+            item.addEventListener('click', () => {
+
+                loadTrack(index, true);
+
+                closePlaylist();
+
+            });
+
+
+            playlistItems.appendChild(item);
+
+        });
+
+
+        if (playlistCount) {
+
+            playlistCount.textContent = String(
+                tracks.length
+            ).padStart(2, '0');
+
+        }
+
+
+        updateActiveTrack();
+    }
+
+
+    /* =================================================
+       PLAYLIST TOGGLE
+    ================================================= */
+
+    playlistToggle?.addEventListener('click', event => {
+
+        event.stopPropagation();
+
+        if (!playlist) return;
+
+        const isOpen = playlist.classList.toggle(
+            'is-open'
+        );
+
+        playlistToggle.setAttribute(
+            'aria-expanded',
+            String(isOpen)
+        );
+
+    });
+
+
+    playlist?.addEventListener('click', event => {
+        event.stopPropagation();
+    });
+
+
+    document.addEventListener('click', event => {
+
+        if (!sidebar.contains(event.target)) {
+            closePlaylist();
+        }
+
+    });
+
+
+    /* =================================================
+       MAIN PLAY BUTTON
+    ================================================= */
+
+    playButton?.addEventListener('click', () => {
+
+        if (!tracks.length) return;
+
+        if (!audio.src) {
+
+            loadTrack(activeIndex, true);
+
+        } else if (audio.paused) {
+
+            audio.play().catch(() => {
+                updateButton();
+            });
+
+        } else {
+
+            audio.pause();
+
+        }
+
+        updateButton();
+
+    });
+
+
+    /* =================================================
+       PREVIOUS / NEXT
+    ================================================= */
+
+    previousButton?.addEventListener('click', () => {
+
+        if (tracks.length) {
+            loadTrack(activeIndex - 1, true);
+        }
+
+    });
+
+
+    nextButton?.addEventListener('click', () => {
+
+        if (tracks.length) {
+            loadTrack(activeIndex + 1, true);
+        }
+
+    });
+
+
+    /* =================================================
+       AUDIO EVENTS
+    ================================================= */
+
+    audio.addEventListener('play', updateButton);
+
+    audio.addEventListener('pause', updateButton);
+
+
+    audio.addEventListener('ended', () => {
+
+        if (tracks.length > 1) {
+
+            loadTrack(activeIndex + 1, true);
+
+        } else {
+
+            updateButton();
+
+        }
+
+    });
+
+
+    /* =================================================
+       INITIALIZE PLAYER
+    ================================================= */
+
+    buildPlaylist();
+
+
+    if (tracks.length) {
+
+        loadTrack(0, false);
+
+    } else {
+
+        trackName.textContent = 'No tracks available';
+
+        trackArtist.textContent = 'Add audio in settings';
+
+        if (playButton) {
+            playButton.disabled = true;
+        }
+
+    }
+
+
+    updateButton();
+
+
+})();
+</script>
+
+<!-- // ÍCONE SVG DOS CONTROLES // -->
+<div class="cc">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+    <line x1="12" y1="3.5" x2="12" y2="11.2"></line>
+    <path d="M7.6 6.8a7 7 0 1 0 8.8 0"></path>
+  </svg>
+</div>
+
+<!-- // HTML DO CONTAINER DE DESIGN DOS POSTS // -->
+  <div id="posts">
+{block:Posts}
+<div class="posts"
+data-permalink="{Permalink}"
+data-reblogurl="{ReblogURL}"
+data-via="{ReblogParentURL}"
+data-root="{ReblogRootURL}"
+data-time="{DayOfWeek} {12Hour}:{Minutes} {AmPm}"
+data-notes="{NoteCountWithLabel}">
+
+{block:IndexPage}
+
+<!-- ========================================
+     TOP PERMALINK
+======================================== -->
+
+<div class="ac-top-permalinks">
+
+  <!-- NOTES -->
+
+  <a
+    href="{Permalink}"
+    class="ac-notes-count"
+    title="View notes">
+
+    {NoteCountWithLabel}
+
+  </a>
+
+
+  <!-- ACTION ICONS -->
+
+  <div class="ac-top-actions">
+
+    <!-- REBLOG -->
+
+    <a
+      href="{ReblogURL}"
+      target="_blank"
+      rel="noopener"
+      class="ac-action-icon"
+      title="Reblog"
+      aria-label="Reblog">
+
+      <svg viewBox="0 0 24 24">
+        <path d="M17 4l3 3-3 3"/>
+        <path d="M4 10V9a2 2 0 0 1 2-2h14"/>
+        <path d="M7 20l-3-3 3-3"/>
+        <path d="M20 14v1a2 2 0 0 1-2 2H4"/>
+      </svg>
+
+    </a>
+
+
+    <!-- PERMALINK -->
+
+    <a
+      href="{Permalink}"
+      class="ac-action-icon"
+      title="Permalink"
+      aria-label="Permalink">
+
+      <svg viewBox="0 0 24 24">
+        <path d="M7 3.5h7l4.5 4.5v12a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1v-15a1.5 1.5 0 0 1 1.5-1.5z"/>
+        <path d="M14 3.5V9h4.5"/>
+        <path d="M9 14h6M9 17h6"/>
+      </svg>
+
+    </a>
+
+
+    <!-- LIKE -->
+
+    <div class="ac-like-control" title="Like">
+
+      <svg viewBox="0 0 24 24">
+        <path d="M7 10v11H4V10h3z"/>
+        <path d="M10 21h7.2a2 2 0 0 0 1.96-1.6l1.5-7.5A2 2 0 0 0 18.7 9H14l.7-3.5A2.1 2.1 0 0 0 12.6 3L8 10v9a2 2 0 0 0 2 2z"/>
+      </svg>
+
+      {LikeButton}
+
+    </div>
+
+  </div>
+
+</div>
+
+{/block:IndexPage}
+
+      {block:Text}    
+ <div class="post-top">
+  {block:RebloggedFrom}
+    <a href="{ReblogRootURL}">{ReblogRootName}:</a>
+  {/block:RebloggedFrom}
+
+  {block:NotReblog}
+    <a href="{BlogURL}">{Name}:</a>
+  {/block:NotReblog}
+</div>
+  {/block:IndexPage}
+
+  {block:Title}
+<h1 class="post-title">{Title}</h1>
+{/block:Title}
+
+<div class="caption">{Body}</div>
+      {/block:Text}
+
+      {block:Quote}
+   <div class="post-top">
+  {block:RebloggedFrom}
+    <a href="{ReblogRootURL}">{ReblogRootName}</a>
+  {/block:RebloggedFrom}
+
+  {block:NotReblog}
+    <a href="{BlogURL}">{Name}</a>
+  {/block:NotReblog}
+</div>
+      
+      <div class="quote">{Quote}</div>
+      {block:Source}<div class="sourceqt">{Source}</div>{/block:Source}
+      {/block:Quote}
+
+      {block:Chat}
+     <div class="post-top">
+  {block:RebloggedFrom}
+    <a href="{ReblogRootURL}">{ReblogRootName}</a>
+  {/block:RebloggedFrom}
+
+  {block:NotReblog}
+    <a href="{BlogURL}">{Name}</a>
+  {/block:NotReblog}
+</div>
+      
+      <div class="chatitle">{Title}</div>
+      <div class="chat">
+        <ul>
+          {block:Lines}
+          <li class="{Alt} {UserNumber}">
+            {block:Label}<span class="chats">{Label}</span>{/block:Label}
+            <span class="ph-line">{Line}</span>
+          </li>
+          {/block:Lines}
+        </ul>
+      </div>
+      {/block:Chat}
+
+      {block:Link}
+      <div class="post-top">
+  {block:RebloggedFrom}
+    <a href="{ReblogRootURL}">{ReblogRootName}</a>
+  {/block:RebloggedFrom}
+
+  {block:NotReblog}
+    <a href="{BlogURL}">{Name}</a>
+  {/block:NotReblog}
+</div>
+      
+      <div class="links"><a href="{URL}" style="font-weight:bold" {Target} target="_blank">{Name}</a></div>
+      {block:Host}<div class="host"><a href="{URL}" {Target} target="_blank">{Host}</a></div>{/block:Host}
+      {block:Description}<div class="link-dsc">{Description}</div>{/block:Description}
+{/block:Link}
+
+     {block:Answer}
+<div class="ask-wrap">
+  <div class="asker">sent by <b><a href="{AskerURL}">{Asker}</a></b></div>
+  <div class="bubble ask">{Question}</div>
+  <div class="answer"><div class="bubble">{Answer}</div></div>
+</div>
+{/block:Answer}
+
+      {block:Audio}
+      <div class="album">
+        {block:AudioPlayer}<div class="player">{AudioPlayerBlack}</div>{/block:AudioPlayer}
+      </div>
+      {/block:Audio}
+
+      {block:Photo}
+<div class="media-wrap">
+  <a href="#" onclick="Tumblr.Lightbox.init([{ width: {PhotoWidth-HighRes}, height: {PhotoHeight-HighRes}, low_res: '{PhotoURL-HighRes}', high_res: '{PhotoURL-HighRes}' }]); $('body').toggleClass('tumblr_lightbox_active'); return false">
+    <img src="{PhotoURL-HighRes}">
+  </a>
+</div>
+{block:ifshowcaption}
+{block:caption}
+<div class="caption">{caption}</div>
+{/block:caption}
+{/block:ifshowcaption}
+{/block:Photo}
+
+      {block:Photoset}
+      <div class="photo-slideshow" id="photoset_{PostID}" data-layout="{PhotosetLayout}">
+        {block:Photos}
+        <div class="photo-data">
+          <div class="pxu-photo">
+            <img src="{PhotoURL-500}" width="{PhotoWidth-500}" height="{PhotoHeight-500}" data-highres="{PhotoURL-HighRes}" data-width="{PhotoWidth-HighRes}" data-height="{PhotoHeight-HighRes}">
+          </div>
+          <a class="tumblr-box" rel="post-{PostID}" href="{PhotoURL-HighRes}"></a>
+        </div>
+        {/block:Photos}
+      </div>
+      {block:ifshowcaption}{block:caption}<div class="caption">{caption}</div>{/block:caption}{/block:ifshowcaption}
+      {/block:Photoset}
+      
+      
+      {block:Video}
+<div class="media-wrap">
+  <div class="video">{Video-250}</div>
+</div>
+
+{block:ifshowcaption}
+{block:caption}
+<div class="caption">{caption}</div>
+{/block:caption}
+{/block:ifshowcaption}
+{/block:Video}
+
+{block:IndexPage}
+
+<div class="ac-bottom-permalinks">
+
+  <!-- AVATARS + REBLOG CONNECTION -->
+
+  <div class="ac-bottom-users">
+
+    {block:RebloggedFrom}
+
+      <!-- REBLOGGED FROM -->
+
+      <a
+        href="{ReblogParentURL}"
+        class="ac-bottom-avatar-link"
+        title="{ReblogParentName}">
+
+        <img
+          src="{ReblogParentPortraitURL-64}"
+          class="ac-bottom-avatar"
+          alt="">
+
+      </a>
+
+
+      <!-- REBLOG ARROWS -->
+
+      <span class="ac-reblog-indicator">
+
+        <svg viewBox="0 0 24 24">
+          <path d="M4 8h15"/>
+          <path d="M15 5l4 3-4 3"/>
+          <path d="M20 16H5"/>
+          <path d="M9 13l-4 3 4 3"/>
+        </svg>
+
+      </span>
+
+    {/block:RebloggedFrom}
+
+
+    <!-- POSTING BLOG -->
+
+    <a
+      href="{BlogURL}"
+      class="ac-bottom-avatar-link"
+      title="{Name}">
+
+      <img
+        src="{PortraitURL-64}"
+        class="ac-bottom-avatar"
+        alt="">
+
+    </a>
+
+  </div>
+
+
+  <!-- TIME -->
+
+  <div class="ac-bottom-time">
+    {TimeAgo}
+  </div>
+
+</div>
+
+{/block:IndexPage}
+
+
+      <div class="vsanna">
+        {block:RebloggedFrom}<a href="{ReblogParentURL}"></a>{/block:RebloggedFrom}
+        {block:ContentSource}<a href="{SourceURL}"></a>{/block:ContentSource}
+      </div>
+      
+<!-- // INFORMAÇÕES + NOTAS DA PÁGINA DE PERMALINK DO POST // -->
+      {block:PermalinkPage}
+      {block:PostNotes}
+      <div class="perma">
+        <div class="perma-info">
+          Posted on {DayOfMonth}{DayOfMonthSuffix} {Month} {Year}.<br>
+          {block:RebloggedFrom}
+          reblogged: <a href="{ReblogParentURL}"><b>{ReblogParentName}</b></a> | originally: <a href="{ReblogRootURL}"><b>{ReblogRootName}</b></a>
+          {/block:RebloggedFrom}
+          {block:NotReblog}
+          <span class="th th-placeholder-o" style="color:{color:accent}"></span>
+          originally: <a href="{BlogURL}"><b>{Name}</b></a>
+          {/block:NotReblog}
+          <br>
+          <span class="note-total">{NoteCountWithLabel}</span>
+        </div>
+        {PostNotes-64}
+      </div>
+      {/block:PostNotes}
+      {/block:PermalinkPage}
+    </div>
+    {/block:Posts}
+  </div>
+</div>
+
+<!-- // SCRIPTS DE ROLAGEM INFINITA — IMPORTANTE! // -->
+{block:IndexPage}
+<script src="https://static.tumblr.com/6hsqxdt/QBym35odk/jquery.masonry.js"></script>
+<script src="https://static.tumblr.com/h7yjwkn/fcjorg4n8/jquery.infinitescroll.min.js"></script>
+{/block:IndexPage}
+<script src="https://static.tumblr.com/wgg6svp/OoTofxa0c/unnest.min.js"></script>
+<script src="https://unpkg.com/imagesloaded@4/imagesloaded.pkgd.min.js"></script>
+
+<!-- // PHOTOSETS + DESIGN DE GRID // -->
+<link href="https://static.tumblr.com/qudkd6d/OcDnl99gb/style.css" rel="stylesheet" type="text/css"/>
+<script src="https://static.tumblr.com/yxfeliq/hHwojmt8m/bctphotoset.min.js"></script>
+
+{block:IndexPage}
+<script>
+(function($){
+  if(!window.jQuery) return;
+
+  var $win = $(window);
+  var $doc = $(document);
+  var $container = $('#posts');
+
+  if(!$container.length) return;
+
+  if($container.data('acInitDone') === 1) return;
+  $container.data('acInitDone', 1);
+
+  var layoutTimer = null;
+  var scanTimer = null;
+  var mutationObserver = null;
+
+  $('#ac-hover-script-safety, #ac-final-single-style, #ac-masonry-structural-style').remove();
+
+  /* ==========================================
+     STRUCTURAL CSS
+     (NO PADDING HERE — PADDING LIVES IN THEME CSS)
+  ========================================== */
+
+  $('<style id="ac-masonry-structural-style">' +
+
+    '#posts{position:relative!important;}' +
+
+    '#posts > .posts{' +
+      'position:absolute;' +
+      'z-index:1;' +
+      'box-sizing:border-box!important;' +
+    '}' +
+
+    '.posts.ac-prep{' +
+      'visibility:hidden!important;' +
+      'opacity:0!important;' +
+      'pointer-events:none!important;' +
+      'z-index:-1!important;' +
+    '}' +
+
+    '.posts.is-ready{' +
+      'visibility:visible;' +
+      'opacity:1;' +
+      'pointer-events:auto;' +
+    '}' +
+
+    /* MEDIA POST CHROME */
+
+    '.ac-media-post .post-top{' +
+      'display:none!important;' +
+    '}' +
+
+    '.ac-media-post .post-footer{' +
+      'display:none!important;' +
+    '}' +
+
+    /* MEDIA POST CAPTION CLEANUP */
+
+    '.ac-media-post .caption .tumblr_blog,' +
+    '.ac-media-post .caption .tumblr_avatar,' +
+    '.ac-media-post .caption .reblog-header,' +
+    '.ac-media-post .caption .reblog-list-header,' +
+    '.ac-media-post .caption .tmblr-attribution,' +
+    '.ac-media-post .caption .npf_username,' +
+    '.ac-media-post .caption .npf_blog,' +
+    '.ac-media-post .caption header{' +
+      'display:none!important;' +
+    '}' +
+
+    '.ac-media-post .caption p:empty,' +
+    '.ac-media-post .caption div:empty{' +
+      'display:none!important;' +
+    '}' +
+
+    /* MEDIA CONTENT SPACING */
+
+    '.ac-media-post .npf_image,' +
+    '.ac-media-post .npf_video,' +
+    '.ac-media-post .npf_video_container,' +
+    '.ac-media-post .npf_photoset,' +
+    '.ac-media-post .npf_grid,' +
+    '.ac-media-post .npf_row,' +
+    '.ac-media-post .npf_col,' +
+    '.ac-media-post .photo-slideshow,' +
+    '.ac-media-post .pxu-photo,' +
+    '.ac-media-post .photo-data{' +
+      'padding:0!important;' +
+      'margin:0!important;' +
+    '}' +
+
+  '</style>').appendTo('head');
+
+
+  /* ==========================================
+     SAFE EXECUTION
+  ========================================== */
+
+  function safe(fn){
+    try{
+      fn();
+    }catch(e){}
+  }
+
+
+  function throttle(fn, wait){
+    var t = null;
+
+    return function(){
+
+      if(t) return;
+
+      t = setTimeout(function(){
+
+        t = null;
+        fn();
+
+      }, wait);
+
+    };
+  }
+
+
+  /* ==========================================
+     PAGINATION MODE DETECTION
+     Returns true when the visible .page-nav
+     exists — meaning the user has enabled
+     pagination and infinite scroll must NOT run.
+  ========================================== */
+
+  function isPaginationMode(){
+
+    var $nav = $('.page-nav');
+
+    if(!$nav.length) return false;
+
+    /* Hidden pagination = infinite scroll mode */
+
+    if($nav.is(':hidden')) return false;
+
+    return true;
+
+  }
+
+
+  /* ==========================================
+     TUMBLR MEDIA URL DETECTION
+  ========================================== */
+
+  function hasTumblrMediaUrl(str){
+
+    str = (str || '').toLowerCase();
+
+    return (
+      str.indexOf('64.media.tumblr.com') !== -1 ||
+      str.indexOf('va.media.tumblr.com') !== -1 ||
+      str.indexOf('media.tumblr.com') !== -1
+    );
+
+  }
+
+
+  /* ==========================================
+     THEME CHROME EXCLUSIONS
+  ========================================== */
+
+  function inThemeChrome($el){
+
+    return $el.closest(
+      '#sidebar, #topbar, header, footer, .sidebar, .sb-icon, .brand-icon, .sb-card, .cc, #ltop, .scm-style-player, .music-player, .player'
+    ).length > 0;
+
+  }
+
+
+  function inPXUPhotoset($el){
+
+    return $el.closest(
+      '.photo-slideshow, .pxu-photo, .photo-data'
+    ).length > 0;
+
+  }
+
+
+  /* ==========================================
+     AVATAR EXCLUSIONS
+  ========================================== */
+
+  function isAvatarImage($img){
+
+    return $img.closest(
+      '.tumblr_avatar,' +
+      '.tumblr-avatar,' +
+      '.tmblr_avatar,' +
+      '.tmblr-avatar,' +
+      '.avatar,' +
+      '.reblog-avatar,' +
+      '.post-avatar,' +
+      '.asker-avatar,' +
+      '.npf_avatar,' +
+      '.npf-avatar,' +
+      '.blog-avatar'
+    ).length > 0;
+
+  }
+
+
+  /* ==========================================
+     NPF IMAGE DETECTION
+  ========================================== */
+
+  function looksLikeNPFImage($img){
+
+    if(!$img || !$img.length) return false;
+
+    if(
+      inThemeChrome($img) ||
+      inPXUPhotoset($img) ||
+      isAvatarImage($img)
+    ){
+      return false;
+    }
+
+    var src = $img.attr('src') || '';
+    var srcset = $img.attr('srcset') || '';
+    var dataSrc = $img.attr('data-src') || '';
+    var dataOrig = $img.attr('data-orig-src') || '';
+
+    if(
+      hasTumblrMediaUrl(src) ||
+      hasTumblrMediaUrl(srcset) ||
+      hasTumblrMediaUrl(dataSrc) ||
+      hasTumblrMediaUrl(dataOrig)
+    ){
+      return true;
+    }
+
+    if(
+      $img.closest(
+        'figure.tmblr-full, .tmblr-full, .npf_image, .npf_row, .npf_col, .npf_photoset, .npf_grid, .npf_container'
+      ).length
+    ){
+      return true;
+    }
+
+    var $pic = $img.closest('picture');
+
+    if($pic.length){
+
+      var ok = false;
+
+      $pic.find('source').each(function(){
+
+        if(
+          hasTumblrMediaUrl(
+            $(this).attr('srcset') || ''
+          )
+        ){
+          ok = true;
+        }
+
+      });
+
+      if(ok) return true;
+
+    }
+
+    return false;
+
+  }
+
+
+  /* ==========================================
+     NPF VIDEO DETECTION
+  ========================================== */
+
+  function looksLikeNPFVideo($node){
+
+    if(!$node || !$node.length) return false;
+
+    if(
+      inPXUPhotoset($node) ||
+      inThemeChrome($node)
+    ){
+      return false;
+    }
+
+    if(
+      $node.is(
+        '.npf_video_container, .npf_video, video'
+      )
+    ){
+      return true;
+    }
+
+    if($node.is('iframe')){
+
+      var s = (
+        $node.attr('src') || ''
+      ).toLowerCase();
+
+      return (
+        s.indexOf('tumblr.com/video') !== -1 ||
+        s.indexOf('youtube.com') !== -1 ||
+        s.indexOf('youtu.be') !== -1 ||
+        s.indexOf('vimeo.com') !== -1
+      );
+
+    }
+
+    return false;
+
+  }
+
+
+  /* ==========================================
+     POST SCOPE
+  ========================================== */
+
+  function scopePosts($scope){
+
+    $scope = (
+      $scope && $scope.length
+    ) ? $scope : $(document);
+
+    return $scope.filter('.posts').add(
+      $scope.find('.posts')
+    );
+
+  }
+
+
+  /* ==========================================
+     PHOTOSET INITIALIZATION
+  ========================================== */
+
+  function initPhotosets($scope){
+
+    $scope = (
+      $scope && $scope.length
+    ) ? $scope : $(document);
+
+    if(!$.fn.pxuPhotoset) return;
+
+    $scope.find('.photo-slideshow').each(function(){
+
+      if(this._acPXUInited) return;
+
+      this._acPXUInited = true;
+
+      $(this).pxuPhotoset({
+
+        lightbox:true,
+        rounded:false,
+        gutter:'1px',
+        photoset:'.photo-slideshow',
+        photoWrap:'.photo-data',
+        photo:'.pxu-photo'
+
+      });
+
+    });
+
+  }
+
+
+  /* ==========================================
+     REBLOG UNNESTING
+  ========================================== */
+
+  function initUnnest($scope){
+
+    if(!$.fn.unnest) return;
+
+    var $posts = scopePosts($scope);
+
+    if(!$posts.length) return;
+
+    $posts.each(function(){
+
+      var $post = $(this);
+
+      if($post.data('acUnnestDone') === 1) return;
+
+      $post.data('acUnnestDone', 1);
+
+      $post.unnest({
+
+        yourCaption:'.caption',
+        wrapName:'.tumblr_parent',
+        newCaptionUsername:false,
+        originalPostCaptionUsername:false,
+        tumblrAvatars:false,
+        tumblrAvatarsName:'.tumblr_avatar',
+        usernameColon:false
+
+      });
+
+    });
+
+  }
+
+
+  /* ==========================================
+     NPF MEDIA URL CLEANUP
+  ========================================== */
+
+  function cleanupNPFMediaUrls($scope){
+
+    $scope = (
+      $scope && $scope.length
+    ) ? $scope : $(document);
+
+    $scope.find('a[href]').each(function(){
+
+      var $a = $(this);
+
+      var hrefRaw = $a.attr('href') || '';
+      var href = hrefRaw.toLowerCase();
+      var txt = $.trim($a.text() || '');
+
+      var isMedia =
+        href.indexOf('64.media.tumblr.com/') !== -1 ||
+        href.indexOf('va.media.tumblr.com/') !== -1 ||
+        href.indexOf('media.tumblr.com/') !== -1;
+
+      if(!isMedia) return;
+
+      if(
+        txt &&
+        (
+          $.trim(hrefRaw) === txt ||
+          $.trim(href) === txt.toLowerCase()
+        ) &&
+        $a.children().length === 0
+      ){
+
+        var $p = $a.closest('p');
+
+        if(
+          $p.length &&
+          $.trim($p.text()) === txt
+        ){
+
+          $p.remove();
+
+        } else {
+
+          $a.remove();
+
+        }
+
+      }
+
+    });
+
+  }
+
+
+  /* ==========================================
+     TUMBLR POST TYPE DETECTION
+  ========================================== */
+
+  function getTumblrPostType($post){
+
+    var classes = (
+      $post.attr('class') || ''
+    ).toLowerCase();
+
+    var type = (
+      $post.attr('data-post-type') ||
+      $post.attr('data-type') ||
+      $post.attr('data-posttype') ||
+      ''
+    ).toLowerCase();
+
+    if(type){
+
+      type = type.replace(
+        /^(type_|type-|post-type-|post_)/,
+        ''
+      );
+
+      return type;
+
+    }
+
+    var types = [
+      'text',
+      'answer',
+      'ask',
+      'quote',
+      'link',
+      'photo',
+      'video',
+      'audio',
+      'chat'
+    ];
+
+    for(var i = 0; i < types.length; i++){
+
+      var t = types[i];
+
+      var regex = new RegExp(
+        '(?:^|\\s)(?:type_|type-|post-type-|post_)?' +
+        t +
+        '(?:\\s|$)',
+        'i'
+      );
+
+      if(regex.test(classes)){
+        return t;
+      }
+
+    }
+
+    return '';
+
+  }
+
+
+  /* ==========================================
+     MEDIA POST DETECTION
+  ========================================== */
+
+  function postHasMedia($post){
+
+    if(!$post || !$post.length) return false;
+
+    var type = getTumblrPostType($post);
+
+    /* Native Tumblr photo/video posts */
+
+    if(
+      type === 'photo' ||
+      type === 'video'
+    ){
+      return true;
+    }
+
+    /* Explicit NPF media containers */
+
+    if(
+      $post.find(
+        '.npf_image,' +
+        '.npf_video,' +
+        '.npf_video_container,' +
+        '.npf_photoset,' +
+        '.npf_grid,' +
+        '.photo-slideshow,' +
+        '.pxu-photo,' +
+        '.photo-data'
+      ).length
+    ){
+      return true;
+    }
+
+    /* NPF image detection */
+
+    var hasImg = $post.find('img').filter(function(){
+
+      return looksLikeNPFImage($(this));
+
+    }).length > 0;
+
+    if(hasImg) return true;
+
+    /* NPF video detection */
+
+    var hasVid = $post.find(
+      '.npf_video_container, .npf_video, video, iframe'
+    ).filter(function(){
+
+      return looksLikeNPFVideo($(this));
+
+    }).length > 0;
+
+    return hasVid;
+
+  }
+
+
+  /* ==========================================
+     TEXT / ASK / QUOTE / LINK DETECTION
+  ========================================== */
+
+  function postIsText($post){
+
+    if(!$post || !$post.length) return false;
+
+    var type = getTumblrPostType($post);
+
+    /* Native Tumblr text-based post types */
+
+    if(
+      type === 'text' ||
+      type === 'answer' ||
+      type === 'ask' ||
+      type === 'quote' ||
+      type === 'link'
+    ){
+      return true;
+    }
+
+    /* Tumblr markup fallbacks */
+
+    if(
+      $post.find(
+        '.text-post,' +
+        '.post-text,' +
+        '.regular-post,' +
+        '.regular,' +
+        '.text,' +
+        '.quote-post,' +
+        '.quote,' +
+        '.link-post,' +
+        '.link-title,' +
+        '.ask-post,' +
+        '.asker,' +
+        '.question,' +
+        '.answer'
+      ).length
+    ){
+      return true;
+    }
+
+    return false;
+
+  }
+
+
+  /* ==========================================
+     APPLY POST CLASSIFICATION
+     (NO PADDING — CSS HANDLES PADDING)
+  ========================================== */
+
+  function applyPostClass($post, isMediaPost, isTextPost){
+
+    if(!$post || !$post.length) return;
+
+    /* Remove old classification */
+
+    $post.removeClass(
+      'ac-media-post ac-text-post ac-padded-post'
+    );
+
+    /* MEDIA */
+
+    if(isMediaPost){
+
+      $post.addClass('ac-media-post');
+
+    }
+
+    /* TEXT / ASK / QUOTE / LINK */
+
+    else if(isTextPost){
+
+      $post.addClass(
+        'ac-text-post ac-padded-post'
+      );
+
+    }
+
+    /* box-sizing stays enforced in CSS */
+
+  }
+
+
+  /* ==========================================
+     EAGER LOADING
+  ========================================== */
+
+  function forceEager($scope){
+
+    $scope = (
+      $scope && $scope.length
+    ) ? $scope : $(document);
+
+    $scope.find('img[loading="lazy"]').each(function(){
+
+      try{
+        this.loading = 'eager';
+      }catch(e){}
+
+      $(this).attr('loading','eager');
+
+    });
+
+    $scope.find('iframe[loading="lazy"]').each(function(){
+
+      $(this).attr('loading','eager');
+
+    });
+
+  }
+
+
+  /* ==========================================
+     PROCESS POSTS
+  ========================================== */
+
+  function processPosts($scope){
+
+    var $posts = scopePosts($scope);
+
+    if(!$posts.length) return;
+
+    forceEager($posts);
+
+    safe(function(){
+      initPhotosets($posts);
+    });
+
+    safe(function(){
+      initUnnest($posts);
+    });
+
+    safe(function(){
+      cleanupNPFMediaUrls($posts);
+    });
+
+    $posts.each(function(){
+
+      var $post = $(this);
+
+      /* Detect media first */
+
+      var isMediaPost = postHasMedia($post);
+
+      /* Only classify as text if NOT media */
+
+      var isTextPost = (
+        !isMediaPost &&
+        postIsText($post)
+      );
+
+      /* Apply classification (no padding) */
+
+      applyPostClass(
+        $post,
+        isMediaPost,
+        isTextPost
+      );
+
+      /* MOVE POST FOOTER */
+
+      var $footer = $post.find(
+        '.post-footer'
+      ).first();
+
+      if($footer.length){
+        $footer.appendTo($post);
+      }
+
+    });
+
+    watchMediaLoads($posts);
+
+  }
+
+
+  /* ==========================================
+     SCAN FOR NEW POSTS
+  ========================================== */
+
+  function scanForNewPosts(){
+
+    if(scanTimer) clearTimeout(scanTimer);
+
+    scanTimer = setTimeout(function(){
+
+      scanTimer = null;
+
+      var $new = $container.children('.posts').filter(function(){
+
+        return !$(this).data('acScanned');
+
+      });
+
+      if(!$new.length) return;
+
+      $new.each(function(){
+
+        $(this).data('acScanned', 1);
+
+      });
+
+      hidePosts($new);
+
+      processPosts($new);
+
+      if($.fn.imagesLoaded){
+
+        $new.imagesLoaded(function(){
+
+          showPosts($new);
+
+          layoutPosts();
+
+          runSettledLayouts($new);
+
+        });
+
+      } else {
+
+        showPosts($new);
+
+        layoutPosts();
+
+        runSettledLayouts($new);
+
+      }
+
+    }, 90);
+
+  }
+
+
+  /* ==========================================
+     POST WIDTH CALCULATION
+  ========================================== */
+
+  function getPostWidth(){
+
+    var w = 0;
+
+    $container.children('.posts').each(function(){
+
+      var $p = $(this);
+
+      if($p.hasClass('ac-prep')) return;
+
+      var ow = Math.ceil(
+        $p.outerWidth(true) || 0
+      );
+
+      if(ow > w) w = ow;
+
+    });
+
+    if(w <= 0){
+
+      $container.children('.posts').each(function(){
+
+        var ow = Math.ceil(
+          $(this).outerWidth(true) || 0
+        );
+
+        if(ow > w) w = ow;
+
+      });
+
+    }
+
+    if(w <= 0) w = 340;
+
+    return w;
+
+  }
+
+
+  /* ==========================================
+     COLUMN COUNT
+  ========================================== */
+
+  function getColumnCount(containerWidth, itemWidth){
+
+    var cols = Math.max(
+      1,
+      Math.floor(containerWidth / itemWidth)
+    );
+
+    if(cols > 4) cols = 4;
+
+    return cols;
+
+  }
+
+
+  /* ==========================================
+     MASONRY LAYOUT ENGINE
+  ========================================== */
+
+  function layoutPosts(){
+
+    var $items = $container.children('.posts');
+
+    if(!$items.length) return;
+
+    var containerWidth =
+      Math.round($container.width()) ||
+      Math.round($container.parent().width()) ||
+      Math.round($win.width());
+
+    var itemWidth = getPostWidth();
+
+    var cols = getColumnCount(
+      containerWidth,
+      itemWidth
+    );
+
+    var usedWidth = cols * itemWidth;
+
+    var leftOffset = Math.max(
+      0,
+      Math.floor(
+        (containerWidth - usedWidth) / 2
+      )
+    );
+
+    var heights = [];
+
+    for(var i = 0; i < cols; i++){
+      heights[i] = 0;
+    }
+
+    $container.css({
+      position:'relative',
+      height:''
+    });
+
+    $items.each(function(){
+
+      var $item = $(this);
+
+      $item.css({
+        position:'absolute',
+        display:'block'
+      });
+
+      var shortest = 0;
+
+      for(var c = 1; c < cols; c++){
+
+        if(
+          heights[c] < heights[shortest]
+        ){
+          shortest = c;
+        }
+
+      }
+
+      var itemHeight =
+        Math.ceil(
+          $item.outerHeight(true)
+        ) ||
+        Math.ceil(
+          this.getBoundingClientRect().height
+        ) ||
+        1;
+
+      var left =
+        leftOffset + shortest * itemWidth;
+
+      var top = heights[shortest];
+
+      $item.css({
+        left:left + 'px',
+        top:top + 'px',
+        zIndex:1
+      });
+
+      heights[shortest] += itemHeight;
+
+    });
+
+    var maxHeight = 0;
+
+    for(var j = 0; j < heights.length; j++){
+
+      if(heights[j] > maxHeight){
+        maxHeight = heights[j];
+      }
+
+    }
+
+    $container.css(
+      'height',
+      Math.ceil(maxHeight) + 'px'
+    );
+
+  }
+
+
+  /* ==========================================
+     REQUEST LAYOUT
+  ========================================== */
+
+  function requestLayout(){
+
+    if(layoutTimer) clearTimeout(layoutTimer);
+
+    layoutTimer = setTimeout(function(){
+
+      layoutTimer = null;
+
+      layoutPosts();
+
+    }, 90);
+
+  }
+
+
+  /* ==========================================
+     HIDE POSTS
+  ========================================== */
+
+  function hidePosts($posts){
+
+    if(!$posts || !$posts.length) return;
+
+    $posts
+      .removeClass('is-ready')
+      .addClass('ac-prep')
+      .css({
+
+        visibility:'hidden',
+        opacity:0,
+        pointerEvents:'none',
+        zIndex:-1
+
+      });
+
+  }
+
+
+  /* ==========================================
+     SHOW POSTS
+  ========================================== */
+
+  function showPosts($posts){
+
+    if(!$posts || !$posts.length) return;
+
+    $posts
+      .removeClass('ac-prep')
+      .addClass('is-ready')
+      .css({
+
+        visibility:'',
+        opacity:'',
+        pointerEvents:'',
+        zIndex:1
+
+      });
+
+  }
+
+
+  /* ==========================================
+     PROCESS AND REVEAL LAYOUT
+  ========================================== */
+
+  function layoutAndReveal($posts){
+
+    processPosts($posts);
+
+    function reveal(){
+
+      processPosts($posts);
+
+      showPosts($posts);
+
+      layoutPosts();
+
+      setTimeout(function(){
+
+        processPosts($posts);
+        layoutPosts();
+
+      }, 180);
+
+      setTimeout(function(){
+
+        processPosts($posts);
+        layoutPosts();
+
+      }, 700);
+
+      setTimeout(function(){
+
+        processPosts($posts);
+        layoutPosts();
+
+      }, 1400);
+
+    }
+
+    if($.fn.imagesLoaded){
+
+      $posts.imagesLoaded(function(){
+
+        reveal();
+
+      });
+
+    } else {
+
+      reveal();
+
+    }
+
+  }
+
+
+  /* ==========================================
+     WATCH MEDIA LOADS
+  ========================================== */
+
+  function watchMediaLoads($items){
+
+    if(!$items || !$items.length) return;
+
+    $items.find('img').each(function(){
+
+      if(this._acMediaWatchBound) return;
+
+      this._acMediaWatchBound = true;
+
+      this.addEventListener(
+        'load',
+        requestLayout,
+        false
+      );
+
+      this.addEventListener(
+        'error',
+        requestLayout,
+        false
+      );
+
+    });
+
+    $items.find('iframe').each(function(){
+
+      if(this._acMediaWatchBound) return;
+
+      this._acMediaWatchBound = true;
+
+      this.addEventListener(
+        'load',
+        requestLayout,
+        false
+      );
+
+    });
+
+  }
+
+
+  /* ==========================================
+     SETTLED LAYOUT PASSES
+  ========================================== */
+
+  function runSettledLayouts($scope){
+
+    var delays = [
+      180,
+      500,
+      1000,
+      1800,
+      2800
+    ];
+
+    for(var i = 0; i < delays.length; i++){
+
+      (function(delay){
+
+        setTimeout(function(){
+
+          if($scope && $scope.length){
+
+            processPosts($scope);
+
+          }
+
+          layoutPosts();
+
+        }, delay);
+
+      })(delays[i]);
+
+    }
+
+  }
+
+
+  /* ==========================================
+     LAYOUT EVENT BINDING
+  ========================================== */
+
+  function bindLayoutEvents(){
+
+    $doc.off('.acMasonryEvents');
+
+    $win.off('.acMasonryEvents');
+
+    $win.on(
+      'scroll.acMasonryEvents',
+      throttle(function(){
+
+        scanForNewPosts();
+
+      }, 160)
+    );
+
+    $win.on(
+      'resize.acMasonryEvents',
+      throttle(function(){
+
+        requestLayout();
+
+        setTimeout(function(){
+
+          processPosts(
+            $container.children('.posts')
+          );
+
+          layoutPosts();
+
+        }, 300);
+
+      }, 220)
+    );
+
+  }
+
+
+  /* ==========================================
+     MUTATION OBSERVER
+  ========================================== */
+
+  function initMutationObserver(){
+
+    if(!window.MutationObserver) return;
+
+    if(mutationObserver){
+
+      try{
+        mutationObserver.disconnect();
+      }catch(e){}
+
+    }
+
+    mutationObserver = new MutationObserver(function(mutations){
+
+      var found = false;
+
+      for(var i = 0; i < mutations.length; i++){
+
+        if(
+          mutations[i].addedNodes &&
+          mutations[i].addedNodes.length
+        ){
+
+          found = true;
+          break;
+
+        }
+
+      }
+
+      if(found) scanForNewPosts();
+
+    });
+
+    try{
+
+      mutationObserver.observe(
+        $container[0],
+        {
+          childList:true,
+          subtree:false
+        }
+      );
+
+    }catch(e){}
+
+  }
+
+
+  /* ==========================================
+     INFINITE SCROLL
+     — Skipped entirely when pagination
+       is enabled (visible .page-nav exists).
+  ========================================== */
+
+  function initInfiniteScrollIfPresent(){
+
+    if(!$.fn.infinitescroll) return;
+
+    /* NEW: do not init infinite scroll when pagination is on */
+
+    if(isPaginationMode()) return;
+
+    if(!document.getElementById('next')) return;
+
+    if(!document.getElementById('pagination')) return;
+
+    $container.infinitescroll({
+
+      navSelector:'#pagination',
+
+      nextSelector:'#next',
+
+      itemSelector:'.posts',
+
+      loading:{
+        selector:'#infscr-loading',
+        img:'',
+        msgText:'',
+        finishedMsg:''
+      },
+
+      bufferPx:1200,
+
+      appendCallback:false
+
+    }, function(newElements){
+
+      var $new = $(newElements).filter('.posts');
+
+      if(!$new.length){
+
+        $new = $(newElements).find('.posts');
+
+      }
+
+      if(!$new.length) return;
+
+      $new.each(function(){
+
+        $(this).data('acScanned', 1);
+
+      });
+
+      $new
+        .removeClass('is-ready')
+        .addClass('ac-prep')
+        .css({
+
+          visibility:'hidden',
+          opacity:0,
+          pointerEvents:'none',
+          display:'block',
+          position:'absolute',
+          left:'-99999px',
+          top:'0',
+          zIndex:-1
+
+        });
+
+      $container.append($new);
+
+      forceEager($new);
+
+      layoutAndReveal($new);
+
+      runSettledLayouts($new);
+
+    });
+
+  }
+
+
+  /* ==========================================
+     INITIALIZATION
+  ========================================== */
+
+  $(document).ready(function(){
+
+    $container.css('position','relative');
+
+    var $initial = $container.children('.posts');
+
+    $initial.each(function(){
+
+      $(this).data('acScanned', 1);
+
+    });
+
+    hidePosts($initial);
+
+    bindLayoutEvents();
+
+    initMutationObserver();
+
+    forceEager($initial);
+
+    layoutAndReveal($initial);
+
+    initInfiniteScrollIfPresent();
+
+    runSettledLayouts($initial);
+
+
+    /* INITIAL REVEAL FALLBACKS */
+
+    setTimeout(function(){
+
+      processPosts($initial);
+
+      showPosts($initial);
+
+      layoutPosts();
+
+    }, 800);
+
+    setTimeout(function(){
+
+      processPosts($initial);
+
+      showPosts($initial);
+
+      layoutPosts();
+
+    }, 1800);
+
+    setTimeout(function(){
+
+      processPosts($initial);
+
+      showPosts($initial);
+
+      layoutPosts();
+
+    }, 3000);
+
+  });
+
+
+})(window.jQuery);
+</script>
+{/block:IndexPage}
+
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+
+  var audio = document.getElementById("acMiniAudio");
+  var toggle = document.getElementById("acMiniToggle");
+  var icon = document.getElementById("acMiniIcon");
+  var next = document.getElementById("sbNext");
+  var title = document.getElementById("sbTrackName");
+  var artist = document.getElementById("sbTrackArtist");
+  var playlist = document.getElementById("sbPlaylist");
+  var songs = [].slice.call(document.querySelectorAll("#sbPlaylist .sb-song"));
+
+  if(!audio || !toggle || !icon || !songs.length) return;
+
+  var index = 0;
+
+  function loadSong(i){
+    if(i < 0 || i >= songs.length) i = 0;
+
+    index = i;
+    var song = songs[index];
+    var src = song.getAttribute("data-src");
+
+    if(!src) return;
+
+    audio.pause();
+    audio.src = src;	
+    audio.load();
+
+    if(title) title.innerHTML = song.getAttribute("data-title") || "Untitled";
+    if(artist) artist.innerHTML = song.getAttribute("data-artist") || "Unknown";
+
+    songs.forEach(function(s){
+      s.classList.remove("is-active");
+    });
+
+    song.classList.add("is-active");
+  }
+
+  function playSong(){
+    var playPromise = audio.play();
+
+    if(playPromise !== undefined){
+      playPromise.catch(function(){});
+    }
+  }
+
+  function showPlaying(){
+    icon.classList.remove("play-state");
+    icon.classList.add("pause-state");
+    toggle.classList.add("is-playing");
+  }
+
+  function showPaused(){
+    icon.classList.remove("pause-state");
+    icon.classList.add("play-state");
+    toggle.classList.remove("is-playing");
+  }
+
+  toggle.addEventListener("click", function(e){
+    e.preventDefault();
+    e.stopPropagation();
+
+    if(!audio.getAttribute("src")) loadSong(index);
+
+    if(audio.paused){
+      playSong();
+    } else {
+      audio.pause();
+    }
+  });
+
+  if(next){
+    next.addEventListener("click", function(e){
+      e.preventDefault();
+      e.stopPropagation();
+
+      index = (index + 1) % songs.length;
+      loadSong(index);
+      playSong();
+    });
+  }
+
+  songs.forEach(function(song, i){
+    song.addEventListener("click", function(e){
+      e.preventDefault();
+      e.stopPropagation();
+
+      loadSong(i);
+      playSong();
+    });
+  });
+
+  audio.addEventListener("play", showPlaying);
+  audio.addEventListener("pause", showPaused);
+
+  audio.addEventListener("ended", function(){
+    index = (index + 1) % songs.length;
+    loadSong(index);
+    playSong();
+  });
+
+  loadSong(0);
+  showPaused();
+
+});
+</script>
+
+<script src="https://static.tumblr.com/2pnwama/DLppehqvd/feathericons.js"></script>
+<script>feather.replace()</script>
+
+<!-- // SCROLLBAR SCRIPT // -->
+<script>
+(function(){
+  var t;
+  window.addEventListener('scroll', function(){
+    document.documentElement.classList.add('is-scrolling');
+    clearTimeout(t);
+    t = setTimeout(function(){
+      document.documentElement.classList.remove('is-scrolling');
+    }, 500);
+  }, {passive:true});
+})();
+</script>
+
+<script>
+(function(){
+  var bubble = document.querySelector('.cc');
+  if(!bubble) return;
+
+  var topPos = 22;
+  var rightPos = 22;
+  var size = 44;
+
+  document.addEventListener('mousemove', function(e){
+    var withinX = e.clientX >= (window.innerWidth - rightPos - size) &&
+                  e.clientX <= (window.innerWidth - rightPos);
+
+    var withinY = e.clientY >= topPos &&
+                  e.clientY <= (topPos + size);
+
+    if(withinX && withinY){
+      bubble.classList.add('is-hover');
+    } else {
+      bubble.classList.remove('is-hover');
+    }
+  });
+
+  document.addEventListener('mouseleave', function(){
+    bubble.classList.remove('is-hover');
+  });
+})();
+</script>
+
+<!-- // KEEP THIS FOR INFINITE SCROLL ONLY // -->
+{block:IndexPage}
+<div id="pagination" style="display:none!important;">
+  {block:NextPage}<a id="next" href="{NextPage}">next</a>{/block:NextPage}
+</div>
+<div id="infscr-loading" style="display:none!important;"></div>
+{/block:IndexPage}
+
+<!-- // VISIBLE PAGINATION // -->
+{block:IndexPage}
+{block:IfPagination}
+{block:Pagination}
+
+<nav class="page-nav" aria-label="Pagination">
+
+  {block:PreviousPage}
+  <a class="prev" href="{PreviousPage}" title="Previous Page">prev</a>
+  {/block:PreviousPage}
+
+  {block:JumpPagination length="5"}
+    {block:CurrentPage}
+      <span class="current_page">{PageNumber}</span>
+    {/block:CurrentPage}
+
+    {block:JumpPage}
+      <a href="{URL}" title="Page {PageNumber}">{PageNumber}</a>
+    {/block:JumpPage}
+  {/block:JumpPagination}
+
+  {block:NextPage}
+  <a class="next" href="{NextPage}" title="Next Page">
+    <svg class="pgn-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M9 6l6 6-6 6"/>
+    </svg>
+  </a>
+  {/block:NextPage}
+
+</nav>
+
+{/block:Pagination}
+{/block:IfPagination}
+{/block:IndexPage}
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const backTop = document.getElementById("ltop");
+
+    if (!backTop) return;
+
+    function toggleButton() {
+        if (window.scrollY > 300) {
+            backTop.classList.add("show");
+        } else {
+            backTop.classList.remove("show");
+        }
+    }
+
+    window.addEventListener("scroll", toggleButton, { passive: true });
+
+    toggleButton();
+
+    backTop.addEventListener("click", function(e){
+        e.preventDefault();
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    });
+
+});
+</script>
+
+{block:PermalinkPage}
+<script>
+(function($){
+  $(document).ready(function(){
+    if (!$.fn.pxuPhotoset) return;
+
+    $('.photo-slideshow').each(function(){
+      if (this._acPXUInited) return;
+      this._acPXUInited = true;
+
+      $(this).pxuPhotoset({
+        lightbox: true,
+        rounded: false,
+        gutter: '1px',
+        photoset: '.photo-slideshow',
+        photoWrap: '.photo-data',
+        photo: '.pxu-photo'
+      });
+    });
+
+    // Recalculate container height after photos load
+    $(window).on('load', function(){
+      $('.photo-slideshow').each(function(){
+        $(this).css('height', 'auto');
+      });
+    });
+  });
+})(window.jQuery);
+</script>
+{/block:PermalinkPage}
+</body>
+</html>
