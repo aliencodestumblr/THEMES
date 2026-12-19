@@ -476,131 +476,184 @@ body {
 
 
 /* ---------------- HOVER DO PERMALINK EM FOTO/VÍDEO ---------------- */
-.notsi{
-    --ac-bg:#000;
-    --ac-bg-hover:#181818;
-    --ac-text:#cfcfcf;
-    --ac-text-hover:#fff;
-    --ac-shadow:0 4px 12px rgba(0,0,0,.35);
-    --ac-shadow-hover:0 8px 18px rgba(0,0,0,.55);
+
+/* ==========================================
+   MINIMAL DARK HOVER PERMALINKS
+   STATIC FADE-IN — COMPACT VERSION
+========================================== */
+
+.notsi {
+  --ac-control-bg: rgba(25, 25, 25, .84);
+  --ac-control-border: rgba(255, 255, 255, .16);
+  --ac-control-color: #f5f5f5;
+  --ac-control-hover: #ffffff;
 }
 
-.notsi .npf-box{
-    position:absolute;
-    right:8px;
-    bottom:8px;
-    z-index:10;
-    pointer-events:none;
+/* POSITION */
+
+.notsi .npf-box {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  z-index: 20;
+
+  pointer-events: none;
 }
 
-.notsi .inf2{
-    display:flex;
-    align-items:center;
-    gap:2px;
+/* CONTROL ROW */
 
-    opacity:0;
-    transform:translateY(5px);
+.notsi .inf2 {
+  display: flex;
+  align-items: center;
+  gap: 4px;
 
-    pointer-events:auto;
+  opacity: 0;
+  visibility: hidden;
 
-    transition:
-        opacity .16s ease,
-        transform .16s ease;
+  pointer-events: none;
+
+  transition:
+    opacity .18s ease,
+    visibility .18s ease;
 }
 
-.notsi .inf2 a{
-    width:24px;
-    height:24px;
+/* INDIVIDUAL CONTROLS */
 
-    display:flex;
-    align-items:center;
-    justify-content:center;
+.notsi .inf2 > a,
+.notsi .inf2 > .npf-like {
+  position: relative;
 
-    padding:0!important;
-    margin:0!important;
+  width: 29px;
+  height: 26px;
 
-    background:var(--ac-bg);
-    color:var(--ac-text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
-    border:none!important;
-    outline:none;
+  box-sizing: border-box;
+  padding: 0 !important;
+  margin: 0 !important;
 
-    border-radius:1px;
+  background: var(--ac-control-bg);
+  color: var(--ac-control-color);
 
-    text-decoration:none!important;
+  border: 1px solid var(--ac-control-border) !important;
+  border-radius: 3px;
 
-    box-shadow:var(--ac-shadow);
+  text-decoration: none !important;
 
-    opacity:0;
-    transform:translateY(5px);
+  box-shadow:
+    0 2px 5px rgba(0, 0, 0, .20),
+    inset 0 1px 0 rgba(255, 255, 255, .045);
 
-    transition:
-        opacity .16s ease,
-        transform .16s ease,
-        background .16s ease,
-        color .16s ease,
-        box-shadow .16s ease;
+  cursor: pointer;
+
+  transition:
+    background .16s ease,
+    border-color .16s ease,
+    color .16s ease;
 }
 
-.notsi .inf2 a:nth-child(1){
-    transition-delay:.02s;
+/* NOTES COUNT */
+
+.notsi .npf-notes {
+  width: auto !important;
+  min-width: 44px;
+  padding: 0 7px !important;
+
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .1px;
+  font-variant-numeric: tabular-nums;
 }
 
-.notsi .inf2 a:nth-child(2){
-    transition-delay:.04s;
+/* SVG ICONS */
+
+.notsi .inf2 svg {
+  display: block;
+
+  width: 13px;
+  height: 13px;
+
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
-.notsi .inf2 a:nth-child(3){
-    transition-delay:.06s;
+/* LIKE BUTTON */
+
+.notsi .npf-like {
+  overflow: hidden;
 }
 
-.notsi .inf2 i{
-    font-size:10px;
-    line-height:1;
+/* NATIVE TUMBLR LIKE BUTTON */
+
+.notsi .ac-like-native {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+
+  display: block;
+  overflow: hidden;
+
+  opacity: 0;
 }
 
-.notsi .rb-icon{
-    width:10px;
-    height:10px;
+.notsi .ac-like-native .like_button {
+  position: absolute !important;
+  inset: 0;
+
+  display: block !important;
+
+  width: 100% !important;
+  height: 100% !important;
+
+  opacity: 1 !important;
 }
 
-.notsi .rb-icon path{
-    fill:none;
-    stroke:currentColor;
-    stroke-width:1.8;
-    stroke-linecap:round;
-    stroke-linejoin:round;
+.notsi .ac-like-native iframe {
+  display: block !important;
+
+  width: 100% !important;
+  height: 100% !important;
 }
+
+/* HOVER STATE */
+
+.notsi .inf2 > a:hover,
+.notsi .inf2 > .npf-like:hover {
+  background: rgba(55, 55, 55, .96);
+  border-color: rgba(255, 255, 255, .30) !important;
+  color: var(--ac-control-hover);
+}
+
+/* VISIBILITY ON POST HOVER */
+
+.post:hover .notsi .inf2,
+.ac-hover-on .notsi .inf2 {
+  opacity: 1;
+  visibility: visible;
+
+  pointer-events: auto;
+}
+
+/* HIDE UNWANTED DEFAULT LABELS */
 
 .notsi .ac-label,
 .notsi .inf2 a::before,
-.notsi .inf2 a::after{
-    display:none!important;
+.notsi .inf2 a::after {
+  display: none !important;
 }
 
-.notsi .inf2 a:hover{
-    background:var(--ac-bg-hover);
-    color:var(--ac-text-hover);
+/* ACCESSIBILITY */
 
-    box-shadow:var(--ac-shadow-hover);
-
-    transform:translateY(-2px);
-}
-
-.notsi .inf2 a:active{
-    transform:translateY(0);
-}
-
-.post:hover .notsi .inf2,
-.ac-hover-on .notsi .inf2{
-    opacity:1;
-    transform:translateY(0);
-}
-
-.post:hover .notsi .inf2 a,
-.ac-hover-on .notsi .inf2 a{
-    opacity:1;
-    transform:translateY(0);
+.notsi .inf2 a:focus-visible,
+.notsi .inf2 .npf-like:focus-visible {
+  outline: 1px solid #fff;
+  outline-offset: 2px;
 }
 
 /* --------- TAMANHOS DE IMAGEM + VÍDEO / NÃO ALTERAR --------- */
@@ -2045,6 +2098,103 @@ nav a:hover::after {
     }).first();
   }
 
+
+  function getNotesCount($post){
+    if(!$post || !$post.length) return '';
+
+    var directAttrs = [
+      'data-notes',
+      'data-note-count',
+      'data-notes-count'
+    ];
+
+    for(var i = 0; i < directAttrs.length; i++){
+      var value = $post.attr(directAttrs[i]);
+      if(value !== undefined && value !== null && $.trim(String(value)) !== ''){
+        var match = String(value).match(/[\d,.]+/);
+        if(match) return match[0];
+      }
+    }
+
+    var selectors = [
+      '[data-note-count]',
+      '[data-notes-count]',
+      '.note-count',
+      '.notes-count',
+      '.post-notes',
+      '.post_notes',
+      '.note_count',
+      '.notes a',
+      'a[href*="#notes"]',
+      'a[href*="/notes/"]'
+    ];
+
+    var found = '';
+
+    for(var s = 0; s < selectors.length && !found; s++){
+      $post.find(selectors[s]).each(function(){
+        var $el = $(this);
+        var raw =
+          $el.attr('data-note-count') ||
+          $el.attr('data-notes-count') ||
+          $el.attr('data-notes') ||
+          $el.text() ||
+          '';
+
+        var match = String(raw).replace(/\\s+/g, ' ').match(/[\d][\d,.]*/);
+        if(match){
+          found = match[0];
+          return false;
+        }
+      });
+    }
+
+    if(found) return found;
+
+    /* Last fallback: inspect only links that point to this post's notes/permalink. */
+    var permalink = $post.attr('data-permalink') || '';
+
+    if(permalink){
+      $post.find('a[href]').each(function(){
+        var $a = $(this);
+        if($a.closest('.notsi').length) return;
+
+        var href = $a.attr('href') || '';
+        if(href.indexOf(permalink) === -1 && href.indexOf('#notes') === -1) return;
+
+        var text = $.trim($a.text() || '');
+        var match = text.match(/[\d][\d,.]*/);
+
+        if(match && /notes?/i.test(text)){
+          found = match[0];
+          return false;
+        }
+      });
+    }
+
+    return found;
+  }
+
+  function populateNotesCount($post, $overlay){
+    if(!$post || !$post.length || !$overlay || !$overlay.length) return;
+
+    var count = getNotesCount($post);
+    var $count = $overlay.find('[data-ac-note-count], .ac-note-count').first();
+
+    if(!$count.length) return;
+
+    if(count){
+      $count.text(count);
+      $count.attr('aria-label', count + ' notes');
+      $count.closest('.npf-notes').attr('title', count + ' notes');
+      $count.closest('.npf-notes').attr('aria-label', count + ' notes');
+    } else {
+      $count.text('');
+      $count.closest('.npf-notes').attr('title', 'Notes');
+      $count.closest('.npf-notes').attr('aria-label', 'View post notes');
+    }
+  }
+
   function buildOverlayNode(){
     var tpl = document.getElementById('npf-hover-template');
 
@@ -2054,13 +2204,25 @@ nav a:hover::after {
 
     return $(
       '<div class="notsi" data-ac-hover-root>' +
-        '<div class="inf">' +
-          '<div class="npf-time" data-ac-time></div>' +
-        '</div>' +
-        '<div class="inf2">' +
-          '<a class="npf-reblog" data-ac-reblog href="#"><i class="ph ph-arrows-clockwise"></i></a>' +
-          '<a class="npf-permalink" data-ac-permalink href="#"><i class="ph ph-link-simple-horizontal"></i></a>' +
-          '<a class="npf-lightbox" data-ac-lightbox href="#"><i class="ph ph-arrows-out"></i></a>' +
+        '<div class="npf-box">' +
+          '<div class="inf2">' +
+            '<a class="npf-notes" data-ac-permalink href="#" title="Notes" aria-label="View post notes">' +
+              '<span class="ac-note-count" data-ac-note-count></span>' +
+            '</a>' +
+            '<span class="npf-like" title="Like" aria-label="Like">' +
+              '<svg viewBox="0 0 24 24" aria-hidden="true">' +
+                '<path d="M7 10.5V21H4.5A1.5 1.5 0 0 1 3 19.5V12a1.5 1.5 0 0 1 1.5-1.5H7ZM7 10.5 12 3a2.2 2.2 0 0 1 2 2.2v3.3h4.5a2.5 2.5 0 0 1 2.4 3.2l-2 7.5a2.5 2.5 0 0 1-2.4 1.8H7"></path>' +
+              '</svg>' +
+            '</span>' +
+            '<a class="npf-reblog" data-ac-reblog href="#" title="Reblog" aria-label="Reblog">' +
+              '<svg viewBox="0 0 24 24" aria-hidden="true">' +
+                '<path d="M17 3 21 7 17 11"></path>' +
+                '<path d="M3 11V9A2 2 0 0 1 5 7H21"></path>' +
+                '<path d="M7 21 3 17 7 13"></path>' +
+                '<path d="M21 13V15A2 2 0 0 1 19 17H3"></path>' +
+              '</svg>' +
+            '</a>' +
+          '</div>' +
         '</div>' +
       '</div>'
     );
@@ -2109,6 +2271,7 @@ nav a:hover::after {
     $post.find('.ac-hover-root').removeClass('ac-hover-root ac-hover-on ac-hover-root--npf-wide');
 
     var $node = buildOverlayNode();
+    populateNotesCount($post, $node);
 
     $node.find('.npf-time, [data-ac-time]').first().text(tm);
     $node.find('a.npf-reblog, [data-ac-reblog]').first().attr('href', rb);
@@ -3110,6 +3273,103 @@ nav a:hover::after {
     }).first();
   }
 
+
+  function getNotesCount($post){
+    if(!$post || !$post.length) return '';
+
+    var directAttrs = [
+      'data-notes',
+      'data-note-count',
+      'data-notes-count'
+    ];
+
+    for(var i = 0; i < directAttrs.length; i++){
+      var value = $post.attr(directAttrs[i]);
+      if(value !== undefined && value !== null && $.trim(String(value)) !== ''){
+        var match = String(value).match(/[\d,.]+/);
+        if(match) return match[0];
+      }
+    }
+
+    var selectors = [
+      '[data-note-count]',
+      '[data-notes-count]',
+      '.note-count',
+      '.notes-count',
+      '.post-notes',
+      '.post_notes',
+      '.note_count',
+      '.notes a',
+      'a[href*="#notes"]',
+      'a[href*="/notes/"]'
+    ];
+
+    var found = '';
+
+    for(var s = 0; s < selectors.length && !found; s++){
+      $post.find(selectors[s]).each(function(){
+        var $el = $(this);
+        var raw =
+          $el.attr('data-note-count') ||
+          $el.attr('data-notes-count') ||
+          $el.attr('data-notes') ||
+          $el.text() ||
+          '';
+
+        var match = String(raw).replace(/\\s+/g, ' ').match(/[\d][\d,.]*/);
+        if(match){
+          found = match[0];
+          return false;
+        }
+      });
+    }
+
+    if(found) return found;
+
+    /* Last fallback: inspect only links that point to this post's notes/permalink. */
+    var permalink = $post.attr('data-permalink') || '';
+
+    if(permalink){
+      $post.find('a[href]').each(function(){
+        var $a = $(this);
+        if($a.closest('.notsi').length) return;
+
+        var href = $a.attr('href') || '';
+        if(href.indexOf(permalink) === -1 && href.indexOf('#notes') === -1) return;
+
+        var text = $.trim($a.text() || '');
+        var match = text.match(/[\d][\d,.]*/);
+
+        if(match && /notes?/i.test(text)){
+          found = match[0];
+          return false;
+        }
+      });
+    }
+
+    return found;
+  }
+
+  function populateNotesCount($post, $overlay){
+    if(!$post || !$post.length || !$overlay || !$overlay.length) return;
+
+    var count = getNotesCount($post);
+    var $count = $overlay.find('[data-ac-note-count], .ac-note-count').first();
+
+    if(!$count.length) return;
+
+    if(count){
+      $count.text(count);
+      $count.attr('aria-label', count + ' notes');
+      $count.closest('.npf-notes').attr('title', count + ' notes');
+      $count.closest('.npf-notes').attr('aria-label', count + ' notes');
+    } else {
+      $count.text('');
+      $count.closest('.npf-notes').attr('title', 'Notes');
+      $count.closest('.npf-notes').attr('aria-label', 'View post notes');
+    }
+  }
+
   function buildOverlayNode(){
     var tpl = document.getElementById('npf-hover-template');
 
@@ -3119,13 +3379,25 @@ nav a:hover::after {
 
     return $(
       '<div class="notsi" data-ac-hover-root>' +
-        '<div class="inf">' +
-          '<div class="npf-time" data-ac-time></div>' +
-        '</div>' +
-        '<div class="inf2">' +
-          '<a class="npf-reblog" data-ac-reblog href="#"><i class="ph ph-arrows-clockwise"></i></a>' +
-          '<a class="npf-permalink" data-ac-permalink href="#"><i class="ph ph-link-simple-horizontal"></i></a>' +
-          '<a class="npf-lightbox" data-ac-lightbox href="#"><i class="ph ph-arrows-out"></i></a>' +
+        '<div class="npf-box">' +
+          '<div class="inf2">' +
+            '<a class="npf-notes" data-ac-permalink href="#" title="Notes" aria-label="View post notes">' +
+              '<span class="ac-note-count" data-ac-note-count></span>' +
+            '</a>' +
+            '<span class="npf-like" title="Like" aria-label="Like">' +
+              '<svg viewBox="0 0 24 24" aria-hidden="true">' +
+                '<path d="M7 10.5V21H4.5A1.5 1.5 0 0 1 3 19.5V12a1.5 1.5 0 0 1 1.5-1.5H7ZM7 10.5 12 3a2.2 2.2 0 0 1 2 2.2v3.3h4.5a2.5 2.5 0 0 1 2.4 3.2l-2 7.5a2.5 2.5 0 0 1-2.4 1.8H7"></path>' +
+              '</svg>' +
+            '</span>' +
+            '<a class="npf-reblog" data-ac-reblog href="#" title="Reblog" aria-label="Reblog">' +
+              '<svg viewBox="0 0 24 24" aria-hidden="true">' +
+                '<path d="M17 3 21 7 17 11"></path>' +
+                '<path d="M3 11V9A2 2 0 0 1 5 7H21"></path>' +
+                '<path d="M7 21 3 17 7 13"></path>' +
+                '<path d="M21 13V15A2 2 0 0 1 19 17H3"></path>' +
+              '</svg>' +
+            '</a>' +
+          '</div>' +
         '</div>' +
       '</div>'
     );
@@ -3174,6 +3446,7 @@ nav a:hover::after {
     $post.find('.ac-hover-root').removeClass('ac-hover-root ac-hover-on ac-hover-root--npf-wide');
 
     var $node = buildOverlayNode();
+    populateNotesCount($post, $node);
 
     $node.find('.npf-time, [data-ac-time]').first().text(tm);
     $node.find('a.npf-reblog, [data-ac-reblog]').first().attr('href', rb);
@@ -3914,32 +4187,65 @@ nav a:hover::after {
 </script>
 
 <!-- // DESIGN HTML DO HOVER DO PERMALINK DO POST // -->
+
+<!-- HOVER PERMALINK CONTROLS -->
 {block:IndexPage}
 <template id="npf-hover-template">
+
   <div class="notsi" data-ac-hover-root>
+
     <div class="npf-box">
-      <div class="inf"></div>
 
       <div class="inf2">
-        <a class="npf-reblog" data-ac-reblog href="#" aria-label="Reblog" title="Reblog">
-          <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" class="rb-icon">
-            <path d="M3 5h6l-2-2M13 11H7l2 2"></path>
+
+        <!-- NOTES COUNT -->
+        <a
+          class="npf-notes"
+          data-ac-permalink
+          href="#"
+          title="Notes"
+          aria-label="View post notes">
+
+          <span class="ac-note-count" data-ac-note-count></span>
+
+        </a>
+
+        <!-- LIKE -->
+        <span class="npf-like" title="Like" aria-label="Like">
+
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 10.5V21H4.5A1.5 1.5 0 0 1 3 19.5V12a1.5 1.5 0 0 1 1.5-1.5H7ZM7 10.5 12 3a2.2 2.2 0 0 1 2 2.2v3.3h4.5a2.5 2.5 0 0 1 2.4 3.2l-2 7.5a2.5 2.5 0 0 1-2.4 1.8H7" />
           </svg>
-          <span class="ac-label">repost</span>
+
+          <span class="ac-like-native">
+            {LikeButton}
+          </span>
+
+        </span>
+
+        <!-- REBLOG -->
+        <a
+          class="npf-reblog"
+          data-ac-reblog
+          href="#"
+          title="Reblog"
+          aria-label="Reblog">
+
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M17 3 21 7 17 11" />
+            <path d="M3 11V9A2 2 0 0 1 5 7H21" />
+            <path d="M7 21 3 17 7 13" />
+            <path d="M21 13V15A2 2 0 0 1 19 17H3" />
+          </svg>
+
         </a>
 
-        <a class="npf-permalink" data-ac-permalink href="#" aria-label="Permalink" title="Permalink">
-          <i class="ph ph-link-simple-horizontal"></i>
-          <span class="ac-label">info</span>
-        </a>
-
-        <a class="npf-lightbox" data-ac-lightbox href="#" aria-label="Lightbox" title="Expand View">
-          <i class="ph ph-arrows-out"></i>
-          <span class="ac-label">view</span>
-        </a>
       </div>
+
     </div>
+
   </div>
+
 </template>
 {/block:IndexPage}
 <!-- // END: DESIGN HTML DO HOVER DO PERMALINK DO POST // -->
