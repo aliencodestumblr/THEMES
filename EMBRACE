@@ -479,12 +479,11 @@ body {
 
 /* ==========================================
    MINIMAL DARK HOVER PERMALINKS
-   STATIC FADE-IN — COMPACT VERSION
+   COMPACT — BORDERLESS VERSION
 ========================================== */
 
 .notsi {
   --ac-control-bg: rgba(25, 25, 25, .84);
-  --ac-control-border: rgba(255, 255, 255, .16);
   --ac-control-color: #f5f5f5;
   --ac-control-hover: #ffffff;
 }
@@ -496,7 +495,6 @@ body {
   left: 10px;
   bottom: 10px;
   z-index: 20;
-
   pointer-events: none;
 }
 
@@ -509,7 +507,6 @@ body {
 
   opacity: 0;
   visibility: hidden;
-
   pointer-events: none;
 
   transition:
@@ -523,8 +520,8 @@ body {
 .notsi .inf2 > .npf-like {
   position: relative;
 
-  width: 29px;
-  height: 26px;
+  width: 26px;
+  height: 24px;
 
   display: flex;
   align-items: center;
@@ -537,20 +534,19 @@ body {
   background: var(--ac-control-bg);
   color: var(--ac-control-color);
 
-  border: 1px solid var(--ac-control-border) !important;
+  border: none !important;
   border-radius: 3px;
 
   text-decoration: none !important;
 
   box-shadow:
-    0 2px 5px rgba(0, 0, 0, .20),
-    inset 0 1px 0 rgba(255, 255, 255, .045);
+    0 2px 5px rgba(0, 0, 0, .18),
+    inset 0 1px 0 rgba(255, 255, 255, .035);
 
   cursor: pointer;
 
   transition:
     background .16s ease,
-    border-color .16s ease,
     color .16s ease;
 }
 
@@ -558,11 +554,11 @@ body {
 
 .notsi .npf-notes {
   width: auto !important;
-  min-width: 44px;
-  padding: 0 7px !important;
+  min-width: 39px;
+  padding: 0 6px !important;
 
   font-family: "Instrument Sans", sans-serif;
-  font-size: 10px;
+  font-size: 9px;
   font-weight: 600;
   letter-spacing: .1px;
   font-variant-numeric: tabular-nums;
@@ -573,8 +569,8 @@ body {
 .notsi .inf2 svg {
   display: block;
 
-  width: 13px;
-  height: 13px;
+  width: 12px;
+  height: 12px;
 
   fill: none;
   stroke: currentColor;
@@ -626,7 +622,6 @@ body {
 .notsi .inf2 > a:hover,
 .notsi .inf2 > .npf-like:hover {
   background: rgba(55, 55, 55, .96);
-  border-color: rgba(255, 255, 255, .30) !important;
   color: var(--ac-control-hover);
 }
 
@@ -636,7 +631,6 @@ body {
 .ac-hover-on .notsi .inf2 {
   opacity: 1;
   visibility: visible;
-
   pointer-events: auto;
 }
 
@@ -652,7 +646,7 @@ body {
 
 .notsi .inf2 a:focus-visible,
 .notsi .inf2 .npf-like:focus-visible {
-  outline: 1px solid #fff;
+  outline: 1px solid rgba(255, 255, 255, .7);
   outline-offset: 2px;
 }
 
