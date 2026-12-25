@@ -1,0 +1,4523 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>{Title}</title>
+<link rel="shortcut icon" href="{Favicon}">
+
+<!-- // TOOLTIP + jQUERY // -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js"></script>
+<script src="https://static.tumblr.com/iuw14ew/VSQma1786/jquery.style-my-tooltips.js"></script>
+
+<script>
+(function($){
+  $(document).ready(function(){
+    $("[title]").style_my_tooltips({
+      tip_follows_cursor: true,
+      tip_delay_time: 20,
+      tip_fade_speed: 0, 
+      attribute: "title"
+    });
+  });
+})(jQuery);
+</script>
+
+<meta name="image:Icon" content=""/>
+
+<meta name="color:Accent" content="#444444"/>
+<meta name="color:Borders" content="#EEEEEE"/>
+<meta name="color:Text" content="#444444" />
+<meta name="color:Links" content="#444444" />
+<meta name="color:Links Hover" content="#444444" />
+<meta name="color:Bio Background" content="#F7F7F7"/>
+<meta name="color:Ask Background" content="#f4f4f4"/>
+<meta name="color:Ask Text" content="#bababa"/>
+<meta name="color:Ask Border" content="#eeeeee"/>
+<meta name="color:Answer Background" content="#444444"/>
+<meta name="color:Answer Text" content="#ffffff"/>
+<meta name="color:Answer Border" content="#000000"/>
+
+<meta name="if:Dark Tumblr Control" content="">
+<meta name="if:Show caption" content=""/>
+<meta name="if:Light Shadow" content="1"/>
+<meta name="if:Dark Shadow" content=""/>
+<meta name="if:Pagination" content=""/>
+<meta name="if:Show music player" content="1">
+
+<meta name="text:Link 1" content="/"/>
+<meta name="text:Link 1 Title" content="link"/>
+<meta name="text:Link 2" content="/"/>
+<meta name="text:Link 2 Title" content="link"/>
+<meta name="text:Link 3" content="/"/>
+<meta name="text:Link 3 Title" content="link"/>
+
+<meta name="text:Ask Link Label" content="sms"/>
+
+<meta name="text:Track 1 Audio" content="https://od.lk/s/MzlfMTAxOTM1MzQ2Xw/300%20dreams.mp3">
+
+<meta name="text:Track 2 Audio" content="https://od.lk/s/MzlfMTAxOTcxNDg4Xw/I%20Do%20You%20-%20Anna%20of%20the%20North.mp3">
+
+<meta name="text:Track 3 Audio" content="https://od.lk/s/MzlfMTAxOTcxNDUwXw/A%20Million%20Miles%20Away%20-%20FM%20Attack.mp3">
+
+<meta name="text:Track 4 Audio" content="https://od.lk/s/MzlfMTAxNTQ0NDg2Xw/Superglue%20-%20PONY.mp3">
+
+<meta name="text:Track 5 Audio" content="https://od.lk/s/MzlfMTAwOTAwMjcyXw/Teeth%20-%20Mallrat.mp3">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Anton&family=Bebas+Neue&family=Inconsolata:wght@200..900&family=Inter:wght@100..900&family=Jacquard+12+Charted&family=Jersey+10&family=Micro+5&family=Montez&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Rajdhani:wght@300;400;500;600;700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Sixtyfour&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Tiny5&display=swap" rel="stylesheet">
+
+<script src="https://use.fontawesome.com/92822ad00c.js"></script>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="//code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css">
+<link rel="stylesheet" href="https://static.tumblr.com/i5s2zks/6kOohwlux/pe-icon-7-stroke.css">
+<link href="//dl.dropbox.com/s/vpi3f9s7nhpe7v7/honeybee.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.linearicons.com/free/1.0.0/icon-font.min.css">
+<script src="https://unpkg.com/ionicons@4.1.2/dist/ionicons.js"></script>
+<script src="https://static.tumblr.com/kjtbii3/44Nmyhtju/slidetoggle.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/smoothscroll/1.4.1/SmoothScroll.min.js"></script>
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+
+<style type="text/css">
+/* ---------------- PLAYER DO SPOTIFY ---------------- */
+:root{
+  --sp-scale: 0.80;
+  --sp-base-height: 80px;
+}
+
+article iframe[src*="spotify.com"],
+iframe.spotify_audio_player {
+  aspect-ratio: auto !important;
+  width: calc(100% / var(--sp-scale)) !important;
+  height: var(--sp-base-height) !important;
+  transform: scale(var(--sp-scale)) !important;
+  transform-origin: top left !important;
+  display: block;
+  border: 0;
+
+  margin-bottom: calc(var(--sp-base-height) * (var(--sp-scale) - 1) + 0px) !important;
+}
+
+figure iframe.spotify_audio_player {
+  max-height: none !important;
+  width: calc(100% / var(--sp-scale)) !important;
+}
+
+@keyframes fadein {from {opacity:0;} to {opacity:1;}}
+@-moz-keyframes fadein {from {opacity:0;} to {opacity:1;}}
+@-webkit-keyframes fadein {from {opacity:0;} to {opacity:1;}}
+@-o-keyframes fadein {from {opacity:0;} to {opacity:1;}}
+
+html, body, a, a:hover{cursor:crosshair;}
+
+/* ---------------- CONTROLES ---------------- */
+iframe.tmblr-iframe {
+    z-index: 999;
+    position: fixed;
+    top: 15px;
+
+    right: 0px;
+
+    opacity: 0.45;
+
+    width: auto;
+    padding-right: 30px;
+
+    transform: scale(0.38);
+    -webkit-transform: scale(0.38);
+
+    transform-origin: 100% 0;
+    -webkit-transform-origin: 100% 0;
+
+    transition: opacity 0.4s ease;
+
+    {block:IfDarkTumblrControl}
+    filter: invert(1);
+    {/block:IfDarkTumblrControl}
+}
+
+iframe.tmblr-iframe:hover {
+    opacity: 0.8;
+}
+
+/* ---------------- IMAGENS EXPANDIDAS ---------------- */
+.vignette, #vignette { opacity:0; }
+
+.lightbox-image, #tumblr_lightbox img {
+  z-index: 999999999;
+  box-shadow:none !important;
+  border-radius:2px !important;
+  max-width:none;
+}
+
+.tmblr-lightbox, #tumblr_lightbox {
+    z-index: 999999999;
+  background-color:rgba({RGBcolor:background},.7) !important;
+}
+
+.lightbox-image, #tumblr_lightbox img {
+  z-index: 999999999; 
+  border:5px solid {color:background}; !important;
+  box-shadow: 1px 1px 2px rgba(0,0,0,.1);
+  -moz-box-sizing:border-box;
+  box-sizing:border-box;
+}
+
+/* ---------------- ESTILO DE LINKS + MÍDIA ---------------- */
+pre, code {
+  overflow-x:auto;
+  user-select:all;
+  font-family:monospace;
+  padding:4px 6px;
+  line-height:14px;
+  background:rgba(0,0,0,.04);
+  margin:10px 0;
+}
+
+li {margin-left:-32px;}
+ul {margin-left:6px;}
+
+a, a:link, a:active, a:visited {
+  cursor:crosshair; 
+  color:{color:links};
+  text-decoration:none;
+  transition:.5s;
+}
+
+a:hover {
+  cursor:crosshair;
+  color:{color:links hover};
+  text-decoration:none;
+  transition:.5s;
+}
+
+a.read_more{
+  visibility:visible;
+  font-size:9px;
+  text-transform:uppercase;
+  font-weight:bold;
+  padding-bottom:3px;
+}
+
+p a {font-weight:700;}
+p {margin-top:0px;}
+
+
+/* --------- BLOCKQUOTE + MÍDIA NPF (FOTO/VÍDEO) --------- */
+blockquote { display:block; margin:0px; }
+
+
+blockquote img {
+   cursor:crosshair; 
+  width:calc(100% - 0);
+  height:auto;
+}
+blockquote video {
+  cursor:crosshair; 
+  width:100%;
+}
+
+img {
+  cursor:crosshair; 
+  border:0;
+  width:calc(100% - 0);
+  height:auto;
+  display:block;
+}
+
+video {
+  display:block;
+  margin:0 auto !important;
+  padding:0 !important;
+}
+
+.npf_video,
+.npf_video_container,
+.tmblr-full,
+figure.tmblr-full,
+figure,
+.npf_inst{
+  margin:0 !important;
+  padding:0 !important;
+  line-height:1 !important;
+}
+
+.npf_video::after,
+.npf_video_container::after,
+figure::after,
+.tmblr-full::after{
+  content:none !important;
+  display:none !important;
+  height:0 !important;
+}
+
+/* ---------------- BODY ---------------- */
+body {
+  color:{color:text};
+  background-color:#ffffff;
+  font:400 11px "Urbanist", sans-serif;
+  transition:1.3s;
+  letter-spacing:0.5px;
+  text-align:justify;
+  line-height:15px;
+  word-wrap:break-word;
+  -webkit-animation-name:fadeIn; animation-name:fadeIn;
+}
+
+body { overflow-y: scroll; }
+
+
+/* ------------ TÍTULOS DE CABEÇALHO DE POSTS DE TEXTO ------------ */
+.caption h1,
+.caption h2,
+.caption h3,
+.caption h4,
+.caption h5,
+.caption h6{
+  margin:0 0 10px 0!important;
+
+  font-family:'Work Sans', sans-serif!important;
+  font-weight:700!important;
+
+  color:{color:text}!important;
+
+  text-align:left!important;
+  text-transform:uppercase;
+
+  letter-spacing:.8px;
+  line-height:1.05!important;
+}
+
+.caption h1{
+  font-size:20px!important;
+}
+
+.caption h2{
+  font-size:18px!important;
+}
+
+.caption h3{
+  font-size:16px!important;
+}
+
+.caption h4{
+  font-size:14px!important;
+}
+
+.caption h5{
+  font-size:13px!important;
+}
+
+.caption h6{
+  font-size:12px!important;
+}
+
+.caption h1 + p,
+.caption h2 + p,
+.caption h3 + p,
+.caption h4 + p,
+.caption h5 + p,
+.caption h6 + p{
+  margin-top:6px!important;
+}
+
+
+/* ---------------- CONTAINER DE DESIGN DOS POSTS ---------------- */
+#posts {
+  position: relative;
+  width: min(1600px, calc(100% - 64px));
+  left: auto;
+  right: auto;
+  margin: 75px auto 50px !important;
+  transform: none !important;
+  box-sizing: border-box;
+  transition: width 0.3s ease, margin 0.3s ease;
+
+  {block:permalinkpage}
+  width: min(640px, calc(100% - 40px));
+  margin-top: 115px !important;
+  {/block:permalinkpage}
+}
+
+.posts {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border-radius: 2px;
+  overflow: hidden;
+  opacity: 1;
+  transition: opacity 0.35s ease;
+
+  {block:permalinkpage}
+  position: static !important;
+  width: 100% !important;
+  margin-top: 45px !important;
+  {/block:permalinkpage}
+}
+
+/* ---------------- LINHA DO USUÁRIO NO TOPO DO POST ---------------- */
+.post-top{
+  margin: 0 0 8px 0;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:0px;
+
+  font-family:"Rajdhani", sans-serif;
+  font-size:9px;
+  letter-spacing:1.6px;
+  text-transform:uppercase;
+
+  opacity:.68;
+}
+
+.post-top a{
+  color:{color:text};
+  text-decoration:none;
+  font-weight:800;
+}
+
+.post-top a:hover{
+  opacity:.6;
+}
+
+
+/* ------------- HOVER DO PERMALINK EM FOTO/VÍDEO ------------- */
+
+.posts .ac-hover-root{
+  position: relative;
+}
+
+.posts .ac-hover-root > .notsi{
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* MAIN RAIL */
+
+.permalink-hover.pm-rail{
+  position: absolute !important;
+
+  top: 10px !important;
+  left: 10px !important;
+  right: 10px !important;
+  bottom: auto !important;
+
+  width: auto;
+  min-height: 25px;
+  height: 25px;
+
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 5px;
+
+  background: rgba(255,255,255,.94);
+
+  border: 1px solid rgba(30,30,35,.065);
+  border-radius: 3px;
+
+  box-shadow:
+    0 4px 16px rgba(25,25,35,.055),
+    0 1px 3px rgba(25,25,35,.025);
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+
+  clip-path: inset(0 0 100% 0 round 3px);
+
+  transform: translateY(-5px);
+
+  transition:
+    opacity .22s ease,
+    visibility .22s ease,
+    clip-path .35s cubic-bezier(.2,.8,.2,1),
+    transform .3s cubic-bezier(.2,.8,.2,1);
+
+  overflow: hidden;
+}
+
+/* SUBTLE TOP HIGHLIGHT */
+
+.permalink-hover.pm-rail::before{
+  content: "";
+
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+
+  height: 1px;
+
+  background: rgba(255,255,255,.95);
+
+  pointer-events: none;
+}
+
+/* HOVER REVEAL */
+
+.posts:hover .permalink-hover.pm-rail{
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+
+  clip-path: inset(0 0 0 0 round 3px);
+
+  transform: translateY(0);
+}
+
+/* =========================================
+   INDIVIDUAL PERMALINK ITEMS
+========================================= */
+
+.pm-rail-item{
+  position: relative;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  height: 23px;
+  box-sizing: border-box;
+
+  padding: 0 9px;
+
+  color: rgba(35,36,40,.72);
+  text-decoration: none;
+
+  font: 700 10px "Rajdhani", sans-serif;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+
+  white-space: nowrap;
+
+  opacity: 0;
+  transform: translateY(3px);
+
+  transition:
+    opacity .22s ease .08s,
+    transform .25s ease .08s,
+    color .2s ease,
+    background .2s ease;
+}
+
+/* STAGGERED REVEAL */
+
+.posts:hover .pm-rail-item{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.posts:hover .pm-rail-item.pm-center{
+  transition-delay: .13s;
+}
+
+.posts:hover .pm-rail-item.pm-right{
+  transition-delay: .18s;
+}
+
+/* LEFT: NOTES */
+
+.pm-rail-item.pm-left{
+  gap: 7px;
+  justify-content: flex-start;
+  padding-left: 7px;
+}
+
+.pm-rail-item .label{
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  opacity: .48;
+}
+
+.pm-rail-item .value{
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .4px;
+  color: rgba(25,26,30,.85);
+}
+
+/* CENTER: TIME AGO */
+
+.pm-rail-item.pm-center{
+  flex: 1;
+
+  height: 14px;
+
+  margin: 0 5px;
+
+  border-left: 1px solid rgba(0,0,0,.075);
+  border-right: 1px solid rgba(0,0,0,.075);
+
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .8px;
+
+  color: rgba(35,36,40,.62);
+
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* RIGHT: REBLOG */
+
+.pm-rail-item.pm-right{
+  justify-content: flex-end;
+
+  padding-right: 7px;
+
+  font-size: 9px;
+  letter-spacing: 1.5px;
+
+  color: rgba(35,36,40,.55);
+}
+
+/* HOVER INTERACTIONS */
+
+.pm-rail-item:hover{
+  color: rgba(15,16,20,.95);
+}
+
+.pm-rail-item.pm-left:hover .value{
+  color: #111111;
+}
+
+.pm-rail-item.pm-center:hover{
+  color: #111111;
+}
+
+.pm-rail-item.pm-right:hover{
+  color: #111111;
+}
+
+/* =========================================
+   PERMALINK PAGE
+========================================= */
+
+{block:PermalinkPage}
+
+.permalink-hover.pm-rail{
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+
+  clip-path: inset(0 0 0 0 round 3px) !important;
+
+  transform: none !important;
+}
+
+.pm-rail-item,
+.pm-rail-item.pm-center{
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+{/block:PermalinkPage}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce){
+
+  .permalink-hover.pm-rail,
+  .pm-rail-item{
+    transition: none !important;
+    animation: none !important;
+    transform: none !important;
+  }
+
+}
+
+/* --------- TAMANHOS DE IMAGEM + VÍDEO / NÃO ALTERAR --------- */
+.posts img{
+  width:100%;
+  {block:permalinkpage}
+  width:100%;
+  {/block:permalinkpage}
+  transition:1s;
+}
+
+.video{
+  width:100%;
+  {block:permalinkpage}
+  width:100%;
+  {/block:permalinkpage}
+}
+
+.vsanna{ display:none; }
+
+
+/* ---------------- ROLAGEM INFINITA ---------------- */
+#infscr-loading{
+  position:absolute;
+  bottom:0;
+  margin-left:50%;
+  left:0px;
+  text-align:center;
+}
+
+#infscr-loading img{
+  display:none;
+  width:20px;
+  height:20px;
+}
+
+
+/* EFEITO DE CARREGAMENTO SUAVE */
+{block:IndexPage}
+.posts{
+  transition: opacity .75s ease, transform .75s ease;
+}
+
+.posts.is-ready{
+  opacity:1;
+  transform: translateY(0);
+}
+{/block:IndexPage}
+/* FIM DO EFEITO DE CARREGAMENTO SUAVE */
+
+
+/* ---------------- BARRA DE ROLAGEM ---------------- */
+::-webkit-scrollbar{ width:8px; } ::-webkit-scrollbar-track{ background: transparent; } ::-webkit-scrollbar-thumb{ background: transparent; border-radius: 3px; } .is-scrolling ::-webkit-scrollbar-thumb{ background: {color:Accent}; } .is-scrolling ::-webkit-scrollbar-thumb:hover{ box-shadow: 0 0 6px rgba({RGBcolor:Accent}, .45); } *{ scrollbar-width: thin; scrollbar-color: transparent transparent; } .is-scrolling{ scrollbar-color: {color:Accent} transparent; }
+
+
+/* ---------------- PAGINAÇÃO ---------------- */
+.page-nav{
+  width:min(700px, calc(100% - 40px));
+  margin:50px auto 80px!important;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:6px;
+
+  font-family:"Rajdhani",sans-serif;
+  font-size:9px;
+  font-weight:800;
+  letter-spacing:1.4px;
+  text-transform:uppercase;
+}
+
+.page-nav a,
+.page-nav span{
+  min-width:31px;
+  height:30px;
+  padding:0 10px;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  background:rgba(255,255,255,.04);
+  border:1px solid {color:Borders};
+  border-radius:2px;
+
+  color:{color:Links};
+  text-decoration:none!important;
+
+  box-sizing:border-box;
+
+  transition:.22s ease;
+}
+
+.page-nav a:hover{
+  background:{color:Links};
+  border-color:{color:Links};
+  color:#000;
+  transform:translateY(-2px);
+}
+
+.page-nav .current_page{
+  background:{color:Links};
+  border-color:{color:Links};
+  color:#000;
+}
+
+.page-nav .prev,
+.page-nav .next{
+  min-width:68px;
+}
+
+.page-nav .disabled{
+  opacity:.25;
+  pointer-events:none;
+}
+
+
+/* ---------------- PERMALINK DO POST (INFERIOR) ---------------- */
+{block:IndexPage}
+.post-footer {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 100% !important;
+  margin-top: 5px !important;
+  padding: 4px 0 !important;
+  box-sizing: border-box !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+}
+
+.pf-left, .pf-right {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+.pf-icon-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 30px !important;
+  height: 30px !important;
+  border-radius: 50% !important;
+  color: #555555 !important;
+  background: transparent !important;
+  text-decoration: none !important;
+  transition: all 0.2s ease !important;
+}
+
+.pf-icon-btn:hover {
+  background: #f0f0f0 !important;
+  color: #000000 !important;
+  transform: scale(1.05) !important;
+}
+
+.pf-notes-pill {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  padding: 4px 10px !important;
+  border-radius: 20px !important;
+  background: #f5f5f7 !important;
+  color: #1d1d1f !important;
+  text-decoration: none !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  transition: background 0.2s ease !important;
+}
+
+.pf-notes-pill:hover {
+  background: #e8e8ed !important;
+}
+
+.pf-icon-btn svg {
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+}
+{/block:IndexPage}
+
+/* ------- INFORMAÇÕES DA PÁGINA DE PERMALINK ------- */
+{block:PermalinkPage}
+
+.perma{
+  width:640px;
+  margin:14px auto 100px auto;
+  font-family:"Rajdhani", sans-serif;
+  text-align:left;
+  text-transform:uppercase;
+  letter-spacing:1px;
+
+  background:transparent !important;
+  box-shadow:none !important;
+  border:0 !important;
+}
+
+.perma-info{
+  width:640px;
+  margin:0px auto 22px auto;
+  padding:0;
+  font-size:9px;
+  line-height:1.7;
+  opacity:.75;
+  box-sizing:border-box;
+}
+
+.perma-info a{
+  text-decoration:none;
+  font-weight:700;
+  color:{color:Text};
+  transition:opacity .12s linear;
+}
+
+.perma-info a:hover{ 
+  opacity:.55; 
+}
+
+.perma-info .note-total{
+  display:block;
+  margin-top:8px;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:1.6px;
+  opacity:1;
+}
+
+ol.notes{
+   width:640px;
+  margin:0 auto !important;
+  padding:0 !important;
+  list-style:none;
+  font-size:9.5px;
+  letter-spacing:1px;
+  line-height:16px;
+  box-sizing:border-box;
+
+  background:#ffffff;
+}
+
+ol.notes li.note{
+  width:100%;
+  margin:0 !important;
+  padding:7px 15px;
+  border-bottom:1px solid rgba(0,0,0,.05);
+  display:block;
+  box-sizing:border-box;
+  transition:opacity .12s linear;
+}
+
+ol.notes li:last-child{ 
+  border-bottom:none; 
+}
+
+ol.notes li.note:hover{ 
+  opacity:.6; 
+}
+
+ol.notes li.note img.avatar{ 
+  display:none; 
+}
+
+ol.notes li a{
+  font-weight:700;
+  text-decoration:none;
+  color:{color:Text};
+}
+
+ol.notes li a:hover{ 
+  opacity:.6; 
+}
+
+ol.notes li.note:before,
+ol.notes li.like:before,
+ol.notes li.reblog:before,
+ol.notes li.original_post:before,
+ol.notes li.reply:before{
+  content:none !important;
+  display:none !important;
+}
+
+.more_notes_link,
+.notes .more_notes_link,
+ol.notes .more_notes_link{
+  display:block !important;
+  width:640px;
+  padding:10px 15px !important;
+  box-sizing:border-box;
+  text-align:center;
+  font-family:"Rajdhani", sans-serif;
+  font-size:9px;
+  font-weight:800;
+  text-transform:uppercase;
+  letter-spacing:1.4px;
+  color:{color:Text} !important;
+  background:rgba(0,0,0,.025);
+  text-decoration:none !important;
+}
+
+.more_notes_link:hover{
+  opacity:.65;
+}
+
+.posts{
+  background:transparent !important;
+  box-shadow:none !important;
+  padding:0 !important;
+}
+
+.posts > .post,
+.posts > article,
+.posts > .entry-content,
+.posts > .post-content{
+  padding:15px !important;
+
+  box-sizing:border-box !important;
+}
+
+.perma,
+ol.notes{
+  width:640px !important;
+  margin-left:auto !important;
+  margin-right:auto !important;
+}
+{/block:PermalinkPage}
+
+
+/* ÁUDIOS */
+.album{ margin-left: 20px; }
+.player{ opacity:1; pointer-events:auto; margin:0; }
+.art, .track{ display:none; }
+
+
+/* DESIGN DO POST DE ASK */
+.ask-wrap{ margin-bottom:14px; }
+
+.asker{
+  font-family:"Rajdhani", sans-serif;
+  font-size:10px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+  margin:0 0 6px 0;
+  color:{color:text};
+  opacity:.75;
+}
+
+.asker a{
+  color:{color:links};
+  font-weight:700;
+  text-decoration:none;
+  transition:color .12s linear, opacity .12s linear;
+}
+
+.asker a:hover{
+  color:{color:links hover};
+  opacity:.9;
+}
+
+.bubble{
+  position:relative;
+  display:inline-block;
+  max-width:92%;
+  padding:10px 12px;
+  border-radius:12px;
+  line-height:1.45;
+  font-size:11px;
+  word-wrap:break-word;
+  overflow-wrap:break-word;
+  box-shadow:0 2px 8px rgba(0,0,0,.06);
+  border:1px solid rgba(0,0,0,.08);
+}
+
+.ask{
+  background:{color:Ask background};
+  color:{color:Ask Text};
+  border-color:{color:Ask Border};
+}
+
+.answer{ margin-top:8px; text-align:right; }
+
+.answer .bubble{
+  background:{color:Answer Background};
+  color:{color:Answer Text};
+  border-color:{color:Answer Border};
+  box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.answer img{
+  width:100%;
+  border-radius:8px;
+  margin-top:10px;
+  display:block;
+}
+
+.bubble a{
+  color:inherit;
+  text-decoration:underline;
+  text-underline-offset:2px;
+  text-decoration-thickness:1px;
+  opacity:.95;
+}
+
+.bubble a:hover{ opacity:1; }
+
+
+/* CITAÇÃO */
+.quote{
+  text-align:justify;
+  line-height:15px;
+  margin-bottom:-5px;
+  margin-top:0px;
+  margin-left:0px;
+  margin-right:0px;
+  padding:20px;
+}
+.quote:first-letter{ text-transform:uppercase; }
+.sourceqt{
+  margin-top:0px;
+  margin-left:20px;
+  margin-right:20px;
+  margin-bottom:20px;
+  color:{color:links};
+  width:auto;
+  text-align:justify;
+  text-transform:normal;
+  font-weight:bold;
+}
+.sourceqt:before{
+  float:left;
+  margin-top:0px;
+  margin-left:2px;
+  margin-right:5px;
+  color:{color:accent};
+  content:"━";
+}
+
+
+/* CHAT */
+.chatitle{
+  margin-top:20px;
+  margin-bottom:-11px;
+  margin-left:20px;
+  margin-right:20px;
+  width:auto;
+  color:{color:accent};
+  font-size:9px;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  text-align:center;
+  font-weight:bold;
+  border-bottom:1px solid #eee;
+  z-index:9999999999;
+}
+.chat ul{
+  margin-top:-1px;
+  margin-bottom:10px;
+  margin-left:41px;
+  margin-right:10px;
+  padding:10px;
+}
+.chat li{
+  padding:10px;
+  list-style-type:none;
+}
+span.chats{
+  color:{color:text};
+  font-size:9px;
+  font-weight:bold;
+  text-transform:uppercase;
+  letter-spacing:.1em;
+}
+.chat li:nth-child(odd){
+  border-left:1px solid #eee;
+  border-bottom:1px solid #eee;
+}
+.chat li:nth-child(even){
+  border-right:1px solid #eee;
+  border-bottom:1px solid #eee;
+}
+
+
+/* LINKS */
+.host{ margin-top:5px; margin-bottom:20px; }
+.host a{
+  background:#fff;
+  margin-top:20px;
+  text-transform:uppercase;
+  font-size:8px;
+  text-align:left;
+  padding:3px 10px 3px 10px;
+  border-bottom-right-radius:5px;
+  border-top-right-radius:5px;
+  border:1px solid #eee;
+}
+.host:before{
+  float:left;
+  margin-top:-1px;
+  margin-left:20px;
+  margin-right:-1px;
+  margin-bottom:15px;
+  background:#fff;
+  font-family:'FontAwesome';
+  content:"\f1d8";
+  color:{color:accent};
+  font-size:9px;
+  padding:0px 5px 1px 5px;
+  border-bottom-left-radius:5px;
+  border-top-left-radius:5px;
+  border:1px solid #eee;
+}
+.link-dsc{
+  margin-top:5px;
+  margin-left:20px;
+  margin-right:20px;
+  margin-bottom:15px;
+  padding-top:10px;
+  border-top:1px solid #eee;
+}
+
+
+/* ---------------- DETALHES NPF — IMPORTANTE! ---------------- */
+.caption,
+.caption p{
+  margin-top:0px !important;
+  line-height:1.3 !important;
+}
+
+p > a.tumblr_blog{ display:none !important; }
+p > a.tumblr_blog::after{ content:none !important; }
+p:has(> a.tumblr_blog){ display:none !important; }
+a.tumblr_blog{ display:none !important; }
+
+
+.caption p:has(> a[href^="https://64.media.tumblr.com/"]),
+.caption p:has(> a[href^="https://va.media.tumblr.com/"]),
+.caption p:has(> a[href*="media.tumblr.com/"]) {
+  display:none !important;
+}
+
+.caption a[href^="https://64.media.tumblr.com/"],
+.caption a[href^="https://va.media.tumblr.com/"],
+.caption a[href*="media.tumblr.com/"]{
+  font-size:0 !important;
+  line-height:0 !important;
+  opacity:0 !important;
+  display:block !important;
+  height:0 !important;
+  overflow:hidden !important;
+  pointer-events:none !important;
+}
+
+.posts.has-npf-media .reblog-header,
+.posts.has-npf-media .reblog-list-header,
+.posts.has-npf-media .tmblr-attribution,
+.posts.has-npf-media .npf_username,
+.posts.has-npf-media .npf_blog,
+.posts.has-npf-media header,
+.posts.has-npf-media .reblogger,
+.posts.has-npf-media .reblog-from,
+.posts.has-npf-media .reblog_from{
+  display:none !important;
+}
+
+.posts a::before,
+.posts a::after,
+.caption a::before,
+.caption a::after{
+  content:"" !important;
+}
+
+/* ---------------- TOOLTIP + VOLTAR AO TOPO ---------------- */
+#s-m-t-tooltip {
+  position: absolute;
+  max-width: 220px;
+  padding: 6px 10px;
+  margin-top: 13px;
+
+  background: #ffffff;
+  border: 1px solid rgba(30, 30, 40, 0.075);
+  border-radius: 4px;
+
+  font-family: "Rajdhani", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.65px;
+  line-height: 1.25;
+
+  color: {color:text};
+
+  z-index: 9999999999;
+  pointer-events: none;
+
+  opacity: 0;
+  transform: translateY(5px);
+
+  box-shadow:
+    0 5px 18px rgba(25, 25, 35, 0.045),
+    0 1px 3px rgba(25, 25, 35, 0.025);
+
+  transition:
+    opacity 0.18s ease,
+    transform 0.22s cubic-bezier(.2,.7,.3,1),
+    box-shadow 0.2s ease;
+}
+
+/* VISIBLE STATE */
+
+#s-m-t-tooltip[style*="display: block"],
+#s-m-t-tooltip:not([style*="display: none"]) {
+  opacity: 1;
+  transform: translateY(0);
+
+  box-shadow:
+    0 7px 22px rgba(25, 25, 35, 0.055),
+    0 1px 4px rgba(25, 25, 35, 0.025);
+}
+
+
+/* =========================================
+   ALIENCODES — REFINED BACK TO TOP
+========================================= */
+
+#ltop {
+  position: fixed;
+  right: 27px;
+  bottom: 27px;
+
+  width: 50px;
+  height: 50px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+
+  box-sizing: border-box;
+
+  background: #080808;
+  color: #fff;
+
+  border: 1px solid rgba(255,255,255,.09);
+  border-radius: 2px;
+
+  text-decoration: none;
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+
+  transform: translateY(7px);
+
+  transition:
+    opacity .3s ease,
+    visibility .3s ease,
+    transform .3s cubic-bezier(.2,.8,.2,1),
+    background .25s ease,
+    border-color .25s ease;
+
+  z-index: 10000;
+}
+
+
+/* VISIBLE */
+
+#ltop.show {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+
+  transform: translateY(0);
+}
+
+
+/* ARROW */
+
+#ltop svg {
+  display: block;
+
+  width: 15px;
+  height: 15px;
+
+  flex-shrink: 0;
+
+  stroke: currentColor;
+  stroke-width: 1.45;
+
+  transition:
+    transform .3s cubic-bezier(.2,.8,.2,1),
+    color .25s ease;
+}
+
+
+/* LABEL */
+
+#ltop .top-label {
+  display: block;
+
+  font-family: "Rajdhani", sans-serif;
+  font-size: 8px;
+  font-weight: 700;
+
+  letter-spacing: 1.8px;
+  line-height: 1;
+
+  color: inherit;
+
+  padding-left: 1.8px;
+
+  transition: color .25s ease;
+}
+
+
+/* HOVER */
+
+#ltop:hover {
+  background: #111;
+  border-color: rgba(56,151,240,.65);
+}
+
+#ltop:hover svg {
+  transform: translateY(-2px);
+  color: #3897f0;
+}
+
+#ltop:hover .top-label {
+  color: #fff;
+}
+
+
+/* FOCUS */
+
+#ltop:focus-visible {
+  outline: 1px solid #3897f0;
+  outline-offset: 3px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  #ltop {
+    right: 18px;
+    bottom: 20px;
+
+    width: 47px;
+    height: 47px;
+  }
+}
+
+.posts.has-npf-media .post-top{
+  display:none !important;
+}
+
+.posts .media-wrap{
+  position:relative;
+  overflow:hidden;
+}
+
+{block:IndexPage}
+.posts { opacity: 1; z-index: 1; }
+{/block:IndexPage}
+
+.posts.has-npf-media .post-footer{ display:none !important; }
+.posts.has-npf-media .reblog-header::after,
+.posts.has-npf-media .reblog-header a::after,
+.posts.has-npf-media a.tumblr_blog::after{
+  content:none !important;
+  display:none !important;
+}
+
+.post-footer{
+  line-height:1 !important;
+}
+
+.post-footer svg,
+.post-footer a svg,
+.post-footer .pf-btn svg{
+  width:12px !important;
+  height:12px !important;
+  min-width:12px !important;
+  min-height:12px !important;
+  max-width:12px !important;
+  max-height:12px !important;
+  display:block !important;
+  flex:0 0 12px !important;
+}
+
+.posts > svg,
+.posts .post-footer + svg{
+  width:12px !important;
+  height:12px !important;
+  max-width:12px !important;
+  max-height:12px !important;
+}
+
+.posts img{ display:block; width:100%; height:auto; }
+/* DIVERSOS / IMPORTANTE! NÃO APAGAR! */
+
+.photoset-static{
+  display:flex;
+  flex-direction:column;
+  gap:1px;
+}
+
+.photoset-item{
+  display:block;
+}
+
+{block:IndexPage}
+#posts{
+  position:relative;
+}
+
+.posts{
+  box-sizing:border-box;
+}
+
+.posts:not(.is-ready){
+  opacity:0;
+  pointer-events:none;
+}
+{/block:IndexPage}
+
+#site-header{
+  position: relative;
+  z-index: 9998;
+
+  width: min(920px, calc(100% - 40px));
+  margin: 54px auto 38px;
+  padding: 14px 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+
+  box-sizing: border-box;
+
+  background: transparent;
+  border: none;
+  user-select: none;
+}
+
+
+/* ==========================================
+   LEFT GROUP: AVATAR + IDENTITY
+========================================== */
+
+.header-top-row{
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-shrink: 0;
+}
+
+
+/* ==========================================
+   PROFILE AVATAR
+========================================== */
+
+.header-avatar{
+  position: relative;
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  text-decoration: none;
+  isolation: isolate;
+}
+
+.header-avatar::before{
+  content: "";
+  position: absolute;
+  inset: -3.5px;
+  border-radius: 50%;
+
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    transparent 45deg,
+    #e5e5e5 90deg,
+    #999 155deg,
+    #c5c5c5 210deg,
+    #ededed 270deg,
+    transparent 330deg,
+    transparent 360deg
+  );
+
+  animation: avatarOrbit 4s linear infinite;
+  z-index: -1;
+}
+
+.header-avatar::after{
+  content: "";
+  position: absolute;
+  inset: -1.5px;
+  border-radius: 50%;
+  background: #fff;
+  z-index: -1;
+}
+
+.header-avatar img{
+  display: block;
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+@keyframes avatarOrbit{
+  to{
+    transform: rotate(360deg);
+  }
+}
+
+
+/* ==========================================
+   HEADER IDENTITY
+========================================== */
+
+.header-identity{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+}
+
+.header-title-row{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.header-title{
+  margin: 0;
+
+  font-family: "Rajdhani", sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  line-height: 1.05;
+
+  color: {color:text};
+  white-space: nowrap;
+}
+
+.header-subtitle{
+  margin: 0;
+
+  font-family: "Rajdhani", sans-serif;
+  font-size: 12.5px;
+  font-weight: 500;
+  letter-spacing: 0.7px;
+  line-height: 1.25;
+
+  color: {color:text};
+  opacity: 0.62;
+}
+
+
+/* ==========================================
+   VERIFIED BADGE
+========================================== */
+
+.verified-badge{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 22px;
+  height: 22px;
+  flex: 0 0 22px;
+
+  position: relative;
+  line-height: 0;
+  vertical-align: middle;
+}
+
+.verified-badge svg{
+  display: block;
+  width: 22px;
+  height: 22px;
+
+  overflow: visible;
+  filter: drop-shadow(0 1px 1px rgba(29,155,240,.12));
+}
+
+.verified-badge .badge-shape{
+  fill: #45B8F5;
+}
+
+.verified-badge .badge-check{
+  fill: none;
+  stroke: #fff;
+  stroke-width: 2.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+
+/* ==========================================
+   RIGHT GROUP: NAVIGATION + PLAYER
+========================================== */
+
+.header-right-group{
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 17px;
+
+  min-width: 0;
+  margin-left: auto;
+}
+
+
+/* ==========================================
+   HEADER NAVIGATION
+========================================== */
+
+#nav-links{
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-width: 0;
+}
+
+#nav-links .nav-row{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+#nav-links .nav-item{
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+
+  padding: 5px 12px;
+  border-radius: 999px;
+
+  font: 600 12.5px "Rajdhani", sans-serif;
+  letter-spacing: 0.9px;
+  text-transform: lowercase;
+
+  color: {color:text};
+  text-decoration: none;
+  opacity: 0.72;
+  white-space: nowrap;
+
+  transition: opacity .2s ease, background-color .2s ease, transform .2s ease;
+}
+
+#nav-links .nav-item + .nav-item::before{
+  content: "";
+  position: absolute;
+  left: -5px;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+#nav-links .nav-item:hover,
+#nav-links .nav-item:focus-visible{
+  opacity: 1;
+  background: rgba(0, 0, 0, 0.045);
+  transform: translateY(-1px);
+}
+
+
+/* ==========================================
+   HEADER MUSIC PLAYER
+========================================== */
+
+#sb-music{
+  position: relative;
+
+  left: auto;
+  bottom: auto;
+
+  z-index: auto;
+  flex-shrink: 0;
+
+  margin: 0;
+  padding-left: 15px;
+
+  border-left: 1px solid rgba(0,0,0,.09);
+}
+
+.modern-audio-player{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 13px;
+
+  padding: 0;
+
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+
+/* PLAYER BUTTONS */
+
+.player-controls-group{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.skip-btn,
+.play-pause-btn-rect{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 23px;
+  height: 25px;
+
+  padding: 0;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: {color:text};
+
+  cursor: pointer;
+
+  opacity: .55;
+
+  transition: opacity .2s ease;
+}
+
+.skip-btn:hover,
+.play-pause-btn-rect:hover{
+  opacity: 1;
+}
+
+.skip-btn svg{
+  display: block;
+  width: 13px;
+  height: 13px;
+  fill: currentColor;
+}
+
+.play-pause-btn-rect svg{
+  display: block;
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+}
+
+.pause-icon{
+  display: none !important;
+}
+
+.modern-audio-player.is-playing .play-icon{
+  display: none !important;
+}
+
+.modern-audio-player.is-playing .pause-icon{
+  display: block !important;
+}
+
+
+/* HIDDEN PLAYLIST */
+
+.sb-hidden-playlist{
+  display: none !important;
+}
+
+
+/* ==========================================
+   RESPONSIVE HEADER
+========================================== */
+
+@media (max-width: 900px){
+
+  #site-header{
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px 22px;
+  }
+
+  .header-top-row{
+    justify-content: center;
+  }
+
+  .header-right-group{
+    justify-content: center;
+    margin-left: 0;
+  }
+
+}
+
+@media (max-width: 760px){
+
+  #site-header{
+    flex-direction: column;
+    align-items: center;
+    gap: 13px;
+  }
+
+  .header-right-group{
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  #nav-links,
+  #nav-links .nav-row{
+    justify-content: center;
+  }
+
+  #sb-music{
+    padding-left: 0;
+    border-left: none;
+  }
+
+}
+
+@media (max-width: 600px){
+
+  #site-header{
+    width: calc(100% - 24px);
+    margin: 26px auto 26px;
+    padding: 10px 10px 14px;
+    gap: 11px;
+  }
+
+  .header-top-row{
+    gap: 12px;
+  }
+
+  .header-avatar,
+  .header-avatar img{
+    width: 44px;
+    height: 44px;
+  }
+
+  .header-title{
+    font-size: 18px;
+    letter-spacing: 1.4px;
+  }
+
+  .header-subtitle{
+    font-size: 11.5px;
+  }
+
+  .verified-badge,
+  .verified-badge svg{
+    width: 18px;
+    height: 18px;
+    flex-basis: 18px;
+  }
+
+  .header-right-group{
+    gap: 9px;
+  }
+
+  #nav-links .nav-row{
+    gap: 4px 10px;
+  }
+
+  #nav-links .nav-item{
+    padding: 4px 9px;
+    font-size: 11.5px;
+  }
+
+  #nav-links .nav-item + .nav-item::before{
+    display: none;
+  }
+
+}
+
+.ask-popup-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+
+  display: none;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+
+  background: rgba(239, 243, 248, .42);
+
+  backdrop-filter: blur(19px);
+  -webkit-backdrop-filter: blur(19px);
+}
+
+.ask-popup-overlay.is-open {
+  display: flex;
+}
+
+.ask-popup-content {
+  position: relative;
+
+  width: 640px;
+  max-width: 100%;
+
+  overflow: hidden;
+
+  background: rgba(255, 255, 255, .91);
+
+  backdrop-filter: blur(38px) saturate(140%);
+  -webkit-backdrop-filter: blur(38px) saturate(140%);
+
+  border: 1px solid rgba(255,255,255,.96);
+  border-radius: 12px;
+
+  box-shadow:
+    0 22px 70px rgba(38,48,65,.065),
+    0 3px 12px rgba(38,48,65,.025),
+    inset 0 1px 0 rgba(255,255,255,.95);
+
+  animation: askPopupIn .3s ease both;
+}
+
+@keyframes askPopupIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.ask-header {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  min-height: 108px;
+
+  padding: 24px 30px;
+
+  background: transparent;
+}
+
+.ask-heading-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+
+.ask-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-family: "Rajdhani", sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  color: #a2abb6;
+}
+
+.ask-eyebrow:before {
+  content: "";
+
+  width: 13px;
+  height: 1px;
+
+  background: #a5c6e2;
+}
+
+
+.ask-title {
+  margin: 0;
+
+  font-family: "Rajdhani", sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+
+  letter-spacing: .7px;
+  line-height: 1.2;
+
+  text-transform: uppercase;
+
+  color: #3c4651;
+}
+
+
+.ask-subtitle {
+  margin: 2px 0 0;
+
+  font-family: "Urbanist", sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+
+  line-height: 1.5;
+
+  color: #929ca8;
+}
+
+.ask-recipient {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  margin-right: 29px;
+
+  font-family: "Rajdhani", sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+
+  letter-spacing: 1px;
+
+  color: #9da7b2;
+}
+
+.ask-recipient-dot {
+  width: 5px;
+  height: 5px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+  background: #a1c5e3;
+}
+
+
+.ask-close-btn {
+  position: absolute !important;
+
+  top: 15px !important;
+  right: 15px !important;
+
+  z-index: 20 !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  box-sizing: border-box !important;
+
+  width: 25px !important;
+  height: 25px !important;
+  min-width: 25px !important;
+  min-height: 25px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  border: none !important;
+  outline: none !important;
+  border-radius: 50% !important;
+
+  background: rgba(239,242,246,.85) !important;
+
+  color: #929daa !important;
+
+  font-family: Arial, sans-serif !important;
+  font-size: 17px !important;
+  font-weight: 300 !important;
+  line-height: 25px !important;
+
+  text-align: center !important;
+
+  cursor: pointer !important;
+
+  appearance: none !important;
+  -webkit-appearance: none !important;
+
+  transform: none !important;
+
+  transition:
+    background .2s ease,
+    color .2s ease !important;
+}
+
+
+.ask-close-btn:before,
+.ask-close-btn:after {
+  display: none !important;
+  content: none !important;
+}
+
+
+.ask-close-btn:hover {
+  background: #e9eef4 !important;
+  color: #45515e !important;
+
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+.ask-close-btn:focus,
+.ask-close-btn:active {
+  outline: none !important;
+  transform: none !important;
+}
+
+.ask-header:after {
+  content: "";
+
+  position: absolute;
+
+  left: 30px;
+  right: 30px;
+  bottom: 0;
+
+  height: 1px;
+
+  background: rgba(219,225,232,.65);
+}
+
+
+.ask-iframe-wrap {
+  display: block;
+
+  position: relative;
+
+  width: 100%;
+  height: 193px;
+
+  margin: 0;
+  padding: 0;
+
+  overflow: hidden;
+
+  background: transparent;
+}
+
+.ask-iframe-wrap iframe {
+  display: block;
+
+  width: 100%;
+  height: 193px;
+
+  margin: 0;
+  padding: 0;
+
+  border: 0;
+  outline: 0;
+
+  background: transparent;
+}
+
+@media (max-width: 520px) {
+
+  .ask-popup-content {
+    width: 100%;
+    border-radius: 11px;
+  }
+
+  .ask-header {
+    min-height: 103px;
+    padding: 23px 21px;
+  }
+
+  .ask-title {
+    font-size: 20px;
+  }
+
+  .ask-recipient {
+    display: none;
+  }
+
+  .ask-header:after {
+    left: 21px;
+    right: 21px;
+  }
+
+  .ask-close-btn {
+    top: 13px !important;
+    right: 13px !important;
+  }
+
+}
+</style>
+
+<!-- // PHOTOSETS + DESIGN DE GRID // -->
+<link href="https://static.tumblr.com/qudkd6d/OcDnl99gb/style.css" rel="stylesheet" type="text/css"/>
+
+</head>
+<body>
+
+
+<a href="#" id="ltop" aria-label="Back to top">
+
+  <svg xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 24 24"
+       fill="none"
+       stroke="currentColor"
+       stroke-width="1.45"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       aria-hidden="true">
+
+    <path d="M12 19V5"/>
+    <path d="M6.5 10.5L12 5l5.5 5.5"/>
+
+  </svg>
+
+  <span class="top-label">TOP</span>
+
+</a>
+
+<div class="entry">
+
+
+<header id="site-header">
+
+  <!-- LEFT: PROFILE IDENTITY -->
+  <div class="header-top-row">
+
+    <a href="/" class="header-avatar" aria-label="Home">
+      <img src="{image:Icon}" alt="{Name}">
+    </a>
+
+    <div class="header-identity">
+      <div class="header-title-row">
+        <h1 class="header-title">{Title}</h1>
+
+        <span class="verified-badge" title="Verified">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path class="badge-shape"
+              d="M12 1 C13.4 1 14.3 2.1 15.5 2.4 C16.8 2.7 18.2 2.1 19.3 3.1 C20.4 4.1 20.1 5.6 20.8 6.7 C21.5 7.8 23 8.4 23 9.8 C23 11.2 21.9 12 21.9 13.3 C21.9 14.6 22.6 16 21.7 17.2 C20.8 18.4 19.2 18.2 18.1 19 C17 19.8 16.5 21.3 15.1 21.7 C13.7 22.1 12.7 21 11.4 21 C10.1 21 9 22 7.7 21.6 C6.4 21.2 6.2 19.6 5.1 18.8 C4 18 2.4 18.1 1.6 16.9 C0.8 15.7 1.6 14.3 1.5 13 C1.4 11.7 0.3 10.6 0.6 9.3 C0.9 8 2.5 7.5 3.2 6.4 C3.9 5.3 3.6 3.7 4.7 2.8 C5.8 1.9 7.3 2.6 8.5 2.3 C9.7 2 10.6 1 12 1 Z"/>
+            <path class="badge-check"
+              d="M7.8 12.1 L10.5 14.7 L16.1 9"/>
+          </svg>
+        </span>
+      </div>
+
+      {block:Description}
+      <p class="header-subtitle">{Description}</p>
+      {/block:Description}
+    </div>
+
+  </div>
+
+
+  <!-- RIGHT: NAVIGATION + MUSIC PLAYER -->
+  <div class="header-right-group">
+
+    <nav id="nav-links" aria-label="Primary">
+      <div class="nav-row">
+        <a class="nav-item" href="/">main</a>
+        <a class="nav-item" href="/archive">ex files</a>
+        <a class="nav-item ask-popup-link" href="/ask">{text:Ask Link Label}</a>
+
+        {block:IfLink1Title}
+        <a class="nav-item" href="{text:Link 1}">{text:Link 1 Title}</a>
+        {/block:IfLink1Title}
+
+        {block:IfLink2Title}
+        <a class="nav-item" href="{text:Link 2}">{text:Link 2 Title}</a>
+        {/block:IfLink2Title}
+
+        {block:IfLink3Title}
+        <a class="nav-item" href="{text:Link 3}">{text:Link 3 Title}</a>
+        {/block:IfLink3Title}
+      </div>
+    </nav>
+
+
+    <!-- HEADER MUSIC PLAYER -->
+    {block:ifshowmusicplayer}
+
+    <div id="sb-music">
+
+      <div class="modern-audio-player">
+
+        <button class="skip-btn"
+                id="sbPrevious"
+                type="button"
+                aria-label="Previous track">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M18 6l-8.5 6 8.5 6V6zM6 6h2v12H6z"/>
+          </svg>
+        </button>
+
+        <button class="play-pause-btn-rect"
+                id="acMiniToggle"
+                type="button"
+                aria-label="Play music">
+          <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M8 5.5v13l11-6.5z"/>
+          </svg>
+
+          <svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/>
+          </svg>
+        </button>
+
+        <button class="skip-btn"
+                id="sbNext"
+                type="button"
+                aria-label="Next track">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 6l8.5 6L6 18V6zM16 6h2v12h-2z"/>
+          </svg>
+        </button>
+
+        <audio id="acMiniAudio" preload="none"></audio>
+
+        <!-- HIDDEN PLAYLIST -->
+        <div id="sbPlaylist"
+             class="sb-hidden-playlist"
+             aria-hidden="true">
+
+          {block:IfTrack1Audio}
+          <button class="sb-song"
+                  data-src="{text:Track 1 Audio}"
+                  data-title="{text:Track 1 Title}"
+                  data-artist="{text:Track 1 Artist}">01</button>
+          {/block:IfTrack1Audio}
+
+          {block:IfTrack2Audio}
+          <button class="sb-song"
+                  data-src="{text:Track 2 Audio}"
+                  data-title="{text:Track 2 Title}"
+                  data-artist="{text:Track 2 Artist}">02</button>
+          {/block:IfTrack2Audio}
+
+          {block:IfTrack3Audio}
+          <button class="sb-song"
+                  data-src="{text:Track 3 Audio}"
+                  data-title="{text:Track 3 Title}"
+                  data-artist="{text:Track 3 Artist}">03</button>
+          {/block:IfTrack3Audio}
+
+          {block:IfTrack4Audio}
+          <button class="sb-song"
+                  data-src="{text:Track 4 Audio}"
+                  data-title="{text:Track 4 Title}"
+                  data-artist="{text:Track 4 Artist}">04</button>
+          {/block:IfTrack4Audio}
+
+          {block:IfTrack5Audio}
+          <button class="sb-song"
+                  data-src="{text:Track 5 Audio}"
+                  data-title="{text:Track 5 Title}"
+                  data-artist="{text:Track 5 Artist}">05</button>
+          {/block:IfTrack5Audio}
+
+        </div>
+
+      </div>
+
+    </div>
+
+    {/block:ifshowmusicplayer}
+
+  </div>
+
+</header>
+
+<div class="ask-popup-overlay" id="askPopup">
+
+  <div class="ask-popup-content">
+
+    <button
+      class="ask-close-btn"
+      id="askClose"
+      type="button"
+      aria-label="Close Ask Box">
+      &times;
+    </button>
+
+    <div class="ask-header">
+
+      <div class="ask-heading-group">
+
+        <span class="ask-eyebrow">
+          A NOTE TO THE INBOX
+        </span>
+
+        <h3 class="ask-title">
+          Get in touch.
+        </h3>
+
+        <p class="ask-subtitle">
+          Questions, thoughts, or anything you'd like to share.
+        </p>
+
+      </div>
+
+      <div class="ask-recipient">
+        <span class="ask-recipient-dot"></span>
+        <span>TO: @{Name}</span>
+      </div>
+
+    </div>
+
+    <div class="ask-iframe-wrap">
+
+      <iframe
+        src="https://www.tumblr.com/ask_form/{Name}.tumblr.com"
+        id="askIframe"
+        title="Send a message">
+      </iframe>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script>function getPostGutter(containerWidth){
+    if(containerWidth <= 600) return 16;
+    if(containerWidth <= 900) return 22;
+    return 30;
+  }
+
+  function getColumnCount(containerWidth){
+    if(containerWidth <= 600) return 1;
+    return 3;
+  }
+
+  function layoutPosts(){
+    var $items = $container.children('.posts');
+    if(!$items.length) return;
+
+    clearDeadHover();
+
+    var containerWidth =
+      Math.round($container.clientWidth || $container[0].clientWidth) ||
+      Math.round($container.width()) ||
+      Math.round($win.width());
+
+    var cols = getColumnCount(containerWidth);
+    var gap = getPostGutter(containerWidth);
+    var itemWidth = Math.max(120, Math.floor((containerWidth - gap * (cols - 1)) / cols));
+
+    var heights = [];
+    for(var i = 0; i < cols; i++) heights[i] = 0;
+
+    $container.css({
+      position: 'relative',
+      height: ''
+    });
+
+    $items.each(function(){
+      var $item = $(this);
+
+      $item.css({
+        position: 'absolute',
+        display: 'block',
+        width: itemWidth + 'px',
+        margin: '0'
+      });
+
+      var shortest = 0;
+      for(var c = 1; c < cols; c++){
+        if(heights[c] < heights[shortest]) shortest = c;
+      }
+
+      var itemHeight =
+        Math.ceil($item[0].getBoundingClientRect().height) ||
+        Math.ceil($item.outerHeight(false)) ||
+        1;
+
+      var left = shortest * (itemWidth + gap);
+      var top = heights[shortest];
+
+      $item.css({
+        left: left + 'px',
+        top: top + 'px',
+        zIndex: 1
+      });
+
+      heights[shortest] += itemHeight + gap;
+    });
+
+    var maxHeight = 0;
+    for(var j = 0; j < heights.length; j++){
+      if(heights[j] > maxHeight) maxHeight = heights[j];
+    }
+
+    $container.css('height', Math.max(0, Math.ceil(maxHeight - gap)) + 'px');
+  }</script>
+
+<script>
+/* =====================================
+   ASK POPUP — ALIENCODES
+===================================== */
+
+var askPopup = document.getElementById('askPopup');
+var askClose = document.getElementById('askClose');
+
+function openAsk(e) {
+  if(e) e.preventDefault();
+
+  if(!askPopup) return;
+
+  askPopup.classList.add('is-open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeAsk(e) {
+  if(e) {
+    e.preventDefault();
+    e.stopPropagation();
+  }
+
+  if(!askPopup) return;
+
+  askPopup.classList.remove('is-open');
+  document.body.style.overflow = '';
+}
+
+
+/* OPEN ASK LINKS */
+
+document.querySelectorAll('.ask-popup-link').forEach(function(link) {
+
+  link.addEventListener('click', openAsk);
+
+});
+
+
+/* CLOSE X BUTTON */
+
+if(askClose) {
+
+  askClose.addEventListener('click', function(e) {
+    closeAsk(e);
+  });
+
+}
+
+
+/* CLICK OUTSIDE */
+
+if(askPopup) {
+
+  askPopup.addEventListener('click', function(e) {
+
+    if(e.target === askPopup) {
+      closeAsk(e);
+    }
+
+  });
+
+}
+
+
+/* ESCAPE KEY */
+
+document.addEventListener('keydown', function(e) {
+
+  if(e.key === 'Escape' && askPopup &&
+     askPopup.classList.contains('is-open')) {
+
+    closeAsk(e);
+
+  }
+
+});
+</script>
+
+<script>
+(function () {
+  function initSBMusicPlayer() {
+    const player = document.querySelector('.modern-audio-player');
+    const audio = document.getElementById('acMiniAudio');
+    const playButton = document.getElementById('acMiniToggle');
+    const previousButton = document.getElementById('sbPrevious');
+    const nextButton = document.getElementById('sbNext');
+    const playlist = document.getElementById('sbPlaylist');
+
+    if (!player || !audio || !playButton || !playlist) return;
+
+    // Prevent duplicate initialization
+    if (player.dataset.initialized === 'true') return;
+    player.dataset.initialized = 'true';
+
+    // Collect available Tumblr tracks
+    const songs = Array.from(
+      playlist.querySelectorAll('.sb-song')
+    ).map(song => ({
+      src: (song.dataset.src || '').trim(),
+      title: (song.dataset.title || '').trim(),
+      artist: (song.dataset.artist || '').trim()
+    })).filter(song => song.src);
+
+    let currentTrack = 0;
+    let isPlaying = false;
+    let playRequest = 0;
+
+    // Update player appearance
+    function updatePlayer() {
+      player.classList.toggle('is-playing', isPlaying);
+
+      playButton.setAttribute(
+        'aria-label',
+        isPlaying ? 'Pause music' : 'Play music'
+      );
+    }
+
+    // Load a track
+    function loadTrack(index) {
+      if (!songs.length) return false;
+
+      currentTrack = (index + songs.length) % songs.length;
+
+      audio.pause();
+      audio.src = songs[currentTrack].src;
+      audio.load();
+
+      return true;
+    }
+
+    // Play current track
+    async function playTrack() {
+      if (!songs.length) return;
+
+      const request = ++playRequest;
+
+      try {
+        if (!audio.src) {
+          loadTrack(currentTrack);
+        }
+
+        await audio.play();
+
+        if (request !== playRequest) return;
+
+        isPlaying = true;
+        updatePlayer();
+
+      } catch (error) {
+        if (request !== playRequest) return;
+
+        isPlaying = false;
+        updatePlayer();
+
+        console.warn('Music player could not start playback:', error);
+      }
+    }
+
+    // Pause current track
+    function pauseTrack() {
+      playRequest++;
+
+      audio.pause();
+
+      isPlaying = false;
+      updatePlayer();
+    }
+
+    // Toggle playback
+    function togglePlayback() {
+      if (isPlaying || !audio.paused) {
+        pauseTrack();
+      } else {
+        playTrack();
+      }
+    }
+
+    // Play next available track
+    function nextTrack() {
+      if (!songs.length) return;
+
+      loadTrack(currentTrack + 1);
+      playTrack();
+    }
+
+    // Play previous track
+    function previousTrack() {
+      if (!songs.length) return;
+
+      // Restart current track if it has played for more than 3 seconds
+      if (audio.currentTime > 3) {
+        audio.currentTime = 0;
+        return;
+      }
+
+      loadTrack(currentTrack - 1);
+      playTrack();
+    }
+
+    // Button events
+    playButton.addEventListener('click', togglePlayback);
+
+    if (nextButton) {
+      nextButton.addEventListener('click', nextTrack);
+    }
+
+    if (previousButton) {
+      previousButton.addEventListener('click', previousTrack);
+    }
+
+    // Automatically advance when a track finishes
+    audio.addEventListener('ended', nextTrack);
+
+    // Keep the player synchronized with actual audio state
+    audio.addEventListener('play', function () {
+      isPlaying = true;
+      updatePlayer();
+    });
+
+    audio.addEventListener('pause', function () {
+      if (!audio.ended) {
+        isPlaying = false;
+        updatePlayer();
+      }
+    });
+
+    // Handle audio loading errors
+    audio.addEventListener('error', function () {
+      isPlaying = false;
+      updatePlayer();
+    });
+
+    // Initialize
+    updatePlayer();
+
+    if (songs.length) {
+      loadTrack(0);
+    }
+
+    console.log(
+      'SB Music Player initialized:',
+      songs.length,
+      'track(s) available.'
+    );
+  }
+
+  // Initialize after Tumblr DOM is ready
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initSBMusicPlayer);
+  } else {
+    initSBMusicPlayer();
+  }
+})();
+</script>
+
+<!-- // HTML DO CONTAINER DE DESIGN DOS POSTS // -->
+  <div id="posts">
+{block:Posts}
+<div class="posts"
+data-permalink="{Permalink}"
+data-reblogurl="{ReblogURL}"
+data-via="{ReblogParentURL}"
+data-root="{ReblogRootURL}"
+data-time="{DayOfWeek}"
+data-notes="{NoteCountWithLabel}">
+
+      {block:Text}    
+  {block:IndexPage}
+ <div class="post-top">
+  {block:RebloggedFrom}
+    <a href="{ReblogRootURL}">{ReblogRootName}:</a>
+  {/block:RebloggedFrom}
+
+  {block:NotReblog}
+    <a href="{BlogURL}">{Name}:</a>
+  {/block:NotReblog}
+</div>
+  {/block:IndexPage}
+
+  {block:Title}
+<h1 class="post-title">{Title}</h1>
+{/block:Title}
+
+<div class="caption">{Body}</div>
+
+{block:IndexPage}
+<div class="post-footer">
+  <div class="pf-left">
+    {block:NoteCount}
+    <a class="pf-notes-pill" href="{Permalink}#notes">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+      <span>{NoteCount}</span>
+    </a>
+    {/block:NoteCount}
+  </div>
+
+  <div class="pf-right">
+    {block:RebloggedFrom}
+    <a class="pf-icon-btn" href="{ReblogParentURL}" title="Via {ReblogParentName}">
+      <svg viewBox="0 0 24 24"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>
+    </a>
+    {/block:RebloggedFrom}
+
+    <a class="pf-icon-btn" href="{ReblogURL}" title="Reblog">
+      <svg viewBox="0 0 24 24"><path d="M19 7v4H5.83l2.58-2.58L7 7l-5 5 5 5 1.41-1.41L5.83 13H21V7h-2z"/></svg>
+    </a>
+
+    <a class="pf-icon-btn" href="{Permalink}" title="Permalink">
+      <svg viewBox="0 0 24 24"><path d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42 9.3-9.29H14V3zm-8 2h6v2H6v12h12v-6h2v6c0 1.1-.9 2-2 2H6c-1.1 0-2-.9-2-2V7c0-1.1.9-2 2-2z"/></svg>
+    </a>
+  </div>
+</div>
+{/block:IndexPage}
+      {/block:Text}
+
+      {block:Quote}
+   <div class="post-top">
+  {block:RebloggedFrom}
+    <a href="{ReblogRootURL}">{ReblogRootName}</a>
+  {/block:RebloggedFrom}
+
+  {block:NotReblog}
+    <a href="{BlogURL}">{Name}</a>
+  {/block:NotReblog}
+</div>
+      
+      <div class="quote">{Quote}</div>
+      {block:Source}<div class="sourceqt">{Source}</div>{/block:Source}
+{block:IndexPage}
+<div class="post-footer">
+  <div class="pf-left">
+    {block:NoteCount}
+    <a class="pf-notes-pill" href="{Permalink}#notes">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+      <span>{NoteCount}</span>
+    </a>
+    {/block:NoteCount}
+  </div>
+
+  <div class="pf-right">
+    {block:RebloggedFrom}
+    <a class="pf-icon-btn" href="{ReblogParentURL}" title="Via {ReblogParentName}">
+      <svg viewBox="0 0 24 24"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>
+    </a>
+    {/block:RebloggedFrom}
+
+    <a class="pf-icon-btn" href="{ReblogURL}" title="Reblog">
+      <svg viewBox="0 0 24 24"><path d="M19 7v4H5.83l2.58-2.58L7 7l-5 5 5 5 1.41-1.41L5.83 13H21V7h-2z"/></svg>
+    </a>
+
+    <a class="pf-icon-btn" href="{Permalink}" title="Permalink">
+      <svg viewBox="0 0 24 24"><path d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42 9.3-9.29H14V3zm-8 2h6v2H6v12h12v-6h2v6c0 1.1-.9 2-2 2H6c-1.1 0-2-.9-2-2V7c0-1.1.9-2 2-2z"/></svg>
+    </a>
+  </div>
+</div>
+{/block:IndexPage}
+      {/block:Quote}
+
+      {block:Chat}
+     <div class="post-top">
+  {block:RebloggedFrom}
+    <a href="{ReblogRootURL}">{ReblogRootName}</a>
+  {/block:RebloggedFrom}
+
+  {block:NotReblog}
+    <a href="{BlogURL}">{Name}</a>
+  {/block:NotReblog}
+</div>
+      
+      <div class="chatitle">{Title}</div>
+      <div class="chat">
+        <ul>
+          {block:Lines}
+          <li class="{Alt} {UserNumber}">
+            {block:Label}<span class="chats">{Label}</span>{/block:Label}
+            <span class="ph-line">{Line}</span>
+          </li>
+          {/block:Lines}
+        </ul>
+      </div>
+
+{block:IndexPage}
+<div class="post-footer">
+  <div class="pf-left">
+    {block:NoteCount}
+    <a class="pf-notes-pill" href="{Permalink}#notes">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+      <span>{NoteCount}</span>
+    </a>
+    {/block:NoteCount}
+  </div>
+
+  <div class="pf-right">
+    {block:RebloggedFrom}
+    <a class="pf-icon-btn" href="{ReblogParentURL}" title="Via {ReblogParentName}">
+      <svg viewBox="0 0 24 24"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>
+    </a>
+    {/block:RebloggedFrom}
+
+    <a class="pf-icon-btn" href="{ReblogURL}" title="Reblog">
+      <svg viewBox="0 0 24 24"><path d="M19 7v4H5.83l2.58-2.58L7 7l-5 5 5 5 1.41-1.41L5.83 13H21V7h-2z"/></svg>
+    </a>
+
+    <a class="pf-icon-btn" href="{Permalink}" title="Permalink">
+      <svg viewBox="0 0 24 24"><path d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42 9.3-9.29H14V3zm-8 2h6v2H6v12h12v-6h2v6c0 1.1-.9 2-2 2H6c-1.1 0-2-.9-2-2V7c0-1.1.9-2 2-2z"/></svg>
+    </a>
+  </div>
+</div>
+{/block:IndexPage}
+      {/block:Chat}
+
+      {block:Link}
+      <div class="post-top">
+  {block:RebloggedFrom}
+    <a href="{ReblogRootURL}">{ReblogRootName}</a>
+  {/block:RebloggedFrom}
+
+  {block:NotReblog}
+    <a href="{BlogURL}">{Name}</a>
+  {/block:NotReblog}
+</div>
+      
+      <div class="links"><a href="{URL}" style="font-weight:bold" {Target} target="_blank">{Name}</a></div>
+      {block:Host}<div class="host"><a href="{URL}" {Target} target="_blank">{Host}</a></div>{/block:Host}
+      {block:Description}<div class="link-dsc">{Description}</div>{/block:Description}
+
+{block:IndexPage}
+<div class="post-footer">
+  <div class="pf-left">
+    {block:NoteCount}
+    <a class="pf-notes-pill" href="{Permalink}#notes">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+      <span>{NoteCount}</span>
+    </a>
+    {/block:NoteCount}
+  </div>
+
+  <div class="pf-right">
+    {block:RebloggedFrom}
+    <a class="pf-icon-btn" href="{ReblogParentURL}" title="Via {ReblogParentName}">
+      <svg viewBox="0 0 24 24"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>
+    </a>
+    {/block:RebloggedFrom}
+
+    <a class="pf-icon-btn" href="{ReblogURL}" title="Reblog">
+      <svg viewBox="0 0 24 24"><path d="M19 7v4H5.83l2.58-2.58L7 7l-5 5 5 5 1.41-1.41L5.83 13H21V7h-2z"/></svg>
+    </a>
+
+    <a class="pf-icon-btn" href="{Permalink}" title="Permalink">
+      <svg viewBox="0 0 24 24"><path d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42 9.3-9.29H14V3zm-8 2h6v2H6v12h12v-6h2v6c0 1.1-.9 2-2 2H6c-1.1 0-2-.9-2-2V7c0-1.1.9-2 2-2z"/></svg>
+    </a>
+  </div>
+</div>
+{/block:IndexPage}
+{/block:Link}
+
+      {block:Answer}
+      <div class="ask-wrap">
+        <div class="asker">sent by <b><a href="{AskerURL}">{Asker}</a></b></div>
+        <div class="bubble ask">{Question}</div>
+        <div class="answer"><div class="bubble">{Answer}</div></div>
+      </div>
+{block:IndexPage}
+<div class="post-footer">
+  <div class="pf-left">
+    {block:NoteCount}
+    <a class="pf-notes-pill" href="{Permalink}#notes">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+      <span>{NoteCount}</span>
+    </a>
+    {/block:NoteCount}
+  </div>
+
+  <div class="pf-right">
+    {block:RebloggedFrom}
+    <a class="pf-icon-btn" href="{ReblogParentURL}" title="Via {ReblogParentName}">
+      <svg viewBox="0 0 24 24"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>
+    </a>
+    {/block:RebloggedFrom}
+
+    <a class="pf-icon-btn" href="{ReblogURL}" title="Reblog">
+      <svg viewBox="0 0 24 24"><path d="M19 7v4H5.83l2.58-2.58L7 7l-5 5 5 5 1.41-1.41L5.83 13H21V7h-2z"/></svg>
+    </a>
+
+    <a class="pf-icon-btn" href="{Permalink}" title="Permalink">
+      <svg viewBox="0 0 24 24"><path d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42 9.3-9.29H14V3zm-8 2h6v2H6v12h12v-6h2v6c0 1.1-.9 2-2 2H6c-1.1 0-2-.9-2-2V7c0-1.1.9-2 2-2z"/></svg>
+    </a>
+  </div>
+</div>
+{/block:IndexPage}
+      {/block:Answer}
+
+      {block:Audio}
+      <div class="album">
+        {block:AudioPlayer}<div class="player">{AudioPlayerBlack}</div>{/block:AudioPlayer}
+      </div>
+{block:IndexPage}
+<div class="post-footer">
+  <div class="pf-left">
+    {block:NoteCount}
+    <a class="pf-notes-pill" href="{Permalink}#notes">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+      <span>{NoteCount}</span>
+    </a>
+    {/block:NoteCount}
+  </div>
+
+  <div class="pf-right">
+    {block:RebloggedFrom}
+    <a class="pf-icon-btn" href="{ReblogParentURL}" title="Via {ReblogParentName}">
+      <svg viewBox="0 0 24 24"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>
+    </a>
+    {/block:RebloggedFrom}
+
+    <a class="pf-icon-btn" href="{ReblogURL}" title="Reblog">
+      <svg viewBox="0 0 24 24"><path d="M19 7v4H5.83l2.58-2.58L7 7l-5 5 5 5 1.41-1.41L5.83 13H21V7h-2z"/></svg>
+    </a>
+
+    <a class="pf-icon-btn" href="{Permalink}" title="Permalink">
+      <svg viewBox="0 0 24 24"><path d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42 9.3-9.29H14V3zm-8 2h6v2H6v12h12v-6h2v6c0 1.1-.9 2-2 2H6c-1.1 0-2-.9-2-2V7c0-1.1.9-2 2-2z"/></svg>
+    </a>
+  </div>
+</div>
+{/block:IndexPage}
+      {/block:Audio}
+
+      {block:Photo}
+<div class="media-wrap">
+  <a href="#" onclick="Tumblr.Lightbox.init([{ width: {PhotoWidth-HighRes}, height: {PhotoHeight-HighRes}, low_res: '{PhotoURL-HighRes}', high_res: '{PhotoURL-HighRes}' }]); $('body').toggleClass('tumblr_lightbox_active'); return false">
+    <img src="{PhotoURL-HighRes}">
+  </a>
+</div>
+{block:ifshowcaption}
+{block:caption}
+<div class="caption">{caption}</div>
+{/block:caption}
+{/block:ifshowcaption}
+{/block:Photo}
+
+      {block:Photoset}
+      <div class="photo-slideshow" id="photoset_{PostID}" data-layout="{PhotosetLayout}">
+        {block:Photos}
+        <div class="photo-data">
+          <div class="pxu-photo">
+            <img src="{PhotoURL-500}" width="{PhotoWidth-500}" height="{PhotoHeight-500}" data-highres="{PhotoURL-HighRes}" data-width="{PhotoWidth-HighRes}" data-height="{PhotoHeight-HighRes}">
+          </div>
+          <a class="tumblr-box" rel="post-{PostID}" href="{PhotoURL-HighRes}"></a>
+        </div>
+        {/block:Photos}
+      </div>
+      {block:ifshowcaption}{block:caption}<div class="caption">{caption}</div>{/block:caption}{/block:ifshowcaption}
+      {/block:Photoset}
+      
+      
+      {block:Video}
+<div class="media-wrap">
+  <div class="video">{Video-250}</div>
+</div>
+
+{block:ifshowcaption}
+{block:caption}
+<div class="caption">{caption}</div>
+{/block:caption}
+{/block:ifshowcaption}
+{/block:Video}
+
+
+      <div class="vsanna">
+        {block:RebloggedFrom}<a href="{ReblogParentURL}"></a>{/block:RebloggedFrom}
+        {block:ContentSource}<a href="{SourceURL}"></a>{/block:ContentSource}
+      </div>
+      
+<!-- // INFORMAÇÕES + NOTAS DA PÁGINA DE PERMALINK DO POST // -->
+      {block:PermalinkPage}
+      {block:PostNotes}
+      <div class="perma">
+        <div class="perma-info">
+          Posted on {DayOfMonth}{DayOfMonthSuffix} {Month} {Year}.<br>
+          {block:RebloggedFrom}
+          reblogged: <a href="{ReblogParentURL}"><b>{ReblogParentName}</b></a> | originally: <a href="{ReblogRootURL}"><b>{ReblogRootName}</b></a>
+          {/block:RebloggedFrom}
+          {block:NotReblog}
+          <span class="th th-placeholder-o" style="color:{color:accent}"></span>
+          originally: <a href="{BlogURL}"><b>{Name}</b></a>
+          {/block:NotReblog}
+          <br>
+          <span class="note-total">{NoteCountWithLabel}</span>
+        </div>
+        {PostNotes-64}
+      </div>
+      {/block:PostNotes}
+      {/block:PermalinkPage}
+    </div>
+    {/block:Posts}
+  </div>
+</div>
+
+<!-- // SCRIPTS DE ROLAGEM INFINITA — IMPORTANTE! // -->
+{block:IndexPage}
+<script src="https://static.tumblr.com/6hsqxdt/QBym35odk/jquery.masonry.js"></script>
+<script src="https://static.tumblr.com/h7yjwkn/fcjorg4n8/jquery.infinitescroll.min.js"></script>
+{/block:IndexPage}
+<script src="https://static.tumblr.com/wgg6svp/OoTofxa0c/unnest.min.js"></script>
+<script src="https://unpkg.com/imagesloaded@4/imagesloaded.pkgd.min.js"></script>
+
+<!-- // PHOTOSETS + DESIGN DE GRID // -->
+<link href="https://static.tumblr.com/qudkd6d/OcDnl99gb/style.css" rel="stylesheet" type="text/css"/>
+<script src="https://static.tumblr.com/yxfeliq/hHwojmt8m/bctphotoset.min.js"></script>
+
+
+{block:IndexPage}
+<script>
+(function($){
+  if(!window.jQuery) return;
+
+  var $win = $(window);
+  var $doc = $(document);
+  var $container = $('#posts');
+  if(!$container.length) return;
+
+  if($container.data('acInitDone') === 1) return;
+  $container.data('acInitDone', 1);
+
+  var layoutTimer = null;
+  var scanTimer = null;
+  var mutationObserver = null;
+  var activeRoot = null;
+  var activePost = null;
+
+  var postGap = 30;
+
+  $('#ac-hover-script-safety').remove();
+
+  $('<style id="ac-hover-script-safety">' +
+    '#posts{position:relative!important;}' +
+    '#posts > .posts{position:absolute;z-index:1;box-sizing:border-box;}' +
+    '#posts > .posts.ac-hover-on{z-index:50!important;}' +
+    '.ac-hover-root{position:relative;z-index:2;}' +
+    '.ac-hover-root.ac-hover-on{z-index:60!important;}' +
+    '.posts.ac-prep{visibility:hidden!important;opacity:0!important;pointer-events:none!important;z-index:-1!important;}' +
+    '.posts.is-ready{visibility:visible;opacity:1;pointer-events:auto;}' +
+  '</style>').appendTo('head');
+
+  function safe(fn){ try{ fn(); }catch(e){} }
+
+  function throttle(fn, wait){
+    var t = null;
+    return function(){
+      if(t) return;
+      t = setTimeout(function(){
+        t = null;
+        fn();
+      }, wait);
+    };
+  }
+
+  function clearActiveHover(){
+    $('.posts.ac-hover-on, .ac-hover-root.ac-hover-on').removeClass('ac-hover-on');
+    activeRoot = null;
+    activePost = null;
+  }
+
+  function clearDeadHover(){
+    if(activeRoot && !document.documentElement.contains(activeRoot)){
+      clearActiveHover();
+      return;
+    }
+
+    if(activePost && !document.documentElement.contains(activePost)){
+      clearActiveHover();
+    }
+  }
+
+  function hasTumblrMediaUrl(str){
+    str = (str || '').toLowerCase();
+    return (
+      str.indexOf('64.media.tumblr.com') !== -1 ||
+      str.indexOf('va.media.tumblr.com') !== -1 ||
+      str.indexOf('media.tumblr.com') !== -1
+    );
+  }
+
+  function extractCount(value){
+    if(value === undefined || value === null) return '';
+    var match = String(value).replace(/,/g, '').match(/\d+/);
+    return match ? match[0] : '';
+  }
+
+  function getPostNoteCount($post){
+    if(!$post || !$post.length) return '0';
+
+    var attrs = [
+      'data-note-count',
+      'data-notes-count',
+      'data-notecount',
+      'data-notes'
+    ];
+
+    for(var i=0;i<attrs.length;i++){
+      var count = extractCount($post.attr(attrs[i]));
+      if(count !== '') return count;
+    }
+
+    var selectors = [
+      '[data-ac-note-count]',
+      '.note-count',
+      '.notes-count',
+      '.note_count',
+      '.notes'
+    ];
+
+    for(var j=0;j<selectors.length;j++){
+      var $found = $post.find(selectors[j]).first();
+      if(!$found.length) continue;
+
+      var count = extractCount(
+        $found.attr('data-ac-note-count') ||
+        $found.attr('data-note-count') ||
+        $found.text()
+      );
+
+      if(count !== '') return count;
+    }
+
+    var $noteLink = $post.find('a[href*="/notes/"]').first();
+    if($noteLink.length){
+      var linkCount = extractCount($noteLink.text());
+      if(linkCount !== '') return linkCount;
+    }
+
+    return '0';
+  }
+
+  function shortWeekday(value){
+    value = $.trim(value || '');
+    if(!value) return '';
+
+    var weekdays = {
+      monday:'Mon', tuesday:'Tue', wednesday:'Wed',
+      thursday:'Thu', friday:'Fri', saturday:'Sat', sunday:'Sun',
+      mon:'Mon', tue:'Tue', wed:'Wed', thu:'Thu', fri:'Fri', sat:'Sat', sun:'Sun'
+    };
+
+    var key = value.toLowerCase().replace(/[.,]/g, '');
+    if(weekdays[key]) return weekdays[key];
+
+    var date = new Date(value);
+    if(!isNaN(date.getTime())){
+      return ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][date.getDay()];
+    }
+
+    return value;
+  }
+
+  function getPostTimeAgo($post){
+    if(!$post || !$post.length) return '';
+
+    var wrapperDay = shortWeekday($post.attr('data-time') || '');
+    if(wrapperDay) return wrapperDay;
+
+    var selectors = [
+      '[data-ac-time]',
+      '.timeago',
+      '.post-date',
+      '.post-time',
+      'time'
+    ];
+
+    for(var i=0;i<selectors.length;i++){
+      var $found = $post.find(selectors[i]).first();
+      if(!$found.length) continue;
+
+      var value = $.trim(
+        $found.attr('datetime') ||
+        $found.attr('title') ||
+        $found.text() ||
+        ''
+      );
+
+      if(value){
+        var day = shortWeekday(value);
+        if(day) return day;
+      }
+    }
+
+    return '';
+  }
+
+  function inThemeChrome($el){
+    return $el.closest('#sidebar, #topbar, .sb-icon, .brand-icon, .sb-card, .cc, #ltop').length > 0;
+  }
+
+  function inPXUPhotoset($el){
+    return $el.closest('.photo-slideshow, .pxu-photo, .photo-data').length > 0;
+  }
+
+  function looksLikeNPFImage($img){
+    if(!$img || !$img.length) return false;
+    if(inThemeChrome($img) || inPXUPhotoset($img)) return false;
+
+    var src = $img.attr('src') || '';
+    var srcset = $img.attr('srcset') || '';
+    var dataSrc = $img.attr('data-src') || '';
+
+    if(hasTumblrMediaUrl(src) || hasTumblrMediaUrl(srcset) || hasTumblrMediaUrl(dataSrc)) return true;
+
+    if($img.closest('figure.tmblr-full, .tmblr-full, .npf_image, .npf_row, .npf_col, .reblog-list').length) return true;
+
+    var $pic = $img.closest('picture');
+
+    if($pic.length){
+      var ok = false;
+
+      $pic.find('source').each(function(){
+        if(hasTumblrMediaUrl($(this).attr('srcset') || '')) ok = true;
+      });
+
+      if(ok) return true;
+    }
+
+    return false;
+  }
+
+  function looksLikeNPFVideo($node){
+    if(!$node || !$node.length) return false;
+    if(inPXUPhotoset($node)) return false;
+
+    if($node.is('.npf_video_container, .npf_video, video')) return true;
+
+    if($node.is('iframe')){
+      var s = $node.attr('src') || '';
+
+      return (
+        s.indexOf('tumblr.com/video') !== -1 ||
+        s.indexOf('youtube.com') !== -1 ||
+        s.indexOf('vimeo.com') !== -1
+      );
+    }
+
+    return false;
+  }
+
+  function scopePosts($scope){
+    $scope = ($scope && $scope.length) ? $scope : $(document);
+    return $scope.filter('.posts').add($scope.find('.posts'));
+  }
+
+  function initPhotosets($scope){
+    $scope = ($scope && $scope.length) ? $scope : $(document);
+    if(!$.fn.pxuPhotoset) return;
+
+    $scope.find('.photo-slideshow').each(function(){
+      if(this._acPXUInited) return;
+      this._acPXUInited = true;
+
+      $(this).pxuPhotoset({
+        lightbox:true,
+        rounded:false,
+        gutter:'1px',
+        photoset:'.photo-slideshow',
+        photoWrap:'.photo-data',
+        photo:'.pxu-photo'
+      });
+    });
+  }
+
+  function initUnnest($scope){
+    if(!$.fn.unnest) return;
+
+    var $posts = scopePosts($scope);
+    if(!$posts.length) return;
+
+    $posts.each(function(){
+      var $post = $(this);
+      if($post.data('acUnnestDone') === 1) return;
+
+      $post.data('acUnnestDone', 1);
+
+      $post.unnest({
+        yourCaption:".caption",
+        wrapName:".tumblr_parent",
+        newCaptionUsername:false,
+        originalPostCaptionUsername:false,
+        tumblrAvatars:false,
+        tumblrAvatarsName:".tumblr_avatar",
+        usernameColon:false
+      });
+    });
+  }
+
+  function cleanupNPFMediaUrls($scope){
+    $scope = ($scope && $scope.length) ? $scope : $(document);
+
+    $scope.find('a[href]').each(function(){
+      var $a = $(this);
+      var hrefRaw = $a.attr('href') || '';
+      var href = hrefRaw.toLowerCase();
+      var txt = $.trim($a.text() || '');
+
+      var isMedia =
+        href.indexOf('64.media.tumblr.com/') !== -1 ||
+        href.indexOf('va.media.tumblr.com/') !== -1 ||
+        href.indexOf('media.tumblr.com/') !== -1;
+
+      if(!isMedia) return;
+
+      if(txt && ($.trim(hrefRaw) === txt || $.trim(href) === txt.toLowerCase()) && $a.children().length === 0){
+        var $p = $a.closest('p');
+        if($p.length && $.trim($p.text()) === txt) $p.remove();
+        else $a.remove();
+      }
+    });
+  }
+
+  function killFloatingPermalinkIcons($post, permalink){
+    if(!$post || !$post.length || !permalink) return;
+
+    $post.find('a[href]').each(function(){
+      var $a = $(this);
+      if($a.closest('.notsi').length) return;
+
+      var href = $a.attr('href') || '';
+      if(!href) return;
+
+      var isSame =
+        href === permalink ||
+        href.indexOf(permalink) !== -1 ||
+        permalink.indexOf(href) !== -1;
+
+      if(!isSame) return;
+
+      var txt = $.trim($a.text() || '');
+      var hasIcon = $a.find('svg, img').length > 0;
+
+      if(hasIcon && txt.length <= 1) $a.remove();
+    });
+  }
+
+  function commonAncestor(nodes, stopAt){
+    if(!nodes || !nodes.length) return null;
+    if(nodes.length === 1) return nodes[0];
+
+    var paths = [];
+    var minLen = Infinity;
+
+    for(var i=0;i<nodes.length;i++){
+      var path = [];
+      var n = nodes[i];
+
+      while(n && n.nodeType === 1){
+        path.unshift(n);
+        if(n === stopAt) break;
+        n = n.parentNode;
+      }
+
+      paths.push(path);
+      if(path.length < minLen) minLen = path.length;
+    }
+
+    var lastCommon = null;
+
+    for(var j=0;j<minLen;j++){
+      var test = paths[0][j];
+      var same = true;
+
+      for(var k=1;k<paths.length;k++){
+        if(paths[k][j] !== test){
+          same = false;
+          break;
+        }
+      }
+
+      if(same) lastCommon = test;
+      else break;
+    }
+
+    return lastCommon;
+  }
+
+  function countNPFMedia($scope){
+    if(!$scope || !$scope.length) return 0;
+
+    var imgCount = $scope.find('img').filter(function(){
+      return looksLikeNPFImage($(this));
+    }).length;
+
+    var vidCount = $scope.find('video, iframe, .npf_video_container, .npf_video').filter(function(){
+      return looksLikeNPFVideo($(this));
+    }).length;
+
+    return imgCount + vidCount;
+  }
+
+  function cleanHoverTarget($candidate, $post){
+    if(!$candidate || !$candidate.length) return $();
+
+    if($candidate.is('a, img, picture, source')){
+      var $better = $candidate.closest('.npf_photoset, .npf_grid, .npf_container, .npf_group, .npf_row, figure.tmblr-full, .tmblr-full, .npf_image, div');
+      if($better.length && $better[0] !== $post[0]) return $better.first();
+    }
+
+    if($candidate.is('.posts')) return $post;
+
+    return $candidate.first();
+  }
+
+  function tightenNPFHoverTarget($target){
+    if(!$target || !$target.length) return $();
+
+    var $t = $target.first();
+
+    if($t.is('.npf_container, .npf_grid, .npf_photoset, .npf_group, .npf_row, .npf_col')){
+      var totalMedia = countNPFMedia($t);
+
+      if(totalMedia <= 1){
+        var $tightSingle = $t.find('figure.tmblr-full, .tmblr-full, .npf_image, .npf_video_container, .npf_video').filter(function(){
+          return countNPFMedia($(this)) > 0;
+        }).first();
+
+        if($tightSingle.length) return $tightSingle;
+      }
+
+      var $sameCountChild = $t.find('.npf_image, figure.tmblr-full, .tmblr-full').filter(function(){
+        return countNPFMedia($(this)) === totalMedia && totalMedia > 0;
+      }).first();
+
+      if($sameCountChild.length) return $sameCountChild;
+    }
+
+    return $t;
+  }
+
+  function pickNPFUnifiedContainer($post){
+    if(!$post || !$post.length) return $();
+
+    var postNode = $post[0];
+
+    var $mediaBits = $post.find(
+      '.npf_photoset, .npf_grid, .npf_container, .npf_group, .npf_row, .npf_col,' +
+      'figure.tmblr-full, .tmblr-full, .npf_image, .npf_video_container, .npf_video'
+    ).filter(function(){
+      var $el = $(this);
+
+      if(inPXUPhotoset($el)) return false;
+
+      var hasImg = $el.find('img').filter(function(){
+        return looksLikeNPFImage($(this));
+      }).length > 0;
+
+      var hasVid = $el.find('video, iframe, .npf_video_container, .npf_video').filter(function(){
+        return looksLikeNPFVideo($(this));
+      }).length > 0;
+
+      return hasImg || hasVid;
+    });
+
+    if(!$mediaBits.length){
+      $mediaBits = $post.find('img, video, iframe').filter(function(){
+        var $el = $(this);
+        return looksLikeNPFImage($el) || looksLikeNPFVideo($el);
+      });
+    }
+
+    if(!$mediaBits.length) return $();
+
+    var nodes = [];
+    $mediaBits.each(function(){ nodes.push(this); });
+
+    var ancestor = commonAncestor(nodes, postNode);
+    if(!ancestor) return $();
+
+    var $ancestor = $(ancestor);
+
+    var $preferred = $ancestor.find('.npf_photoset, .npf_grid, .npf_container, .npf_group').filter(function(){
+      return countNPFMedia($(this)) > 1;
+    }).first();
+
+    if($preferred.length){
+      return tightenNPFHoverTarget(cleanHoverTarget($preferred, $post));
+    }
+
+    return tightenNPFHoverTarget(cleanHoverTarget($ancestor, $post));
+  }
+
+  function pickHoverTarget($post){
+    if(!$post || !$post.length) return $();
+
+    var $mw = $post.find('.media-wrap').first();
+    if($mw.length) return $mw;
+
+    var $old = $post.find('.photo-slideshow').first();
+    if($old.length) return $old;
+
+    var $unified = pickNPFUnifiedContainer($post);
+    if($unified.length) return $unified;
+
+    var $vid = $post.find('.npf_video_container, .npf_video, video, iframe').filter(function(){
+      return looksLikeNPFVideo($(this));
+    }).first();
+
+    if($vid.length){
+      var $wrap = $vid.closest('figure.tmblr-full, .tmblr-full, .npf_video_container, .npf_video').first();
+      return $wrap.length ? $wrap : $vid;
+    }
+
+    var $oneBlock = $post.find('figure.tmblr-full, .tmblr-full, .npf_image, figure').filter(function(){
+      var $b = $(this);
+      if(inPXUPhotoset($b)) return false;
+
+      return $b.find('img').filter(function(){
+        return looksLikeNPFImage($(this));
+      }).length > 0;
+    }).first();
+
+    if($oneBlock.length) return $oneBlock;
+
+    var $img = $post.find('img').filter(function(){
+      return looksLikeNPFImage($(this));
+    }).first();
+
+    if($img.length){
+      var $imgWrap = $img.closest('figure.tmblr-full, .tmblr-full, .npf_image, figure, div').first();
+      return $imgWrap.length ? $imgWrap : $img;
+    }
+
+    return $();
+  }
+
+  function isWideNPFRoot($target){
+    if(!$target || !$target.length) return false;
+    return $target.is('.npf_container, .npf_grid, .npf_photoset, .npf_group, .npf_row, .npf_col');
+  }
+
+  function postNeedsRebuild($post){
+    if(!$post || !$post.length) return false;
+
+    var $root = $post.find('.ac-hover-root').first();
+    var $overlay = $post.find('.notsi').first();
+
+    if(!$root.length || !$overlay.length) return true;
+    if(!$overlay.parent().is($root)) return true;
+
+    var $wanted = pickHoverTarget($post);
+    if(!$wanted.length) $wanted = $post;
+
+    $wanted = tightenNPFHoverTarget($wanted);
+    if(!$wanted.length) return false;
+
+    return $root[0] !== $wanted[0];
+  }
+
+  function getFirstLightboxTarget($post){
+    if(!$post || !$post.length) return $();
+
+    var $target = $post.find(
+      '.photo-slideshow a[href], .pxu-photo a[href], .photo-data a[href], ' +
+      '.npf_image a[href], figure.tmblr-full a[href], .tmblr-full a[href], ' +
+      'a[href*="media.tumblr.com"], a[href*="64.media.tumblr.com"], a[href*="va.media.tumblr.com"]'
+    ).filter(function(){
+      return !$(this).closest('.notsi').length;
+    }).first();
+
+    if($target.length) return $target;
+
+    return $post.find(
+      '.photo-slideshow .pxu-photo img, .photo-slideshow img, .photo-data img, ' +
+      '.npf_image img, figure.tmblr-full img, .tmblr-full img, ' +
+      '.npf_video_container, .npf_video, video'
+    ).filter(function(){
+      return !$(this).closest('.notsi').length;
+    }).first();
+  }
+
+  function buildOverlayNode(){
+    var tpl = document.getElementById('npf-hover-template');
+
+    if(tpl && tpl.content && tpl.content.firstElementChild){
+      return $(tpl.content.firstElementChild.cloneNode(true));
+    }
+
+    return $(
+      '<div class="notsi" data-ac-hover-root>' +
+        '<div class="permalink-hover pm-rail">' +
+          '<a class="pm-rail-item pm-left" data-ac-notes href="#" title="Notes">' +
+            '<span class="label">NOTES</span>' +
+            '<span class="value" data-ac-note-count>0</span>' +
+          '</a>' +
+          '<a class="pm-rail-item pm-center npf-time" data-ac-permalink data-ac-time href="#" title="Permalink"></a>' +
+          '<a class="pm-rail-item pm-right npf-reblog" data-ac-reblog href="#" title="Reblog post">REBLOG</a>' +
+        '</div>' +
+      '</div>'
+    );
+  }
+
+  function unmarkIfNoMedia($post){
+    $post.removeClass('has-npf-media ac-hover-on');
+    $post.removeData('acHoverDone');
+    $post.find('.ac-hover-root').removeClass('ac-hover-root ac-hover-on ac-hover-root--npf-wide');
+
+    if(activePost === $post[0] || (activeRoot && $.contains($post[0], activeRoot))){
+      clearActiveHover();
+    }
+  }
+
+  function addHoverOverlay($post){
+    if(!$post || !$post.length) return;
+
+    var hasOldPhotoset = $post.find('.photo-slideshow').length > 0;
+
+    var hasImg = $post.find('img').filter(function(){
+      return looksLikeNPFImage($(this));
+    }).length > 0;
+
+    var hasVid = $post.find('.npf_video_container, .npf_video, video, iframe').filter(function(){
+      return looksLikeNPFVideo($(this));
+    }).length > 0;
+
+    if(!(hasOldPhotoset || hasImg || hasVid)){
+      unmarkIfNoMedia($post);
+      return;
+    }
+
+    $post.addClass('has-npf-media');
+
+    var perma = $post.attr('data-permalink') || '';
+    if(!perma) return;
+
+    var rb = $post.attr('data-reblogurl') || '#';
+    var tm = $.trim($post.attr('data-time') || '') || getPostTimeAgo($post);
+    var noteCount = getPostNoteCount($post);
+
+    if($post.data('acHoverDone') === 1 && !postNeedsRebuild($post)) return;
+
+    $post.removeClass('ac-hover-on');
+    $post.find('.notsi').remove();
+    $post.find('.ac-hover-root').removeClass('ac-hover-root ac-hover-on ac-hover-root--npf-wide');
+
+    var $node = buildOverlayNode();
+
+    $node.find('.npf-time, [data-ac-time]').first()
+      .text(tm || 'view post')
+      .attr('title', tm || 'View post');
+
+    $node.find('[data-ac-note-count]').first().text(noteCount);
+    $node.find('[data-ac-notes]').first()
+      .attr('href', perma)
+      .attr('title', noteCount + (noteCount === '1' ? ' note' : ' notes'));
+
+    $node.find('a.npf-reblog, [data-ac-reblog]').first().attr('href', rb);
+    $node.find('a.npf-permalink, [data-ac-permalink]').first().attr('href', perma);
+    $node.find('a.npf-lightbox, [data-ac-lightbox]').first().attr('href', '#');
+
+    var $target = pickHoverTarget($post);
+    if(!$target.length) $target = $post;
+
+    $target = tightenNPFHoverTarget($target);
+
+    if(($target.css('position') || 'static') === 'static'){
+      $target.css('position','relative');
+    }
+
+    if(isWideNPFRoot($target)){
+      $node.css({
+        top:'0',
+        left:'0',
+        right:'1px',
+        bottom:'0',
+        width:'auto'
+      });
+
+      $target.addClass('ac-hover-root--npf-wide');
+    }
+
+    $target.addClass('ac-npf-media ac-hover-root').append($node);
+    $post.data('acHoverDone', 1);
+
+    killFloatingPermalinkIcons($post, perma);
+  }
+
+  function forceEager($scope){
+    $scope = $scope && $scope.length ? $scope : $(document);
+
+    $scope.find('img[loading="lazy"]').each(function(){
+      try{ this.loading = 'eager'; }catch(e){}
+      $(this).attr('loading','eager');
+    });
+
+    $scope.find('iframe[loading="lazy"]').each(function(){
+      $(this).attr('loading','eager');
+    });
+  }
+
+  function processPosts($scope){
+    var $posts = scopePosts($scope);
+    if(!$posts.length) return;
+
+    forceEager($posts);
+
+    safe(function(){ initPhotosets($posts); });
+    safe(function(){ initUnnest($posts); });
+    safe(function(){ cleanupNPFMediaUrls($posts); });
+
+    $posts.each(function(){
+      addHoverOverlay($(this));
+    });
+
+    watchMediaLoads($posts);
+  }
+
+  function scanForNewPosts(){
+    if(scanTimer) clearTimeout(scanTimer);
+
+    scanTimer = setTimeout(function(){
+      scanTimer = null;
+
+      var $new = $container.children('.posts').filter(function(){
+        return !$(this).data('acScanned');
+      });
+
+      if(!$new.length) return;
+
+      $new.each(function(){
+        $(this).data('acScanned', 1);
+      });
+
+      hidePosts($new);
+      processPosts($new);
+
+      if($.fn.imagesLoaded){
+        $new.imagesLoaded(function(){
+          showPosts($new);
+          layoutPosts();
+          runSettledLayouts($new);
+        });
+      } else {
+        showPosts($new);
+        layoutPosts();
+        runSettledLayouts($new);
+      }
+    }, 90);
+  }
+
+  function processUnprocessedPosts(){
+    var $todo = $container.children('.posts').filter(function(){
+      return !$(this).data('acHoverDone') && !$(this).data('acNoHoverScan');
+    });
+
+    if(!$todo.length) return;
+    processPosts($todo);
+  }
+
+  function rebuildUnstablePosts($scope){
+    var $posts = scopePosts($scope);
+    if(!$posts.length) return;
+
+    var $bad = $posts.filter(function(){
+      return postNeedsRebuild($(this));
+    });
+
+    if($bad.length) processPosts($bad);
+  }
+
+  /* =========================================
+     RESPONSIVE MASONRY WIDTH + 30PX GAP
+  ========================================= */
+
+  function getColumnCount(containerWidth){
+    var minColumnWidth = 320;
+
+    return Math.min(
+      3,
+      Math.max(1, Math.floor((containerWidth + postGap) / (minColumnWidth + postGap)))
+    );
+  }
+
+  function layoutPosts(){
+    var $items = $container.children('.posts');
+    if(!$items.length) return;
+
+    clearDeadHover();
+
+    var containerWidth =
+      Math.round($container.width()) ||
+      Math.round($container.parent().width()) ||
+      Math.round($win.width());
+
+    var cols = getColumnCount(containerWidth);
+
+    var itemWidth =
+      (containerWidth - (postGap * (cols - 1))) / cols;
+
+    var heights = [];
+
+    for(var i = 0; i < cols; i++){
+      heights[i] = 0;
+    }
+
+    $container.css({
+      position:'relative',
+      height:''
+    });
+
+    $items.each(function(){
+      var $item = $(this);
+
+      $item.css({
+        position:'absolute',
+        display:'block',
+        boxSizing:'border-box',
+        width:itemWidth + 'px'
+      });
+
+      var shortest = 0;
+
+      for(var c = 1; c < cols; c++){
+        if(heights[c] < heights[shortest]){
+          shortest = c;
+        }
+      }
+
+      var itemHeight =
+        Math.ceil($item.outerHeight()) ||
+        Math.ceil(this.getBoundingClientRect().height) ||
+        1;
+
+      var left = shortest * (itemWidth + postGap);
+      var top = heights[shortest];
+
+      $item.css({
+        left:left + 'px',
+        top:top + 'px',
+        zIndex:1
+      });
+
+      heights[shortest] += itemHeight + postGap;
+    });
+
+    var maxHeight = Math.max.apply(null, heights);
+
+    $container.css(
+      'height',
+      Math.max(0, Math.ceil(maxHeight - postGap)) + 'px'
+    );
+  }
+
+  function requestLayout(){
+    if(layoutTimer) clearTimeout(layoutTimer);
+
+    layoutTimer = setTimeout(function(){
+      layoutTimer = null;
+      layoutPosts();
+    }, 90);
+  }
+
+  function hidePosts($posts){
+    if(!$posts || !$posts.length) return;
+
+    $posts
+      .removeClass('is-ready ac-hover-on')
+      .addClass('ac-prep')
+      .css({
+        visibility:'hidden',
+        opacity:0,
+        pointerEvents:'none',
+        zIndex:-1
+      });
+  }
+
+  function showPosts($posts){
+    if(!$posts || !$posts.length) return;
+
+    $posts
+      .removeClass('ac-prep ac-hover-on')
+      .addClass('is-ready')
+      .css({
+        visibility:'',
+        opacity:'',
+        pointerEvents:'',
+        zIndex:1
+      });
+  }
+
+  function layoutAndReveal($posts){
+    processPosts($posts);
+
+    function reveal(){
+      showPosts($posts);
+      layoutPosts();
+
+      setTimeout(function(){ layoutPosts(); }, 180);
+      setTimeout(function(){ layoutPosts(); }, 700);
+      setTimeout(function(){ layoutPosts(); }, 1400);
+    }
+
+    if($.fn.imagesLoaded){
+      $posts.imagesLoaded(function(){
+        reveal();
+      });
+    } else {
+      reveal();
+    }
+  }
+
+  function watchMediaLoads($items){
+    if(!$items || !$items.length) return;
+
+    $items.find('img').each(function(){
+      if(this._acHoverWatchBound) return;
+      this._acHoverWatchBound = true;
+
+      this.addEventListener('load', requestLayout, false);
+      this.addEventListener('error', requestLayout, false);
+    });
+
+    $items.find('iframe').each(function(){
+      if(this._acHoverWatchBound) return;
+      this._acHoverWatchBound = true;
+
+      this.addEventListener('load', requestLayout, false);
+    });
+  }
+
+  function runSettledLayouts($scope){
+    var delays = [180, 500, 1000, 1800];
+
+    for(var i=0;i<delays.length;i++){
+      setTimeout(function(){
+        if($scope && $scope.length){
+          rebuildUnstablePosts($scope);
+        }
+
+        layoutPosts();
+      }, delays[i]);
+    }
+  }
+
+  function bindHoverEvents(){
+    $doc.off('.acHoverFix');
+    $win.off('.acHoverFixWin');
+
+    $doc.on('mouseenter.acHoverFix', '.ac-hover-root', function(){
+      var $root = $(this);
+      var $post = $root.closest('.posts');
+
+      if(!$post.length || $post.hasClass('ac-prep')) return;
+
+      clearActiveHover();
+
+      activeRoot = this;
+      activePost = $post[0];
+
+      $root.addClass('ac-hover-on');
+      $post.addClass('ac-hover-on');
+    });
+
+    $doc.on('mouseleave.acHoverFix', '.ac-hover-root', function(e){
+      var rel = e.relatedTarget;
+
+      if(rel && $(rel).closest('.notsi').length) return;
+      if(rel && $(rel).closest('.ac-hover-root').length) return;
+
+      var $root = $(this);
+      var $post = $root.closest('.posts');
+
+      $root.removeClass('ac-hover-on');
+
+      if($post.length){
+        $post.removeClass('ac-hover-on');
+      }
+
+      if(activeRoot === this){
+        activeRoot = null;
+        activePost = null;
+      }
+    });
+
+    $doc.on('mouseenter.acHoverFix', '.notsi', function(){
+      var $root = $(this).parent('.ac-hover-root');
+      var $post = $root.closest('.posts');
+
+      if(!$root.length || !$post.length || $post.hasClass('ac-prep')) return;
+
+      activeRoot = $root[0];
+      activePost = $post[0];
+
+      $root.addClass('ac-hover-on');
+      $post.addClass('ac-hover-on');
+    });
+
+    $doc.on('mouseleave.acHoverFix', '.notsi', function(e){
+      var $root = $(this).parent('.ac-hover-root');
+      var rel = e.relatedTarget;
+
+      if($root.length && rel && $root[0].contains(rel)) return;
+      if(rel && $(rel).closest('.ac-hover-root').length) return;
+
+      if($root.length){
+        var $post = $root.closest('.posts');
+
+        $root.removeClass('ac-hover-on');
+
+        if($post.length){
+          $post.removeClass('ac-hover-on');
+        }
+
+        if(activeRoot === $root[0]){
+          activeRoot = null;
+          activePost = null;
+        }
+      }
+    });
+
+    $doc.on('click.acHoverFix', '.notsi .npf-lightbox, .notsi [data-ac-lightbox]', function(e){
+      e.preventDefault();
+      e.stopPropagation();
+
+      var $post = $(this).closest('.posts');
+
+      if(!$post.length){
+        $post = $(this).closest('.ac-hover-root').closest('.posts');
+      }
+
+      if(!$post.length) return;
+
+      var $target = getFirstLightboxTarget($post);
+      if(!$target.length) return;
+
+      $target[0].dispatchEvent(new MouseEvent('click', {
+        bubbles:true,
+        cancelable:true,
+        view:window
+      }));
+
+      setTimeout(function(){
+        var wrap =
+          $target.closest('.pxu-photo')[0] ||
+          $target.closest('.photo-data')[0] ||
+          $target.closest('.npf_image, figure.tmblr-full, .tmblr-full')[0];
+
+        if(wrap){
+          wrap.dispatchEvent(new MouseEvent('click', {
+            bubbles:true,
+            cancelable:true,
+            view:window
+          }));
+        }
+      }, 0);
+    });
+
+    $win.on('scroll.acHoverFixWin', throttle(function(){
+      clearDeadHover();
+      scanForNewPosts();
+    }, 160));
+
+    $doc.on('wheel.acHoverFix touchmove.acHoverFix', throttle(function(){
+      clearDeadHover();
+    }, 160));
+
+    $win.on('resize.acHoverFixWin', throttle(function(){
+      requestLayout();
+    }, 220));
+
+    $win.on('blur.acHoverFixWin', function(){
+      clearActiveHover();
+    });
+
+    document.addEventListener('visibilitychange', function(){
+      if(document.hidden) clearActiveHover();
+    }, { passive:true });
+
+    document.addEventListener('touchstart', function(){
+      clearActiveHover();
+    }, { passive:true });
+
+    document.addEventListener('pointercancel', function(){
+      clearActiveHover();
+    }, { passive:true });
+  }
+
+  function initMutationObserver(){
+    if(!window.MutationObserver) return;
+
+    if(mutationObserver){
+      try{ mutationObserver.disconnect(); }catch(e){}
+    }
+
+    mutationObserver = new MutationObserver(function(mutations){
+      var found = false;
+
+      for(var i=0;i<mutations.length;i++){
+        if(mutations[i].addedNodes && mutations[i].addedNodes.length){
+          found = true;
+          break;
+        }
+      }
+
+      if(found) scanForNewPosts();
+    });
+
+    try{
+      mutationObserver.observe($container[0], {
+        childList:true,
+        subtree:false
+      });
+    }catch(e){}
+  }
+
+  function initInfiniteScrollIfPresent(){
+    if(!$.fn.infinitescroll) return;
+    if(!document.getElementById('next')) return;
+    if(!document.getElementById('pagination')) return;
+
+    $container.infinitescroll({
+      navSelector:'#pagination',
+      nextSelector:'#next',
+      itemSelector:'.posts',
+      loading:{
+        selector:'#infscr-loading',
+        img:'',
+        msgText:'',
+        finishedMsg:''
+      },
+      bufferPx:1200,
+      appendCallback:false
+    }, function(newElements){
+      var $new = $(newElements).filter('.posts');
+
+      if(!$new.length){
+        $new = $(newElements).find('.posts');
+      }
+
+      if(!$new.length) return;
+
+      $new.each(function(){
+        $(this).data('acScanned', 1);
+      });
+
+      $new
+        .removeClass('is-ready ac-hover-on')
+        .addClass('ac-prep')
+        .css({
+          visibility:'hidden',
+          opacity:0,
+          pointerEvents:'none',
+          display:'block',
+          position:'absolute',
+          left:'-99999px',
+          top:'0',
+          zIndex:-1
+        });
+
+      $container.append($new);
+
+      forceEager($new);
+      layoutAndReveal($new);
+      runSettledLayouts($new);
+    });
+  }
+
+  $(document).ready(function(){
+    $container.css('position','relative');
+
+    var $initial = $container.children('.posts');
+
+    $initial.each(function(){
+      $(this).data('acScanned', 1);
+    });
+
+    hidePosts($initial);
+
+    bindHoverEvents();
+    initMutationObserver();
+
+    forceEager($initial);
+    layoutAndReveal($initial);
+    initInfiniteScrollIfPresent();
+    runSettledLayouts($initial);
+
+    setTimeout(function(){
+      processUnprocessedPosts();
+      rebuildUnstablePosts($initial);
+      showPosts($initial);
+      layoutPosts();
+    }, 800);
+
+    setTimeout(function(){
+      processUnprocessedPosts();
+      rebuildUnstablePosts($initial);
+      showPosts($initial);
+      layoutPosts();
+    }, 1800);
+
+    setTimeout(function(){
+      processUnprocessedPosts();
+      rebuildUnstablePosts($initial);
+      showPosts($initial);
+      layoutPosts();
+    }, 3000);
+  });
+
+})(window.jQuery);
+</script>
+{/block:IndexPage}
+
+<script src="https://static.tumblr.com/2pnwama/DLppehqvd/feathericons.js"></script>
+<script>feather.replace()</script>
+
+<!-- // SCROLLBAR SCRIPT // -->
+<script>
+(function(){
+  var t;
+  window.addEventListener('scroll', function(){
+    document.documentElement.classList.add('is-scrolling');
+    clearTimeout(t);
+    t = setTimeout(function(){
+      document.documentElement.classList.remove('is-scrolling');
+    }, 500);
+  }, {passive:true});
+})();
+</script>
+
+<!-- // DESIGN HTML DO HOVER DO PERMALINK DO POST // -->
+
+{block:IndexPage}
+
+<template id="npf-hover-template">
+
+  <div class="notsi" data-ac-hover-root>
+
+    <div class="permalink-hover pm-rail">
+
+      <!-- NOTE COUNT -->
+
+      <a
+        class="pm-rail-item pm-left"
+        data-ac-notes
+        href="#"
+        title="Notes"
+      >
+
+        <span class="label">NOTES</span>
+
+        <span class="value" data-ac-note-count>0</span>
+
+      </a>
+
+      <!-- TIME AGO -->
+
+      <a
+        class="pm-rail-item pm-center npf-time"
+        data-ac-permalink
+        data-ac-time
+        href="#"
+        title="Permalink"
+      ></a>
+
+      <!-- REBLOG -->
+
+      <a
+        class="pm-rail-item pm-right npf-reblog"
+        data-ac-reblog
+        href="#"
+        title="Reblog post"
+      >
+        REBLOG
+      </a>
+
+    </div>
+
+  </div>
+
+</template>
+
+{/block:IndexPage}
+<!-- // END: DESIGN HTML DO HOVER DO PERMALINK DO POST // -->
+
+<script>
+(function(){
+  var bubble = document.querySelector('.cc');
+  if(!bubble) return;
+
+  var topPos = 22;
+  var rightPos = 22;
+  var size = 44;
+
+  document.addEventListener('mousemove', function(e){
+    var withinX = e.clientX >= (window.innerWidth - rightPos - size) &&
+                  e.clientX <= (window.innerWidth - rightPos);
+
+    var withinY = e.clientY >= topPos &&
+                  e.clientY <= (topPos + size);
+
+    if(withinX && withinY){
+      bubble.classList.add('is-hover');
+    } else {
+      bubble.classList.remove('is-hover');
+    }
+  });
+
+  document.addEventListener('mouseleave', function(){
+    bubble.classList.remove('is-hover');
+  });
+})();
+</script>
+
+<!-- // VISIBLE PAGINATION // -->
+{block:IndexPage}
+{block:IfPagination}
+{block:Pagination}
+
+<nav class="page-nav" aria-label="Pagination">
+
+  {block:PreviousPage}
+  <a class="prev" href="{PreviousPage}" title="Previous Page">prev</a>
+  {/block:PreviousPage}
+
+  {block:JumpPagination length="5"}
+    {block:CurrentPage}
+      <span class="current_page">{PageNumber}</span>
+    {/block:CurrentPage}
+
+    {block:JumpPage}
+      <a href="{URL}" title="Page {PageNumber}">{PageNumber}</a>
+    {/block:JumpPage}  
+  {/block:JumpPagination}
+
+  {block:NextPage}
+  <a class="next" href="{NextPage}" title="Next Page">next</a>
+  {/block:NextPage}
+
+</nav>
+
+{/block:Pagination}
+{/block:IfPagination}
+{/block:IndexPage}
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const backTop = document.getElementById("ltop");
+
+    if (!backTop) return;
+
+    function toggleButton() {
+        if (window.scrollY > 300) {
+            backTop.classList.add("show");
+        } else {
+            backTop.classList.remove("show");
+        }
+    }
+
+    window.addEventListener("scroll", toggleButton, { passive: true });
+
+    toggleButton();
+
+    backTop.addEventListener("click", function(e){
+        e.preventDefault();
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    });
+
+});
+</script>
+
+<!-- // KEEP THIS FOR INFINITE SCROLL ONLY // -->
+{block:IndexPage}
+<div id="pagination" style="display:none!important;">
+  {block:NextPage}<a id="next" href="{NextPage}">next</a>{/block:NextPage}
+</div>
+<div id="infscr-loading" style="display:none!important;"></div>
+{/block:IndexPage}
+</body>
+</html>
